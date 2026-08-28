@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Command-line entry point for canonical IOT data operations."""
+
+from pathlib import Path
+import sys
+
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+from tools.common.iot_workspace.data import main
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

@@ -1,0 +1,715 @@
+* NGSPICE file created from leung_dfcfc2_pin_3_flat.ext - technology: sky130A
+
+.subckt leung_dfcfc2_pin_3_flat
+X0 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X1 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X2 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X3 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X4 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X5 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X6 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X7 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X8 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X9 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X10 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X11 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X12 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X13 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X14 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X15 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X16 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X17 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X18 net1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X19 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X20 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X21 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X22 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X23 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X24 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X25 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X26 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X27 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X28 vdda VOUTN net050 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X29 VB3 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X30 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X31 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X32 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=2.25 pd=20.45 as=1.5 ps=10.3 w=10 l=3.7
+X33 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X34 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X35 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.8225 pd=9.75 as=0.47 ps=4.9 w=4.7 l=3.2
+X36 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X37 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X38 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X39 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X40 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X41 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X42 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X43 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X44 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X45 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X46 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X47 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X48 vdda VOUTN net050 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X49 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X50 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X51 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X52 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X53 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X54 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X55 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X56 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X57 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X58 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X59 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X60 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X61 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X62 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X63 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X64 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X65 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X66 VB4 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X67 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X68 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X69 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X70 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X71 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X72 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X73 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X74 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X75 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X76 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X77 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X78 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X79 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X80 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X81 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X82 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X83 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X84 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X85 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X86 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X87 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X88 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X89 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X90 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X91 vdda net1 net049 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X92 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X93 VB4 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X94 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X95 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X96 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X97 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X98 VB3 VB3 gnda gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=1.1925 ps=11.05 w=5.3 l=3.1
+X99 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X100 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X101 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X102 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X103 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X104 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X105 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X106 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X107 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X108 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X109 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X110 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X111 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X112 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X113 vdda VOUTN VOUTN vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X114 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X115 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X116 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X117 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X118 vdda VOUTN net050 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X119 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X120 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X121 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X122 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X123 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X124 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X125 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X126 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X127 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X128 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X129 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X130 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X131 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X132 net2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X133 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X134 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X135 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X136 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X137 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X138 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X139 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X140 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X141 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X142 vdda net1 net1 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X143 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X144 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X145 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X146 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X147 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X148 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X149 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X150 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X151 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X152 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X153 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X154 VB4 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X155 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X156 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X157 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X158 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X159 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X160 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X161 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X162 DM_1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X163 vdda VOUTN VOUTN vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X164 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X165 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X166 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X167 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X168 vdda net1 net049 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X169 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X170 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X171 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X172 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X173 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X174 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X175 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X176 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X177 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X178 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X179 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X180 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X181 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X182 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X183 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X184 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X185 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X186 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X187 VB3 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X188 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X189 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X190 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X191 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X192 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X193 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X194 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X195 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X196 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X197 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X198 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X199 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X200 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X201 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X202 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X203 vdda net1 DM_1 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X204 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X205 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X206 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X207 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X208 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X209 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X210 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X211 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X212 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X213 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X214 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X215 net049 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X216 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X217 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X218 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X219 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X220 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X221 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X222 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X223 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X224 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X225 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X226 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X227 DM_1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X228 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X229 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X230 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X231 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X232 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X233 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X234 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X235 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X236 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X237 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X238 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X239 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X240 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X241 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X242 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X243 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X244 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X245 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X246 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X247 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X248 DM_2 vinn net31 net31 sky130_fd_pr__pfet_01v8 ad=0.82 pd=8.4 as=1.435 ps=16.75 w=8.2 l=2
+X249 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X250 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X251 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X252 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X253 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X254 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X255 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X256 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X257 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X258 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X259 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X260 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X261 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X262 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X263 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X264 vdda net1 net1 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X265 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X266 gnda VB4 net2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X267 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X268 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X269 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X270 vdda net1 VB3 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X271 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X272 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X273 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X274 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X275 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X276 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X277 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X278 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X279 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X280 net31 vinp net063 net31 sky130_fd_pr__pfet_01v8 ad=1.435 pd=16.75 as=0.82 ps=8.4 w=8.2 l=2
+X281 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X282 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X283 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X284 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X285 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X286 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X287 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X288 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X289 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X290 vdda net1 VB4 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X291 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X292 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X293 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.8225 pd=9.75 as=0.47 ps=4.9 w=4.7 l=3.2
+X294 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X295 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X296 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X297 net050 VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X298 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X299 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X300 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X301 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1.75 ps=20.35 w=10 l=5
+X302 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X303 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X304 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X305 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X306 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X307 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X308 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X309 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X310 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X311 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X312 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X313 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X314 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X315 net050 VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X316 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X317 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X318 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X319 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X320 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X321 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X322 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X323 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X324 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X325 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X326 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X327 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X328 vdda net1 VB4 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X329 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X330 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X331 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X332 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X333 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X334 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X335 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X336 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X337 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X338 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X339 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X340 gnda VB4 net2 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X341 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X342 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X343 net31 vinn DM_2 net31 sky130_fd_pr__pfet_01v8 ad=1.435 pd=16.75 as=0.82 ps=8.4 w=8.2 l=2
+X344 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X345 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X346 net043 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.26 pd=11.65 as=1.26 ps=11.65 w=5.6 l=4.9
+X347 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X348 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X349 net049 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X350 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X351 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X352 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X353 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X354 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X355 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X356 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X357 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X358 vdda net1 VB3 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X359 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X360 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X361 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X362 VOUTN VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X363 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X364 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X365 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X366 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X367 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X368 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X369 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X370 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X371 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X372 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X373 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X374 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X375 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X376 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X377 net063 vinp net31 net31 sky130_fd_pr__pfet_01v8 ad=0.82 pd=8.4 as=1.435 ps=16.75 w=8.2 l=2
+X378 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X379 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X380 net050 VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X381 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X382 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X383 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X384 net1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X385 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X386 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X387 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X388 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X389 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X390 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X391 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.75 pd=20.35 as=1 ps=10.2 w=10 l=5
+X392 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X393 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X394 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X395 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X396 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X397 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X398 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X399 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X400 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X401 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X402 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X403 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X404 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X405 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X406 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X407 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X408 net2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X409 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X410 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X411 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X412 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X413 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X414 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X415 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X416 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X417 vdda net1 VB4 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X418 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X419 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X420 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X421 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X422 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X423 vdda net1 net1 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X424 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X425 VOUTN VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X426 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X427 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X428 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X429 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X430 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X431 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X432 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X433 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X434 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X435 net049 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X436 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X437 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X438 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X439 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X440 net31 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X441 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X442 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X443 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X444 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X445 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X446 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X447 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X448 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X449 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X450 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X451 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X452 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X453 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X454 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X455 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X456 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X457 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X458 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X459 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X460 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X461 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X462 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X463 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X464 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X465 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X466 DM_1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X467 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X468 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X469 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X470 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X471 vout net049 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.105 pd=1.55 as=0.105 ps=1.55 w=0.6 l=4
+X472 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X473 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X474 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X475 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X476 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X477 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X478 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X479 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X480 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X481 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X482 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X483 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X484 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X485 VOUTN VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X486 vdda net1 DM_1 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X487 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X488 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X489 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X490 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X491 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X492 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X493 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X494 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X495 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X496 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X497 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X498 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X499 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X500 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X501 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X502 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X503 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X504 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X505 vdda net1 VB3 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X506 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X507 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X508 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X509 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X510 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X511 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X512 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X513 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X514 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X515 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X516 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X517 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X518 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X519 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X520 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X521 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X522 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.8225 ps=9.75 w=4.7 l=3.2
+X523 vdda net1 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X524 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X525 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X526 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X527 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.8225 ps=9.75 w=4.7 l=3.2
+X528 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X529 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X530 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X531 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X532 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X533 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X534 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=0.795 ps=5.6 w=5.3 l=3.1
+X535 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X536 VB3 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=0.71 ps=7.3 w=7.1 l=4.4
+X537 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X538 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X539 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X540 vdda net1 net049 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X541 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X542 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X543 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X544 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X545 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X546 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X547 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X548 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X549 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X550 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X551 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X552 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X553 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X554 net1 net1 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.71 pd=7.3 as=1.2425 ps=14.55 w=7.1 l=4.4
+X555 vdda net1 DM_1 vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X556 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X557 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X558 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X559 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X560 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X561 vdda VOUTN VOUTN vdda sky130_fd_pr__pfet_01v8 ad=1.2425 pd=14.55 as=0.71 ps=7.3 w=7.1 l=4.4
+X562 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X563 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X564 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X565 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X566 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X567 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X568 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X569 vdda net050 net2 vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X570 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.47 pd=4.9 as=0.47 ps=4.9 w=4.7 l=3.2
+X571 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.795 pd=5.6 as=1.1925 ps=11.05 w=5.3 l=3.1
+X572 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X573 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=1.1925 pd=11.05 as=0.795 ps=5.6 w=5.3 l=3.1
+X574 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X575 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X576 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X577 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X578 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X579 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X580 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X581 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=2.25 ps=20.45 w=10 l=3.7
+X582 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X583 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X584 net2 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1.5 pd=10.3 as=1.5 ps=10.3 w=10 l=3.7
+X585 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+X586 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=1 pd=10.2 as=1 ps=10.2 w=10 l=5
+C0 VB3 net050 2.48137f
+C1 vinp VOUTN 0.01666f
+C2 net2 net043 0.22674f
+C3 net1 net54 0.00568f
+C4 vinp VB4 0.00209f
+C5 net1 net31 6.24591f
+C6 VB3 net049 0.44513f
+C7 DM_1 net1 3.00273f
+C8 vdda VB3 2.0095f
+C9 net050 vout 0.27539p
+C10 net063 VB3 3.60692f
+C11 VB3 net56 4.14719f
+C12 net043 net54 0.45339f
+C13 net31 net043 0.02937f
+C14 net2 DM_2 0
+C15 DM_1 net043 0
+C16 vout net049 0.7791f
+C17 vdda vout 63.6343f
+C18 net050 net049 0
+C19 net1 net043 0.00492f
+C20 vdda net050 0.88317p
+C21 VB3 VOUTN 1.4498f
+C22 net063 net050 0.72331f
+C23 vinn net31 2.00523f
+C24 DM_2 net31 0.35315f
+C25 VB3 VB4 2.85366f
+C26 vdda net049 0.69861f
+C27 vout VOUTN 0.68309f
+C28 net063 net049 0.08019f
+C29 vdda net56 0.00998f
+C30 net050 VOUTN 4.00119f
+C31 vinp net31 2.00245f
+C32 vout VB4 0.1206f
+C33 net050 VB4 0.06742f
+C34 net1 vinp 0.0792f
+C35 DM_2 net043 1.26298f
+C36 VOUTN net049 0
+C37 vdda VOUTN 23.8631f
+C38 net2 VB3 0.01751f
+C39 net063 VOUTN 0
+C40 VB4 net049 2.52549f
+C41 vdda VB4 1.15778f
+C42 vinp net043 0.00212f
+C43 net063 VB4 3.18154f
+C44 net56 VB4 1.64277f
+C45 vinn DM_2 0.78121f
+C46 net2 vout 0.07153f
+C47 VB3 net54 3.60384f
+C48 VB3 net31 0.22105f
+C49 net2 net050 19.3181f
+C50 DM_1 VB3 2.0831f
+C51 vinn vinp 0.00387f
+C52 VOUTN VB4 0.11962f
+C53 DM_2 vinp 0.00123f
+C54 VB3 net1 4.21885f
+C55 net2 net049 0.04176f
+C56 vout net54 0.16917f
+C57 vdda net2 6.59598f
+C58 vout net31 0.00126f
+C59 net050 net31 2.08051f
+C60 DM_1 vout 0.00136f
+C61 VB3 net043 1.55422f
+C62 net1 vout 2.07125f
+C63 net1 net050 1.42077f
+C64 net049 net54 0.03242f
+C65 vdda net54 0.00301f
+C66 vdda net31 3.84431f
+C67 net2 VOUTN 0.68024f
+C68 net063 net31 0.41118f
+C69 vdda DM_1 0.77756f
+C70 vout net043 0.39855f
+C71 vinn VB3 0.02977f
+C72 net2 VB4 1.88016f
+C73 VB3 DM_2 3.47068f
+C74 DM_1 net56 0.5252f
+C75 net050 net043 0.62351f
+C76 net1 net049 2.89471f
+C77 vdda net1 81.2538f
+C78 net1 net56 0.0013f
+C79 VOUTN net31 0.78638f
+C80 VB3 vinp 0.05953f
+C81 net049 net043 10.5179f
+C82 vdda net043 0.13562f
+C83 DM_2 vout 0
+C84 VB4 net54 2.09448f
+C85 vinn net050 0.15843f
+C86 net063 net043 1.13449f
+C87 net31 VB4 0.01044f
+C88 DM_2 net050 0.0416f
+C89 net56 net043 0.0042f
+C90 net1 VOUTN 1.83898f
+C91 net1 VB4 3.61039f
+C92 net050 vinp 0.04351f
+C93 DM_2 net049 0.02696f
+C94 vdda DM_2 0.00347f
+C95 VOUTN net043 0.36521f
+C96 net063 DM_2 0.19301f
+C97 VB4 net043 4.00288f
+C98 net2 net31 0.02546f
+C99 vdda vinp 0.06532f
+C100 net063 vinp 0.78701f
+C101 DM_2 VOUTN 0.82542f
+C102 net2 net1 3.29799f
+C103 VB3 vout 0.14171f
+C104 DM_2 VB4 3.44867f
+C105 net54 gnda 1.61751f
+C106 DM_2 gnda 1.61599f
+C107 vinn gnda 0.31383f
+C108 net063 gnda 1.79065f
+C109 vinp gnda 0.15649f
+C110 net043 gnda 0.10114p
+C111 net049 gnda 5.12569f
+C112 net56 gnda 2.22374f
+C113 VB4 gnda 42.2836f
+C114 DM_1 gnda 0.704f
+C115 VOUTN gnda 2.92669f
+C116 VB3 gnda 11.5332f
+C117 net1 gnda 7.90235f
+C118 net2 gnda 3.70253f
+C119 vout gnda 70.7426f
+C120 net050 gnda 0.16502p
+C121 net31 gnda 13.4126f
+C122 vdda gnda 3.30871p
+.ends
+

@@ -156,3 +156,38 @@ The following is the exact `git status --short` output captured when the T001 so
 ?? tools/
 ?? virtuoso-bridge-lite/
 ```
+
+## 2026-08-28T19:24:13+08:00 — T002 started
+
+- Method: Superpowers test-driven-development (RED-GREEN-REFACTOR) with standard-library `unittest`; completion will use verification-before-completion.
+- Source audit: the canonical input resolves to the protected 95-record dataset and the Step300 input resolves to the protected 64-record dataset. The 95 records contain 95 readable `raw_pex` and 95 readable `state_path` sources; the Step300 cohort corresponds to the trained-Step300 batch and will become IDs only, not a second payload copy.
+- Ruling: before materialization, add narrowly scoped root `.gitignore` allow rules for `data/dfcfc2/modeling/samples/**/*.spice` and the canonical modeling tree, then verify all 95 `pex.spice`, 95 `state.json`, and `samples.jsonl` are tracked by the root repository.
+- Pending RED: add `tools/common/tests/test_dfcfc2_data.py`, then run `python3 -m unittest tools.common.tests.test_dfcfc2_data -v`; expected failure is the missing `tools.common.iot_workspace.data` module/canonical tree.
+
+## 2026-08-28T19:25:05+08:00 — T002 RED (canonical inspection)
+
+- Verification: `python3 -m unittest tools.common.tests.test_dfcfc2_data -v` exited 1. The focused test could not import `tools.common.iot_workspace.data` (`ModuleNotFoundError`), which is the planned missing-interface failure before implementation.
+- Next GREEN increment: implement the immutable inspection report and canonical-tree inspector, then materialize the canonical tree through the separately tested migration interface.
+
+## 2026-08-28T19:29:41+08:00 — T002 RED (legacy migration)
+
+- Verification: `python3 -m unittest tools.common.tests.test_dfcfc2_data.Dfcfc2DataTests.test_migrate_legacy_preserves_payloads_and_record_values -v` exited 1 at the deliberate `NotImplementedError` from `migrate_legacy`.
+- The failing behavior test requires stable sequential IDs, byte-identical PEX/state copies, preservation of numeric observations and embedded graph feature values, relative canonical paths, and a Step300 ID-only split.
+
+## 2026-08-28T19:34:22+08:00 — T002 migration GREEN and export RED
+
+- Migration GREEN: the focused temporary-fixture migration test exited 0. It verified 2/2/2/1 counts, byte equality, stable IDs, preserved numeric record/graph values, relative paths, and an ID-only split.
+- Export RED: `python3 -m unittest tools.common.tests.test_dfcfc2_data.Dfcfc2DataTests.test_export_csv_derives_sample_node_and_edge_tables -v` exited 1 at the deliberate `NotImplementedError` from `export_dfcfc2`.
+- Required export behavior: three derived CSV projections (`samples.csv`, `node_features.csv`, and `capacitor_edges.csv`) and an explicit error for unsupported formats.
+
+## 2026-08-28T19:49:11+08:00 — T002 completed
+
+- Method: Superpowers executing-plans, test-driven-development, systematic-debugging, and verification-before-completion. User explicitly disabled subagents, so T002 was completed by the primary agent.
+- Root cause fixed during GREEN: the inspector used a `set` for expected payload paths, which silently hid duplicate `pex/state` paths. Added explicit duplicate-payload detection so duplicate physical payloads make `report.ok` false.
+- Migration command: `python3 -m tools.common.iot_workspace.data migrate-legacy --source datasets/dfcfc2_parasitic/current/dataset.json --step300-source datasets/dfcfc2_parasitic/step300_64/dataset.json --destination data/dfcfc2/modeling` exited 0 with `records=95 pex=95 states=95 step300=64 checksum_failures=0`.
+- Verification: `python3 -m unittest tools.common.tests.test_dfcfc2_data -v` exited 0; 4 tests ran and passed.
+- Verification: `./tools/data inspect-dfcfc2` exited 0 with `records=95 pex=95 states=95 step300=64 checksum_failures=0`.
+- Verification: `./tools/data export-dfcfc2 --format csv --output runs/data-export-smoke` exited 0 and produced `samples.csv`, `node_features.csv`, and `capacitor_edges.csv` under ignored `runs/` storage.
+- Tracking audit: `git check-ignore -v data/dfcfc2/modeling/samples/dfcfc2-0001/pex.spice` reports the scoped allow rule `!/data/dfcfc2/modeling/samples/**/pex.spice`; `git check-ignore -v runs/data-export-smoke/samples.csv` reports `/runs/`.
+- Count audit: `samples.jsonl` has 95 lines, `splits/all.txt` has 95 lines, `splits/step300.txt` has 64 lines, and `checksums.sha256` has 190 lines.
+- Artifacts: `tools/common/iot_workspace/data.py`, `tools/common/tests/test_dfcfc2_data.py`, `tools/data`, and `data/dfcfc2/modeling/`.

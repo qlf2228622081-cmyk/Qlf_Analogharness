@@ -11,7 +11,7 @@
 | task_id | title | status | depends_on | target | artifact | verify |
 |---|---|---|---|---|---|---|
 | T001 | Capture pre-migration invariants | completed | - | source dataset, GRPO, checkpoint | invariant test and source identity log | `python3 -m unittest tools.common.tests.test_workspace_invariants -v` |
-| T002 | Build canonical DFCFC2 data layout | pending | T001 | `data/dfcfc2/modeling` | canonical records, inspector, CLI | DFCFC2 unit tests and `tools/data inspect-dfcfc2` |
+| T002 | Build canonical DFCFC2 data layout | completed | T001 | `data/dfcfc2/modeling` | canonical records, inspector, CLI | DFCFC2 unit tests and `tools/data inspect-dfcfc2` |
 | T003 | Import frozen GRPO, MAGICAL, and main harness | pending | T001,T002 | `tools/{analoggym-grpo,magical,main-harness}` | frozen source trees and runtime inputs | imported-toolchain and harness tests |
 | T004 | Add stable paths and locked environment doctor | pending | T002,T003 | `tools/common`, `config` | resolver, lockfile, doctor | path/doctor tests and `tools/doctor` |
 | T005 | Create the supported DFCFC2 L0-L6 launcher | pending | T002,T003,T004 | `tools/main-harness/bin/run-dfcfc2` | launcher and integration tests | launcher tests and live L0-L6 run |

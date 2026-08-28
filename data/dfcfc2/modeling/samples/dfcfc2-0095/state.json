@@ -1,0 +1,1195 @@
+{
+  "acceptance_reward": -1.0,
+  "acceptance_reward_evaluation": {
+    "components": [],
+    "evaluated_stage": "pvt_sim",
+    "feasible": null,
+    "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+    "observation_only": true,
+    "physical_bonus": 0.0,
+    "reason": "performance_contract_unavailable",
+    "scalar": -1.0
+  },
+  "action_normalized": [
+    -0.5305371596762325,
+    -0.9720382634289919,
+    -1.0,
+    -0.052631578947368474,
+    0.020408163265306145,
+    -0.11578947368421044,
+    -1.0,
+    0.020408163265306145,
+    0.28421052631578947,
+    -0.052631578947368474,
+    1.0,
+    -0.34736842105263155,
+    -0.052631578947368474,
+    -0.61,
+    -0.26315789473684215,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    -1.0,
+    0.17894736842105252,
+    -1.0,
+    -0.3877551020408163,
+    -1.0,
+    -0.22105263157894728,
+    -1.0,
+    0.3894736842105262
+  ],
+  "artifacts": {
+    "candidate_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007",
+    "case_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case",
+    "config": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.json",
+    "layout_out_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout",
+    "net_identity_audit": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.net_identity_audit.json",
+    "netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.sp"
+  },
+  "assignments": {},
+  "candidate_id": "cand_0007",
+  "circuit_kind": "analoggym_amplifier",
+  "closure_level": "L6_post_layout_pvt",
+  "design_id": "leung_dfcfc2_pin_3",
+  "evidence": [
+    {
+      "artifact_hashes": {
+        "ACDC.log": "212bbd06900e103b8d452832894a09e233eb3c6808b93da1e8fc077f5325f430",
+        "Tran.log": "70ffbd34fb0f631e9f7208cb277a206686e0c39960e61fb17fd48bed84a4b188",
+        "acdc_testbench": "2f4211886b019f00f37b2157b90e79de263f8d7309089947c621252908255553",
+        "netlist": "0598d8c663bac57b040912e8115247e7f3edfe7919fa71eaa8e32d0e5d0ff81b",
+        "simulation_netlist": "ec7fee4ef04e761e4c6ad330d79e596e9c5eb3bd9b7600506293015a20a12c49",
+        "sky130_model_lib": "17c208a699228f5acb87bf59c09c22a4c4d3937b6766b4957737d34e8e075f64",
+        "tran_testbench": "3802593a081b81448227c6a11383d5168b73f3c0ddd5c418cad69451b7437c48"
+      },
+      "artifacts": {
+        "ACDC.log": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout/ACDC.log",
+        "Tran.log": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout/Tran.log",
+        "acdc_testbench": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout/leung_dfcfc2_pin_3_ACDC.cir",
+        "instantiated_subckt": "leung_dfcfc2_pin_3",
+        "instantiated_subckt_ports": "gnda,vdda,vinn,vinp,vout",
+        "measurement_ac_feedback": "1T_inductor_parallel_path_with_1T_series_capacitor",
+        "measurement_bias_mode": "internal_current_source",
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "measurement_load_cap_f": "5e-10",
+        "measurement_temp_c": "27.0",
+        "measurement_transient_feedback": "unity_gain",
+        "measurement_transient_pulse_width_s": "0.0002",
+        "measurement_vcm_v": "0.45",
+        "measurement_vdd_v": "1.8",
+        "netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.sp",
+        "proxy_metric_fields": "Active_Area",
+        "simulated_metric_fields": "FOML,FOMS,GBW,Power,dcgain,op_bias_current_a,op_bias_headroom_min_v,op_bias_voltage_v,op_output_dc_v,op_output_headroom_high_v,op_output_headroom_low_v,op_output_headroom_min_v,op_power_consistency_error_fraction,op_power_from_supply_mw,op_supply_current_a,phase_at_unity_raw_deg,settlingTime",
+        "simulation_corner": "tt",
+        "simulation_model_corner": "tt",
+        "simulation_netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout/leung_dfcfc2_pin_3_cand_0007.ngspice_units.sp",
+        "simulation_temp_c": "27.0",
+        "simulation_template": "analoggym_amplifier_reference_v1",
+        "simulation_vdd": "1.8",
+        "sky130_model_lib": "/home/qlf/.ciel/ciel/sky130/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/sky130A/libs.tech/ngspice/sky130.lib.spice",
+        "tran_testbench": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout/leung_dfcfc2_pin_3_Tran.cir"
+      },
+      "candidate_id": "cand_0007",
+      "fidelity": "E0",
+      "messages": [],
+      "metric_validity": {
+        "Active_Area": {
+          "reason": "inferred_proxy_metric",
+          "valid": false
+        },
+        "FOML": {
+          "reason": "measured",
+          "valid": true
+        },
+        "FOMS": {
+          "reason": "measured",
+          "valid": true
+        },
+        "GBW": {
+          "reason": "measured",
+          "valid": true
+        },
+        "Power": {
+          "reason": "measured",
+          "valid": true
+        },
+        "dcgain": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_current_a": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_headroom_min_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_voltage_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_dc_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_high_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_low_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_min_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_power_consistency_error_fraction": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_power_from_supply_mw": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_supply_current_a": {
+          "reason": "measured",
+          "valid": true
+        },
+        "phase_at_unity_raw_deg": {
+          "reason": "measured",
+          "valid": true
+        },
+        "phase_margin": {
+          "reason": "phase_margin_outside_range",
+          "reported_as": "phase_at_unity_raw_deg",
+          "valid": false
+        },
+        "settlingTime": {
+          "reason": "measured",
+          "valid": true
+        }
+      },
+      "metrics": {
+        "Active_Area": 1.0,
+        "FOML": 0.00030551959760268335,
+        "FOMS": 3055195.9760268335,
+        "GBW": 83797.965335678,
+        "Power": 0.0274280164,
+        "dcgain": 116.850006,
+        "op_bias_current_a": 1.52377869e-05,
+        "op_bias_headroom_min_v": 0.450222378,
+        "op_bias_voltage_v": 0.450222378,
+        "op_output_dc_v": 0.450222378,
+        "op_output_headroom_high_v": 1.349777622,
+        "op_output_headroom_low_v": 0.450222378,
+        "op_output_headroom_min_v": 0.450222378,
+        "op_power_consistency_error_fraction": 7.291813552647884e-10,
+        "op_power_from_supply_mw": 0.02742801642,
+        "op_supply_current_a": 1.52377869e-05,
+        "phase_at_unity_raw_deg": 81.06484599502126,
+        "settlingTime": 1.76243506e-05
+      },
+      "physical_feedback": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "provenance": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "stage": "pre_sim",
+      "status": "pass",
+      "timestamp": "2026-08-21T18:04:34Z",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_hashes": {},
+      "artifacts": {
+        "corner_dirs": "{\"ff_1v98_-25C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout_pvt/ff_1v98_-25C\", \"ss_1v62_125C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout_pvt/ss_1v62_125C\", \"tt_1v8_27C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout_pvt/tt_1v8_27C\"}",
+        "corner_evidence": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/pre_layout_pvt/corner_evidence.json",
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1"
+      },
+      "candidate_id": "cand_0007",
+      "fidelity": "E1",
+      "messages": [],
+      "metric_validity": {
+        "Active_Area": {
+          "invalid_corners": {
+            "ff_1v98_-25C": "inferred_proxy_metric",
+            "ss_1v62_125C": "inferred_proxy_metric",
+            "tt_1v8_27C": "inferred_proxy_metric"
+          },
+          "reason": "pvt_corner_metric_invalid",
+          "valid": false
+        },
+        "FOML": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "FOMS": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "GBW": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "Power": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "dcgain": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_current_a": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_headroom_min_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_voltage_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_dc_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_high_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_low_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_min_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_power_consistency_error_fraction": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_power_from_supply_mw": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_supply_current_a": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "phase_at_unity_raw_deg": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "phase_margin": {
+          "invalid_corners": {
+            "ff_1v98_-25C": "phase_margin_outside_range",
+            "ss_1v62_125C": "phase_margin_outside_range",
+            "tt_1v8_27C": "phase_margin_outside_range"
+          },
+          "reason": "pvt_corner_metric_invalid",
+          "valid": false
+        },
+        "settlingTime": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        }
+      },
+      "metrics": {
+        "FOML": 0.00027363818334595857,
+        "FOMS": 2736381.8334595854,
+        "GBW": 67031.23906339791,
+        "Power": 0.0244963032,
+        "dcgain": 115.372472,
+        "op_bias_current_a": 1.51211748e-05,
+        "op_bias_headroom_min_v": 0.405247326,
+        "op_bias_voltage_v": 0.405247326,
+        "op_output_dc_v": 0.405247326,
+        "op_output_headroom_high_v": 1.214752674,
+        "op_output_headroom_low_v": 0.405247326,
+        "op_output_headroom_min_v": 0.405247326,
+        "op_power_consistency_error_fraction": 7.291813552647884e-10,
+        "op_power_from_supply_mw": 0.024496303176000003,
+        "op_supply_current_a": 1.51211748e-05,
+        "phase_at_unity_raw_deg": 80.35265746588858,
+        "pvt_max_FOML": 0.00032769683687661227,
+        "pvt_max_FOMS": 3276968.3687661225,
+        "pvt_max_GBW": 100123.802720529,
+        "pvt_max_Power": 0.0305537898,
+        "pvt_max_dcgain": 118.067193,
+        "pvt_max_op_bias_current_a": 1.5431207e-05,
+        "pvt_max_op_bias_headroom_min_v": 0.495184684,
+        "pvt_max_op_bias_voltage_v": 0.495184684,
+        "pvt_max_op_output_dc_v": 0.495184684,
+        "pvt_max_op_output_headroom_high_v": 1.484815316,
+        "pvt_max_op_output_headroom_low_v": 0.495184684,
+        "pvt_max_op_output_headroom_min_v": 0.495184684,
+        "pvt_max_op_power_consistency_error_fraction": 1.963749777047408e-09,
+        "pvt_max_op_power_from_supply_mw": 0.03055378986,
+        "pvt_max_op_supply_current_a": 1.5431207e-05,
+        "pvt_max_phase_at_unity_raw_deg": 82.1051776488978,
+        "pvt_max_settlingTime": 2.1590658399999998e-05,
+        "pvt_min_FOML": 0.00027363818334595857,
+        "pvt_min_FOMS": 2736381.8334595854,
+        "pvt_min_GBW": 67031.23906339791,
+        "pvt_min_Power": 0.0244963032,
+        "pvt_min_dcgain": 115.372472,
+        "pvt_min_op_bias_current_a": 1.51211748e-05,
+        "pvt_min_op_bias_headroom_min_v": 0.405247326,
+        "pvt_min_op_bias_voltage_v": 0.405247326,
+        "pvt_min_op_output_dc_v": 0.405247326,
+        "pvt_min_op_output_headroom_high_v": 1.214752674,
+        "pvt_min_op_output_headroom_low_v": 0.405247326,
+        "pvt_min_op_output_headroom_min_v": 0.405247326,
+        "pvt_min_op_power_consistency_error_fraction": 7.291813552647884e-10,
+        "pvt_min_op_power_from_supply_mw": 0.024496303176000003,
+        "pvt_min_op_supply_current_a": 1.51211748e-05,
+        "pvt_min_phase_at_unity_raw_deg": 80.35265746588858,
+        "pvt_min_settlingTime": 1.4797239000000008e-05,
+        "pvt_passed_corners": 3,
+        "pvt_total_corners": 3,
+        "settlingTime": 1.4797239000000008e-05
+      },
+      "physical_feedback": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "pvt_corner_statuses": {
+          "ff_1v98_-25C": "pass",
+          "ss_1v62_125C": "pass",
+          "tt_1v8_27C": "pass"
+        },
+        "pvt_corners": [
+          {
+            "model_corner": "tt",
+            "name": "tt_1v8_27C",
+            "temp_c": 27.0,
+            "vcm": 0.45,
+            "vdd": 1.8
+          },
+          {
+            "model_corner": "ss",
+            "name": "ss_1v62_125C",
+            "temp_c": 125.0,
+            "vcm": 0.405,
+            "vdd": 1.62
+          },
+          {
+            "model_corner": "ff",
+            "name": "ff_1v98_-25C",
+            "temp_c": -25.0,
+            "vcm": 0.495,
+            "vdd": 1.98
+          }
+        ],
+        "pvt_require_all_corners": true,
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "provenance": {},
+      "stage": "pre_pvt_sim",
+      "status": "pass",
+      "timestamp": "2026-08-21T18:06:35Z",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_hashes": {},
+      "artifacts": {
+        "layout_config": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.layout_mos_only.json",
+        "layout_netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.layout_mos_only.sp",
+        "layout_projection_report": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.layout_mos_only.report.json",
+        "out_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout",
+        "raw_extracted_netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout/leung_dfcfc2_pin_3_extracted.raw.spice",
+        "run_log": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout/layout_adapter_run.log",
+        "summary": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout/summary.md"
+      },
+      "candidate_id": "cand_0007",
+      "fidelity": "E2",
+      "messages": [],
+      "metric_validity": {},
+      "metrics": {
+        "drc_count": 0,
+        "failed_stage": null,
+        "layout_input_mode": "mos_only_projection",
+        "layout_projection_dropped_passives": 2,
+        "lvs_match": "yes",
+        "lvs_mode": null,
+        "magical_disable_power_stripe": null,
+        "magical_passive_placement_offset_x_dbu": null,
+        "magical_passive_placement_offset_y_dbu": null,
+        "magical_power_stripe_extra_dbu": null,
+        "magical_power_stripe_extra_grid": null,
+        "magical_power_stripe_passive_keep_out_dbu": null,
+        "magical_router_passive_obstruction_layers": null,
+        "magical_router_passive_obstruction_margin_dbu": null,
+        "magical_sanitize_place_gds_for_router": null,
+        "magical_skip_router_parse_gds": null,
+        "magical_skip_top_power_route": null,
+        "magical_split_power_stripe_around_passives": null,
+        "message": null,
+        "netgen_exit_status": 0,
+        "pex_caps": 127,
+        "pex_output_node": "vout",
+        "pex_total_cap_ff": 3169.88,
+        "pipeline_status": null
+      },
+      "physical_feedback": {
+        "drc_count": 0,
+        "failed_stage": null,
+        "layout_input_mode": "mos_only_projection",
+        "layout_pipeline_returncode": 0,
+        "layout_projection_dropped_passives": 2,
+        "lvs_match": "yes",
+        "lvs_mode": null,
+        "lvs_scope_note": "MOS-only projection; passive-aware LVS/PEX is not claimed.",
+        "magical_disable_power_stripe": null,
+        "magical_passive_placement_offset_x_dbu": null,
+        "magical_passive_placement_offset_y_dbu": null,
+        "magical_power_stripe_extra_dbu": null,
+        "magical_power_stripe_extra_grid": null,
+        "magical_power_stripe_passive_keep_out_dbu": null,
+        "magical_router_passive_obstruction_layers": null,
+        "magical_router_passive_obstruction_margin_dbu": null,
+        "magical_sanitize_place_gds_for_router": null,
+        "magical_skip_router_parse_gds": null,
+        "magical_skip_top_power_route": null,
+        "magical_split_power_stripe_around_passives": null,
+        "message": null,
+        "netgen_exit_status": 0,
+        "passive_overlay_scope": "hybrid_passive_overlay_for_post_layout_simulation",
+        "pex_caps": 127,
+        "pex_output_node": "vout",
+        "pex_total_cap_ff": 3169.88,
+        "pipeline_status": null,
+        "runtime_failure": false,
+        "runtime_failure_reason": null,
+        "symmetry_constraint_waivers": [
+          [
+            "xm15",
+            "xm14"
+          ]
+        ],
+        "verification_scope": "mos_only_projection"
+      },
+      "provenance": {},
+      "stage": "layout_verification",
+      "status": "pass",
+      "timestamp": "2026-08-21T18:07:25Z",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_hashes": {
+        "ACDC.log": "e997ac97fdaff8a6c87150e1fa8b18efc730030b766f2f092deda623b0dff296",
+        "Tran.log": "062655a5897c43b321cd374d9e291e7a9735005036ff401871e786cf018e2a49",
+        "acdc_testbench": "7e35bf7083f20ce6f92f2aa547c7b4ffa860adf622fe3c4c5ef3f2044a099486",
+        "netlist": "19a57d0079146af75d40f3eafd28f7d6c65a5e552e30e4d279e0e31b39c7b095",
+        "postlayout_passive_overlay_manifest": "4e7675d8edae6b642da252b8ed92540fa4acf0388b68302d8c994bfb325c71e5",
+        "postlayout_passive_overlay_source": "0598d8c663bac57b040912e8115247e7f3edfe7919fa71eaa8e32d0e5d0ff81b",
+        "simulation_netlist": "1d789d9f14687f4d80b07be6b10c598d11fda79950e61455c875854b839f4cdc",
+        "sky130_model_lib": "17c208a699228f5acb87bf59c09c22a4c4d3937b6766b4957737d34e8e075f64",
+        "tran_testbench": "09f5dd51f5b6a9e392cd61851140ba1b0330c93b0c3ceb8b5d1abd4fb5a8b391"
+      },
+      "artifacts": {
+        "ACDC.log": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/ACDC.log",
+        "Tran.log": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/Tran.log",
+        "acdc_testbench": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/leung_dfcfc2_pin_3_ACDC.cir",
+        "instantiated_subckt": "leung_dfcfc2_pin_3_flat",
+        "instantiated_subckt_ports": "gnda,vdda,vinn,vinp,vout",
+        "measurement_ac_feedback": "1T_inductor_parallel_path_with_1T_series_capacitor",
+        "measurement_bias_mode": "internal_current_source",
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "measurement_load_cap_f": "5e-10",
+        "measurement_temp_c": "27.0",
+        "measurement_transient_feedback": "unity_gain",
+        "measurement_transient_pulse_width_s": "0.0002",
+        "measurement_vcm_v": "0.45",
+        "measurement_vdd_v": "1.8",
+        "netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/layout/leung_dfcfc2_pin_3_extracted.raw.spice",
+        "postlayout_bias_source_overlay_count": "1",
+        "postlayout_mos_geometry_extracted_count": "553",
+        "postlayout_mos_geometry_mismatch_count": "0",
+        "postlayout_mos_geometry_mismatches": "[]",
+        "postlayout_mos_geometry_source_count": "26",
+        "postlayout_mos_geometry_status": "pass",
+        "postlayout_mos_geometry_unmatched_instances": "[]",
+        "postlayout_passive_overlay": "True",
+        "postlayout_passive_overlay_collapsed_cap_count": "0",
+        "postlayout_passive_overlay_collapsed_caps": "[]",
+        "postlayout_passive_overlay_count": "2",
+        "postlayout_passive_overlay_manifest": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/passive_overlay_manifest.json",
+        "postlayout_passive_overlay_parameter_line_count": "1",
+        "postlayout_passive_overlay_scope": "extracted_mos_parasitics_with_deduplicated_projected_source_passives_and_internal_bias_sources",
+        "postlayout_passive_overlay_source": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.sp",
+        "proxy_metric_fields": "Active_Area",
+        "simulated_metric_fields": "FOML,FOMS,GBW,Power,dcgain,op_bias_current_a,op_bias_headroom_min_v,op_bias_voltage_v,op_output_dc_v,op_output_headroom_high_v,op_output_headroom_low_v,op_output_headroom_min_v,op_power_consistency_error_fraction,op_power_from_supply_mw,op_supply_current_a,phase_at_unity_raw_deg,settlingTime",
+        "simulation_corner": "tt",
+        "simulation_model_corner": "tt",
+        "simulation_netlist": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/leung_dfcfc2_pin_3_extracted.raw.hybrid_passives.ngspice_units.spice",
+        "simulation_temp_c": "27.0",
+        "simulation_template": "analoggym_amplifier_reference_v1",
+        "simulation_vdd": "1.8",
+        "sky130_model_lib": "/home/qlf/.ciel/ciel/sky130/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/sky130A/libs.tech/ngspice/sky130.lib.spice",
+        "tran_testbench": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/leung_dfcfc2_pin_3_Tran.cir"
+      },
+      "candidate_id": "cand_0007",
+      "fidelity": "E3",
+      "messages": [],
+      "metric_validity": {
+        "Active_Area": {
+          "reason": "inferred_proxy_metric",
+          "valid": false
+        },
+        "FOML": {
+          "reason": "measured",
+          "valid": true
+        },
+        "FOMS": {
+          "reason": "measured",
+          "valid": true
+        },
+        "GBW": {
+          "reason": "measured",
+          "valid": true
+        },
+        "Power": {
+          "reason": "measured",
+          "valid": true
+        },
+        "dcgain": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_current_a": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_headroom_min_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_bias_voltage_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_dc_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_high_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_low_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_output_headroom_min_v": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_power_consistency_error_fraction": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_power_from_supply_mw": {
+          "reason": "measured",
+          "valid": true
+        },
+        "op_supply_current_a": {
+          "reason": "measured",
+          "valid": true
+        },
+        "phase_at_unity_raw_deg": {
+          "reason": "measured",
+          "valid": true
+        },
+        "phase_margin": {
+          "reason": "phase_margin_outside_range",
+          "reported_as": "phase_at_unity_raw_deg",
+          "valid": false
+        },
+        "settlingTime": {
+          "reason": "measured",
+          "valid": true
+        }
+      },
+      "metrics": {
+        "Active_Area": 1.0,
+        "FOML": 0.00030724518812775967,
+        "FOMS": 3072451.881277597,
+        "GBW": 84271.26611830617,
+        "Power": 0.0274280182,
+        "dcgain": 116.820936,
+        "op_bias_current_a": 1.52377879e-05,
+        "op_bias_headroom_min_v": 0.450222378,
+        "op_bias_voltage_v": 0.450222378,
+        "op_output_dc_v": 0.450222378,
+        "op_output_headroom_high_v": 1.349777622,
+        "op_output_headroom_low_v": 0.450222378,
+        "op_output_headroom_min_v": 0.450222378,
+        "op_power_consistency_error_fraction": 7.291814339041013e-10,
+        "op_power_from_supply_mw": 0.027428018220000003,
+        "op_supply_current_a": 1.52377879e-05,
+        "phase_at_unity_raw_deg": 80.68795451239134,
+        "settlingTime": 1.71816857e-05
+      },
+      "physical_feedback": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "postlayout_bias_source_overlay_count": 1,
+        "postlayout_mos_geometry_extracted_count": 553,
+        "postlayout_mos_geometry_mismatch_count": 0,
+        "postlayout_mos_geometry_mismatches": [],
+        "postlayout_mos_geometry_source_count": 26,
+        "postlayout_mos_geometry_status": "pass",
+        "postlayout_mos_geometry_unmatched_instances": [],
+        "postlayout_passive_overlay": true,
+        "postlayout_passive_overlay_collapsed_cap_count": 0,
+        "postlayout_passive_overlay_collapsed_caps": [],
+        "postlayout_passive_overlay_count": 2,
+        "postlayout_passive_overlay_manifest": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout/passive_overlay_manifest.json",
+        "postlayout_passive_overlay_parameter_line_count": 1,
+        "postlayout_passive_overlay_scope": "extracted_mos_parasitics_with_deduplicated_projected_source_passives_and_internal_bias_sources",
+        "postlayout_passive_overlay_source": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/case/leung_dfcfc2_pin_3_cand_0007.sp",
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "provenance": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "stage": "post_sim",
+      "status": "pass",
+      "timestamp": "2026-08-21T18:08:33Z",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_hashes": {},
+      "artifacts": {
+        "corner_dirs": "{\"ff_1v98_-25C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout_pvt/ff_1v98_-25C\", \"ss_1v62_125C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout_pvt/ss_1v62_125C\", \"tt_1v8_27C\": \"/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout_pvt/tt_1v8_27C\"}",
+        "corner_evidence": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_amplifier_coverage_v1/a/leung_dfcfc2_pin_3/cand_0007/sim/post_layout_pvt/corner_evidence.json",
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1"
+      },
+      "candidate_id": "cand_0007",
+      "fidelity": "E4",
+      "messages": [],
+      "metric_validity": {
+        "Active_Area": {
+          "invalid_corners": {
+            "ff_1v98_-25C": "inferred_proxy_metric",
+            "ss_1v62_125C": "inferred_proxy_metric",
+            "tt_1v8_27C": "inferred_proxy_metric"
+          },
+          "reason": "pvt_corner_metric_invalid",
+          "valid": false
+        },
+        "FOML": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "FOMS": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "GBW": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "Power": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "dcgain": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_current_a": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_headroom_min_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_bias_voltage_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_dc_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_high_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_low_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_output_headroom_min_v": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_power_consistency_error_fraction": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_power_from_supply_mw": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "op_supply_current_a": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "phase_at_unity_raw_deg": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        },
+        "phase_margin": {
+          "invalid_corners": {
+            "ff_1v98_-25C": "phase_margin_outside_range",
+            "ss_1v62_125C": "phase_margin_outside_range",
+            "tt_1v8_27C": "phase_margin_outside_range"
+          },
+          "reason": "pvt_corner_metric_invalid",
+          "valid": false
+        },
+        "settlingTime": {
+          "reason": "measured_all_pvt_corners",
+          "valid": true
+        }
+      },
+      "metrics": {
+        "FOML": 0.00027493470012935695,
+        "FOMS": 2749347.0012935693,
+        "GBW": 67348.37365592425,
+        "Power": 0.0244961344,
+        "dcgain": 115.339982,
+        "op_bias_current_a": 1.51210706e-05,
+        "op_bias_headroom_min_v": 0.405247327,
+        "op_bias_voltage_v": 0.405247327,
+        "op_output_dc_v": 0.405247327,
+        "op_output_headroom_high_v": 1.214752673,
+        "op_output_headroom_low_v": 0.405247327,
+        "op_output_headroom_min_v": 0.405247327,
+        "op_power_consistency_error_fraction": 7.291814339041013e-10,
+        "op_power_from_supply_mw": 0.024496134372000003,
+        "op_supply_current_a": 1.51210706e-05,
+        "phase_at_unity_raw_deg": 79.95522738659508,
+        "pvt_max_FOML": 0.0003296911728832997,
+        "pvt_max_FOMS": 3296911.7288329965,
+        "pvt_max_GBW": 100733.15454574143,
+        "pvt_max_Power": 0.0305537918,
+        "pvt_max_dcgain": 118.040285,
+        "pvt_max_op_bias_current_a": 1.5431208e-05,
+        "pvt_max_op_bias_headroom_min_v": 0.495184684,
+        "pvt_max_op_bias_voltage_v": 0.495184684,
+        "pvt_max_op_output_dc_v": 0.495184684,
+        "pvt_max_op_output_headroom_high_v": 1.484815316,
+        "pvt_max_op_output_headroom_low_v": 0.495184684,
+        "pvt_max_op_output_headroom_min_v": 0.495184684,
+        "pvt_max_op_power_consistency_error_fraction": 1.3091664710434149e-09,
+        "pvt_max_op_power_from_supply_mw": 0.03055379184,
+        "pvt_max_op_supply_current_a": 1.5431208e-05,
+        "pvt_max_phase_at_unity_raw_deg": 81.77160306048958,
+        "pvt_max_settlingTime": 2.2343297799999998e-05,
+        "pvt_min_FOML": 0.00027493470012935695,
+        "pvt_min_FOMS": 2749347.0012935693,
+        "pvt_min_GBW": 67348.37365592425,
+        "pvt_min_Power": 0.0244961344,
+        "pvt_min_dcgain": 115.339982,
+        "pvt_min_op_bias_current_a": 1.51210706e-05,
+        "pvt_min_op_bias_headroom_min_v": 0.405247327,
+        "pvt_min_op_bias_voltage_v": 0.405247327,
+        "pvt_min_op_output_dc_v": 0.405247327,
+        "pvt_min_op_output_headroom_high_v": 1.214752673,
+        "pvt_min_op_output_headroom_low_v": 0.405247327,
+        "pvt_min_op_output_headroom_min_v": 0.405247327,
+        "pvt_min_op_power_consistency_error_fraction": 7.291814339041013e-10,
+        "pvt_min_op_power_from_supply_mw": 0.024496134372000003,
+        "pvt_min_op_supply_current_a": 1.51210706e-05,
+        "pvt_min_phase_at_unity_raw_deg": 79.95522738659508,
+        "pvt_min_settlingTime": 1.71816857e-05,
+        "pvt_passed_corners": 3,
+        "pvt_total_corners": 3,
+        "settlingTime": 1.71816857e-05
+      },
+      "physical_feedback": {
+        "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+        "pvt_corner_statuses": {
+          "ff_1v98_-25C": "pass",
+          "ss_1v62_125C": "pass",
+          "tt_1v8_27C": "pass"
+        },
+        "pvt_corners": [
+          {
+            "model_corner": "tt",
+            "name": "tt_1v8_27C",
+            "temp_c": 27.0,
+            "vcm": 0.45,
+            "vdd": 1.8
+          },
+          {
+            "model_corner": "ss",
+            "name": "ss_1v62_125C",
+            "temp_c": 125.0,
+            "vcm": 0.405,
+            "vdd": 1.62
+          },
+          {
+            "model_corner": "ff",
+            "name": "ff_1v98_-25C",
+            "temp_c": -25.0,
+            "vcm": 0.495,
+            "vdd": 1.98
+          }
+        ],
+        "pvt_require_all_corners": true,
+        "simulation_template": "analoggym_amplifier_reference_v1"
+      },
+      "provenance": {},
+      "stage": "pvt_sim",
+      "status": "pass",
+      "timestamp": "2026-08-21T18:11:46Z",
+      "verification_scope": "mos_only_projection"
+    }
+  ],
+  "feedback_requests": [],
+  "learning_reward": -1.0,
+  "learning_reward_evaluation": {
+    "acceptance": {
+      "evaluated_stage": "pvt_sim",
+      "evidence_status": "pass",
+      "feasible": null,
+      "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+      "metrics": {
+        "FOML": 0.00027493470012935695,
+        "FOMS": 2749347.0012935693,
+        "GBW": 67348.37365592425,
+        "Power": 0.0244961344,
+        "dcgain": 115.339982,
+        "op_bias_current_a": 1.51210706e-05,
+        "op_bias_headroom_min_v": 0.405247327,
+        "op_bias_voltage_v": 0.405247327,
+        "op_output_dc_v": 0.405247327,
+        "op_output_headroom_high_v": 1.214752673,
+        "op_output_headroom_low_v": 0.405247327,
+        "op_output_headroom_min_v": 0.405247327,
+        "op_power_consistency_error_fraction": 7.291814339041013e-10,
+        "op_power_from_supply_mw": 0.024496134372000003,
+        "op_supply_current_a": 1.51210706e-05,
+        "phase_at_unity_raw_deg": 79.95522738659508,
+        "pvt_max_FOML": 0.0003296911728832997,
+        "pvt_max_FOMS": 3296911.7288329965,
+        "pvt_max_GBW": 100733.15454574143,
+        "pvt_max_Power": 0.0305537918,
+        "pvt_max_dcgain": 118.040285,
+        "pvt_max_op_bias_current_a": 1.5431208e-05,
+        "pvt_max_op_bias_headroom_min_v": 0.495184684,
+        "pvt_max_op_bias_voltage_v": 0.495184684,
+        "pvt_max_op_output_dc_v": 0.495184684,
+        "pvt_max_op_output_headroom_high_v": 1.484815316,
+        "pvt_max_op_output_headroom_low_v": 0.495184684,
+        "pvt_max_op_output_headroom_min_v": 0.495184684,
+        "pvt_max_op_power_consistency_error_fraction": 1.3091664710434149e-09,
+        "pvt_max_op_power_from_supply_mw": 0.03055379184,
+        "pvt_max_op_supply_current_a": 1.5431208e-05,
+        "pvt_max_phase_at_unity_raw_deg": 81.77160306048958,
+        "pvt_max_settlingTime": 2.2343297799999998e-05,
+        "pvt_min_FOML": 0.00027493470012935695,
+        "pvt_min_FOMS": 2749347.0012935693,
+        "pvt_min_GBW": 67348.37365592425,
+        "pvt_min_Power": 0.0244961344,
+        "pvt_min_dcgain": 115.339982,
+        "pvt_min_op_bias_current_a": 1.51210706e-05,
+        "pvt_min_op_bias_headroom_min_v": 0.405247327,
+        "pvt_min_op_bias_voltage_v": 0.405247327,
+        "pvt_min_op_output_dc_v": 0.405247327,
+        "pvt_min_op_output_headroom_high_v": 1.214752673,
+        "pvt_min_op_output_headroom_low_v": 0.405247327,
+        "pvt_min_op_output_headroom_min_v": 0.405247327,
+        "pvt_min_op_power_consistency_error_fraction": 7.291814339041013e-10,
+        "pvt_min_op_power_from_supply_mw": 0.024496134372000003,
+        "pvt_min_op_supply_current_a": 1.51210706e-05,
+        "pvt_min_phase_at_unity_raw_deg": 79.95522738659508,
+        "pvt_min_settlingTime": 1.71816857e-05,
+        "pvt_passed_corners": 3,
+        "pvt_total_corners": 3,
+        "settlingTime": 1.71816857e-05
+      },
+      "observation_only": true,
+      "violations": []
+    },
+    "components": [],
+    "evaluated_stage": "pvt_sim",
+    "feasible": null,
+    "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+    "mode": "strict_capped",
+    "observation_only": true,
+    "physical_bonus": 0.0,
+    "reason": "performance_contract_unavailable",
+    "scalar": -1.0
+  },
+  "optimizer_metadata": {
+    "legalized_changes": {
+      "mosfet_10_1_w_gm4_pmos": {
+        "after": 6.6,
+        "before": 6.6000000000000005
+      },
+      "mosfet_23_2_w_load2_nmos": {
+        "after": 6.1,
+        "before": 6.1000000000000005
+      },
+      "mosfet_8_2_w_gm1_pmos": {
+        "after": 7.1,
+        "before": 7.1000000000000005
+      }
+    },
+    "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+    "proposal_mode": "isolated_source_candidate_promotion",
+    "requested_overrides": {},
+    "source_candidate": "grpo_leung_dfcfc2_0001",
+    "source_closure_level": "L0_ingest_contract_checked",
+    "source_contract_change_authorized": false,
+    "source_contract_changed": false,
+    "source_measurement_contracts": [],
+    "source_optimizer_metadata": {
+      "action_names": [
+        "mosfet_0_8_w_biascm_pmos",
+        "mosfet_0_8_l_biascm_pmos",
+        "mosfet_0_8_m_biascm_pmos",
+        "mosfet_8_2_w_gm1_pmos",
+        "mosfet_8_2_l_gm1_pmos",
+        "mosfet_8_2_m_gm1_pmos",
+        "mosfet_10_1_w_gm4_pmos",
+        "mosfet_10_1_l_gm4_pmos",
+        "mosfet_10_1_m_gm4_pmos",
+        "mosfet_11_1_w_gm2_pmos",
+        "mosfet_11_1_l_gm2_pmos",
+        "mosfet_11_1_m_gm2_pmos",
+        "mosfet_12_1_w_gmf2_pmos",
+        "mosfet_12_1_l_gmf2_pmos",
+        "mosfet_12_1_m_gmf2_pmos",
+        "mosfet_18_7_w_biascm_nmos",
+        "mosfet_18_7_l_biascm_nmos",
+        "mosfet_18_7_m_biascm_nmos",
+        "mosfet_23_2_w_load2_nmos",
+        "mosfet_23_2_l_load2_nmos",
+        "mosfet_23_2_m_load2_nmos",
+        "mosfet_25_1_w_gm3_nmos",
+        "mosfet_25_1_l_gm3_nmos",
+        "mosfet_25_1_m_gm3_nmos",
+        "current_0_bias",
+        "capacitor_0",
+        "capacitor_1"
+      ],
+      "action_space_contract_id": "amp_dfcfc2_to_leung_dfcfc2_pin_3.analoggym_action_space_v1",
+      "action_vector": [
+        4.7,
+        5.0,
+        26,
+        7.1000000000000005,
+        4.2,
+        1,
+        6.6000000000000005,
+        0.5,
+        26,
+        3.6,
+        5.0,
+        50,
+        4.0,
+        5.0,
+        178,
+        0.5,
+        0.5,
+        1,
+        6.1000000000000005,
+        0.5,
+        1,
+        0.5,
+        0.5,
+        16,
+        1.0,
+        16.0,
+        1.0
+      ],
+      "complete_sizing_count": 27,
+      "family_id": "leung_dfcfc2_pin_3__fresh_local_grpo_smoke_20260821_second_candidate",
+      "manifest_schema_version": "analog_harness.sizing_candidate_manifest.v1",
+      "parent_candidate_id": "grpo_amp_dfcfc2_20260821-204623_tt_0002",
+      "provenance": {
+        "action_space_contract_id": "amp_dfcfc2_to_leung_dfcfc2_pin_3.analoggym_action_space_v1",
+        "generator": "analoggym_grpo_manifest",
+        "grpo_evaluation_source": null,
+        "grpo_performance": {
+          "Active Area": 183.70957652240125,
+          "FOML": 133.46536378286078,
+          "FOMS": 167.85286320952392,
+          "GBW": 46037.27,
+          "PSRR": -77.72347,
+          "Power": 0.027427158,
+          "cmrrdc": -88.52181,
+          "dcgain": 112.6784,
+          "phase_margin (deg)": 87.35932,
+          "setting_time": 0.00019959177366618038,
+          "sr": 0.0366057562
+        },
+        "grpo_pm_feasible": null,
+        "grpo_pm_violation": null,
+        "grpo_reward": null,
+        "grpo_source": {},
+        "grpo_training_reward": null,
+        "mapping_contract": "amp_dfcfc2_to_stage3_leung_dfcfc2_v1",
+        "original_candidate_id": "grpo_amp_dfcfc2_20260821-204623_tt_0002",
+        "original_circuit": "amp_dfcfc2",
+        "target_design_id": "leung_dfcfc2_pin_3"
+      },
+      "provided_sizing_count": 27,
+      "sizing_units": {
+        "capacitor_0": "p",
+        "capacitor_1": "p",
+        "current_0_bias": "u",
+        "mosfet_0_8_l_biascm_pmos": "u",
+        "mosfet_0_8_m_biascm_pmos": "count",
+        "mosfet_0_8_w_biascm_pmos": "u",
+        "mosfet_10_1_l_gm4_pmos": "u",
+        "mosfet_10_1_m_gm4_pmos": "count",
+        "mosfet_10_1_w_gm4_pmos": "u",
+        "mosfet_11_1_l_gm2_pmos": "u",
+        "mosfet_11_1_m_gm2_pmos": "count",
+        "mosfet_11_1_w_gm2_pmos": "u",
+        "mosfet_12_1_l_gmf2_pmos": "u",
+        "mosfet_12_1_m_gmf2_pmos": "count",
+        "mosfet_12_1_w_gmf2_pmos": "u",
+        "mosfet_18_7_l_biascm_nmos": "u",
+        "mosfet_18_7_m_biascm_nmos": "count",
+        "mosfet_18_7_w_biascm_nmos": "u",
+        "mosfet_23_2_l_load2_nmos": "u",
+        "mosfet_23_2_m_load2_nmos": "count",
+        "mosfet_23_2_w_load2_nmos": "u",
+        "mosfet_25_1_l_gm3_nmos": "u",
+        "mosfet_25_1_m_gm3_nmos": "count",
+        "mosfet_25_1_w_gm3_nmos": "u",
+        "mosfet_8_2_l_gm1_pmos": "u",
+        "mosfet_8_2_m_gm1_pmos": "count",
+        "mosfet_8_2_w_gm1_pmos": "u"
+      },
+      "source_type": "grpo_export"
+    },
+    "source_state": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_smoke_l1_l6_admission_20260822_v1/prepared_second/source_states/grpo_leung_dfcfc2_0001.source_state.json"
+  },
+  "optimizer_source": "isolated_source_candidate_promotion",
+  "performance_evaluation": {
+    "evaluated_stage": "pvt_sim",
+    "evidence_status": "pass",
+    "feasible": null,
+    "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+    "metrics": {
+      "FOML": 0.00027493470012935695,
+      "FOMS": 2749347.0012935693,
+      "GBW": 67348.37365592425,
+      "Power": 0.0244961344,
+      "dcgain": 115.339982,
+      "op_bias_current_a": 1.51210706e-05,
+      "op_bias_headroom_min_v": 0.405247327,
+      "op_bias_voltage_v": 0.405247327,
+      "op_output_dc_v": 0.405247327,
+      "op_output_headroom_high_v": 1.214752673,
+      "op_output_headroom_low_v": 0.405247327,
+      "op_output_headroom_min_v": 0.405247327,
+      "op_power_consistency_error_fraction": 7.291814339041013e-10,
+      "op_power_from_supply_mw": 0.024496134372000003,
+      "op_supply_current_a": 1.51210706e-05,
+      "phase_at_unity_raw_deg": 79.95522738659508,
+      "pvt_max_FOML": 0.0003296911728832997,
+      "pvt_max_FOMS": 3296911.7288329965,
+      "pvt_max_GBW": 100733.15454574143,
+      "pvt_max_Power": 0.0305537918,
+      "pvt_max_dcgain": 118.040285,
+      "pvt_max_op_bias_current_a": 1.5431208e-05,
+      "pvt_max_op_bias_headroom_min_v": 0.495184684,
+      "pvt_max_op_bias_voltage_v": 0.495184684,
+      "pvt_max_op_output_dc_v": 0.495184684,
+      "pvt_max_op_output_headroom_high_v": 1.484815316,
+      "pvt_max_op_output_headroom_low_v": 0.495184684,
+      "pvt_max_op_output_headroom_min_v": 0.495184684,
+      "pvt_max_op_power_consistency_error_fraction": 1.3091664710434149e-09,
+      "pvt_max_op_power_from_supply_mw": 0.03055379184,
+      "pvt_max_op_supply_current_a": 1.5431208e-05,
+      "pvt_max_phase_at_unity_raw_deg": 81.77160306048958,
+      "pvt_max_settlingTime": 2.2343297799999998e-05,
+      "pvt_min_FOML": 0.00027493470012935695,
+      "pvt_min_FOMS": 2749347.0012935693,
+      "pvt_min_GBW": 67348.37365592425,
+      "pvt_min_Power": 0.0244961344,
+      "pvt_min_dcgain": 115.339982,
+      "pvt_min_op_bias_current_a": 1.51210706e-05,
+      "pvt_min_op_bias_headroom_min_v": 0.405247327,
+      "pvt_min_op_bias_voltage_v": 0.405247327,
+      "pvt_min_op_output_dc_v": 0.405247327,
+      "pvt_min_op_output_headroom_high_v": 1.214752673,
+      "pvt_min_op_output_headroom_low_v": 0.405247327,
+      "pvt_min_op_output_headroom_min_v": 0.405247327,
+      "pvt_min_op_power_consistency_error_fraction": 7.291814339041013e-10,
+      "pvt_min_op_power_from_supply_mw": 0.024496134372000003,
+      "pvt_min_op_supply_current_a": 1.51210706e-05,
+      "pvt_min_phase_at_unity_raw_deg": 79.95522738659508,
+      "pvt_min_settlingTime": 1.71816857e-05,
+      "pvt_passed_corners": 3,
+      "pvt_total_corners": 3,
+      "settlingTime": 1.71816857e-05
+    },
+    "observation_only": true,
+    "violations": []
+  },
+  "performance_feasible": null,
+  "redesign_request": null,
+  "reward": -1.0,
+  "reward_evaluation": {
+    "components": [],
+    "evaluated_stage": "pvt_sim",
+    "feasible": null,
+    "measurement_contract": "leung_dfcfc2_pin_3_sky130_exploratory_v1",
+    "observation_only": true,
+    "physical_bonus": 0.0,
+    "reason": "performance_contract_unavailable",
+    "scalar": -1.0
+  },
+  "spec_violations": [],
+  "top_cell": "leung_dfcfc2_pin_3",
+  "values": {
+    "capacitor_0": 16.0,
+    "capacitor_1": 1.0,
+    "current_0_bias": 1.0,
+    "mosfet_0_8_l_biascm_pmos": 5.0,
+    "mosfet_0_8_m_biascm_pmos": 26,
+    "mosfet_0_8_w_biascm_pmos": 4.7,
+    "mosfet_10_1_l_gm4_pmos": 0.5,
+    "mosfet_10_1_m_gm4_pmos": 26,
+    "mosfet_10_1_w_gm4_pmos": 6.6,
+    "mosfet_11_1_l_gm2_pmos": 5.0,
+    "mosfet_11_1_m_gm2_pmos": 50,
+    "mosfet_11_1_w_gm2_pmos": 3.6,
+    "mosfet_12_1_l_gmf2_pmos": 5.0,
+    "mosfet_12_1_m_gmf2_pmos": 178,
+    "mosfet_12_1_w_gmf2_pmos": 4.0,
+    "mosfet_18_7_l_biascm_nmos": 0.5,
+    "mosfet_18_7_m_biascm_nmos": 1,
+    "mosfet_18_7_w_biascm_nmos": 0.5,
+    "mosfet_23_2_l_load2_nmos": 0.5,
+    "mosfet_23_2_m_load2_nmos": 1,
+    "mosfet_23_2_w_load2_nmos": 6.1,
+    "mosfet_25_1_l_gm3_nmos": 0.5,
+    "mosfet_25_1_m_gm3_nmos": 16,
+    "mosfet_25_1_w_gm3_nmos": 0.5,
+    "mosfet_8_2_l_gm1_pmos": 4.2,
+    "mosfet_8_2_m_gm1_pmos": 1,
+    "mosfet_8_2_w_gm1_pmos": 7.1
+  },
+  "verification_scope": "mos_only_projection"
+}

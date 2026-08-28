@@ -43,6 +43,14 @@ Thumbs.db
 *.cir
 *.raw
 
+# Canonical DFCFC2 source payloads are intentionally versioned.
+!/data/dfcfc2/modeling/samples/
+!/data/dfcfc2/modeling/samples/**/
+!/data/dfcfc2/modeling/samples/**/pex.spice
+
+# All newly generated experiment/data exports are local-only.
+/runs/
+
 # Temp files
 .tmp_*/
 *.tmp
