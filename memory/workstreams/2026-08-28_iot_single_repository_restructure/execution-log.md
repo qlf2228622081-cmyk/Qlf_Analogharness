@@ -252,3 +252,17 @@ The following is the exact `git status --short` output captured when the T001 so
 - Verification: `pnpm test` from `apps/analog-circuit-platform` exited 0; 5 service-site tests passed.
 - Verification: `pnpm build` from `apps/analog-circuit-platform` exited 0; Vite built the service site.
 - Artifacts: `apps/agent-showcase/`, `apps/analog-circuit-platform/`, `tools/design/web-design-skill/`, `tools/integrations/analog-coder-pro/`, and `tools/common/tests/test_application_layout.py`.
+
+## 2026-08-28T20:12:39+08:00 — T007 completed
+
+- Method: Superpowers executing-plans and verification-before-completion. User explicitly disabled subagents, so T007 was completed by the primary agent.
+- Documentation reset: root `README.md` now describes the new single-repository layout, key commands, DFCFC2 data locations, app locations, and frozen-toolchain rule.
+- Current docs added:
+  - `docs/README.md`
+  - `docs/architecture.md`
+  - `docs/data.md`
+  - `docs/environment.md`
+- Verification: `rg -n "references/MAGICAL|analoggym-opt代码|apps/pcs-harness-workflow|references/.codex-worktrees/pcs-harness-workflow" README.md docs/README.md docs/architecture.md docs/data.md docs/environment.md apps/agent-showcase/README.md apps/agent-showcase/scripts/start-recording-demo.sh apps/agent-showcase/backend/app.py` produced no matches.
+- Verification: `python3 -m unittest tools.common.tests.test_application_layout tools.common.tests.test_dfcfc2_launcher tools.common.tests.test_workspace_paths -v` exited 0; 7 tests ran and passed.
+- Verification: `./tools/doctor` exited 0 and reported `IOT doctor: OK`.
+- Artifacts: current documentation entry points and updated memory execution log.
