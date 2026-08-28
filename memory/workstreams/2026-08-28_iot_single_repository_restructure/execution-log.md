@@ -233,3 +233,22 @@ The following is the exact `git status --short` output captured when the T001 so
 - Verification: `tools/main-harness/bin/run-dfcfc2 --print-command --limit 1 --output-dir runs/launcher-smoke` exited 0 and printed a command using `tools.analog_harness.grpo_to_pcs_admission_runner`, the portable manifest, and `runs/launcher-smoke`.
 - Verification: `tools/main-harness/bin/run-dfcfc2 --limit 1` returned exit code 2 with a clear message requiring `config/local.env`; it did not launch physical closure.
 - Artifacts: `tools/main-harness/bin/run-dfcfc2`, `tools/common/tests/test_dfcfc2_launcher.py`, `data/dfcfc2/l0-l6/portable-step300-pool100/`, and updated `config/env.example`.
+
+## 2026-08-28T20:09:56+08:00 — T006 completed
+
+- Method: Superpowers executing-plans, TDD, and verification-before-completion. User explicitly disabled subagents, so T006 was completed by the primary agent.
+- RED: `python3 -m unittest tools.common.tests.test_application_layout -v` exited 1 because `apps/agent-showcase` did not exist and `apps/analog-circuit-platform/.git` was still nested inside the workspace.
+- Consolidation:
+  - Renamed `apps/pcs-harness-workflow/` to `apps/agent-showcase/` and changed its package name to `agent-showcase`.
+  - Moved `apps/web-design-skill/` to `tools/design/web-design-skill/`.
+  - Moved `AnalogCoderPro/` to `tools/integrations/analog-coder-pro/`.
+  - Removed nested `.git` metadata from `apps/analog-circuit-platform`, `tools/design/web-design-skill`, and `tools/integrations/analog-coder-pro`.
+- Path fix: `apps/agent-showcase` now defaults to `tools/main-harness`, `apps/agent-showcase`, and `runs/agent-showcase` paths instead of legacy `references/.codex-worktrees/pcs-harness-workflow` and `generated/analog_harness/ota_core_grpo_demo_20260826`.
+- Ignore-rule decision: `.claude/`, nested `.claude/`, and `.superpowers/` are ignored as local/session metadata.
+- Verification: `python3 -m unittest tools.common.tests.test_application_layout -v` exited 0; 2 tests ran and passed.
+- Verification: `python3 -m unittest discover -s backend/tests -p 'test*.py' -v` from `apps/agent-showcase` exited 0; 8 backend tests ran and passed.
+- Verification: `pnpm test --run` from `apps/agent-showcase` exited 0; 9 frontend test files and 18 tests passed.
+- Verification: `pnpm build` from `apps/agent-showcase` exited 0; Vite produced `dist/index.html` and bundled assets.
+- Verification: `pnpm test` from `apps/analog-circuit-platform` exited 0; 5 service-site tests passed.
+- Verification: `pnpm build` from `apps/analog-circuit-platform` exited 0; Vite built the service site.
+- Artifacts: `apps/agent-showcase/`, `apps/analog-circuit-platform/`, `tools/design/web-design-skill/`, `tools/integrations/analog-coder-pro/`, and `tools/common/tests/test_application_layout.py`.
