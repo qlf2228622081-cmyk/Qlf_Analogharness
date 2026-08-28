@@ -2,7 +2,7 @@
 
 New PCS and AnalogHarness Magic work defaults to profile `pcs_pex_8_3_637`.
 It requires `local/pcs-magic:8.3.637-v1`, Magic `8.3.637`, local image ID
-`sha256:bdb139d7df8672eca411bc7a109917d4435b839f67c80d9a393d5848370d8814`,
+`sha256:09c1c5f465142e1d0de0c3488bc650bd334c29feb9ab828093121a549ad2b8b8`,
 and Sky130 magicrc hash
 `65ce2bcbe761cf3dce9dee45b888f9de6dbbcfd8bf4e779ba799c555a4f38d89`.
 

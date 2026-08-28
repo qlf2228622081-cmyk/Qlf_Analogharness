@@ -550,7 +550,7 @@ class LayoutOptimizerStateTest(unittest.TestCase):
                 "verification": {"scope": "mos_only_projection"},
                 "layout": {
                     "magical_env": magical_env,
-                    "required_magic_version": "8.3.411",
+                    "required_magic_version": "8.3.637",
                 },
             },
             repo_root=root,
@@ -657,7 +657,7 @@ class LayoutOptimizerStateTest(unittest.TestCase):
                 root,
                 {"MAGICAL_ANAROUTE_PYTHONPATH": "/MAGICAL/generated/anaroute"},
             )
-            with patch.object(adapter, "_magic_version_output", return_value=(0, "Magic 8.3.483")), patch(
+            with patch.object(adapter, "_magic_version_output", return_value=(0, "Magic 8.3.637")), patch(
                 "tools.analog_harness.layout.subprocess.run",
                 return_value=SimpleNamespace(returncode=0, stdout="old module", stderr=""),
             ):
@@ -680,7 +680,7 @@ class LayoutOptimizerStateTest(unittest.TestCase):
                 root,
                 {"MAGICAL_ANAROUTE_PYTHONPATH": "/MAGICAL/generated/anaroute"},
             )
-            with patch.object(adapter, "_magic_version_output", return_value=(0, "Magic 8.3.483")), patch(
+            with patch.object(adapter, "_magic_version_output", return_value=(0, "Magic 8.3.637")), patch(
                 "tools.analog_harness.layout.subprocess.run",
                 return_value=SimpleNamespace(returncode=0, stdout="ANAROUTE_API_OK\n", stderr=""),
             ) as run:

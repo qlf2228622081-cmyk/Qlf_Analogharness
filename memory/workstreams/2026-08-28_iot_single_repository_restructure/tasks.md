@@ -20,3 +20,4 @@
 | T008 | Pass the pre-deletion verification gate | completed | T002,T003,T004,T005,T006,T007 | replacement paths | signed verification evidence | full test, data, web, L0-L6 dry-run, and nested-Git gates |
 | T009 | Remove legacy trees and worktrees | completed | T008 | legacy roots and registered worktrees | approved final tree | final tree, worktree, and nested-Git checks |
 | T010 | Final regression and completion review | completed | T009 | repository root | completion evidence | acceptance-criteria review and full regression suite |
+| T011 | Normalize EDA version contract residuals | completed | T010 | EDA configs and runtime wrappers | unified Magic/PEX version contract | EDA contract test, harness tests, doctor, and DFCFC2 dry-run |

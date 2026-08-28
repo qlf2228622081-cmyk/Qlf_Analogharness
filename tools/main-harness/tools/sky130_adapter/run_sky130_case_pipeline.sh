@@ -182,7 +182,7 @@ require_file "$NETGEN_SETUP" "setup"
 echo "RUN: check frozen Magic PEX runtime contract"
 python3 "$SCRIPT_DIR/magic_pex_contract.py" \
     --image "${MAGICAL_PEX_MAGIC_DOCKER_IMAGE:-local/pcs-magic:8.3.637-v1}" \
-    --expected-image-id "${MAGICAL_PEX_MAGIC_EXPECTED_IMAGE_ID:-sha256:bdb139d7df8672eca411bc7a109917d4435b839f67c80d9a393d5848370d8814}" \
+    --expected-image-id "${MAGICAL_PEX_MAGIC_EXPECTED_IMAGE_ID:-sha256:09c1c5f465142e1d0de0c3488bc650bd334c29feb9ab828093121a549ad2b8b8}" \
     --pdk-root "$(dirname "$SKY130A")" \
     --expected-magic-version "${MAGICAL_PEX_MAGIC_VERSION:-8.3.637}" \
     --expected-magicrc-sha256 "${MAGICAL_PEX_MAGICRC_SHA256:-65ce2bcbe761cf3dce9dee45b888f9de6dbbcfd8bf4e779ba799c555a4f38d89}" \

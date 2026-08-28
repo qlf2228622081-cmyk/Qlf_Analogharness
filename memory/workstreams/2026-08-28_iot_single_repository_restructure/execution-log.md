@@ -309,3 +309,20 @@ The following is the exact `git status --short` output captured when the T001 so
   - `python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v` exited 0 with 15 tests passing.
   - `./tools/doctor` exited 0 with `IOT doctor: OK`.
   - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
+
+## 2026-08-28T21:24:00+08:00 — T011 EDA version residual cleanup
+
+- Method: Superpowers brainstorming, test-driven-development, and verification-before-completion. User requested no subagents, so this was completed by the primary agent.
+- Decision: normalize the current project contract to the EDA baseline recorded by the successful DFCFC2 run: Magic `8.3.637` and PEX Magic image ID `sha256:09c1c5f465142e1d0de0c3488bc650bd334c29feb9ab828093121a549ad2b8b8`.
+- RED: `python3 -m unittest tools.common.tests.test_eda_version_contract -v` failed because current config/runtime paths still contained `8.3.411` and the older PEX image ID default.
+- Cleanup:
+  - Replaced active/replay `required_magic_version: 8.3.411` values with `8.3.637`.
+  - Updated `config/magical_sky130.env.example`, `tools/runtime/bin/magic_pex_8_3_637`, `tools/main-harness/tools/sky130_adapter/run_sky130_case_pipeline.sh`, and the frozen runtime note to use the DFCFC2 recorded PEX image ID.
+  - Updated harness fixtures whose expected runtime should follow the current project contract.
+- Verification:
+  - `python3 -m unittest tools.common.tests.test_eda_version_contract -v` exited 0 with 2 tests passing.
+  - `PYTHONPATH=/home/qlf/IOT/tools/main-harness python3 -m unittest discover -s tools/analog_harness/tests -p 'test*.py' -v` from `tools/main-harness` exited 0 with 315 tests passing.
+  - `python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v` exited 0 with 17 tests passing.
+  - `./tools/doctor` exited 0 with `IOT doctor: OK`.
+  - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
+  - `rg -n "8\\.3\\.411|bdb139d7df8672eca411bc7a109917d4435b839f67c80d9a393d5848370d8814" config data/dfcfc2/l0-l6 tools/runtime tools/main-harness/tools/analog_harness tools/main-harness/tools/sky130_adapter tools/main-harness/docs/environment -g '!**/*.jsonl' -g '!**/samples/**'` produced no matches.

@@ -242,7 +242,7 @@ class UpstreamL6ReplayTest(unittest.TestCase):
                             "design_id": design_id,
                             "paths": {"runs_dir": "old"},
                             "layout": {
-                                "required_magic_version": "8.3.411",
+                                "required_magic_version": "8.3.637",
                                 "magical_config_overrides": overrides,
                             },
                         },

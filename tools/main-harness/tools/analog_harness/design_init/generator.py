@@ -134,7 +134,7 @@ def _current_mirror_config(
             "pipeline": "tools/sky130_adapter/run_sky130_case_pipeline.py",
             "wsl_distro": "Ubuntu-24.04",
             "sky130a": "${SKY130A}",
-            "required_magic_version": "8.3.411",
+            "required_magic_version": "8.3.637",
         },
         "simulation": {
             "source": "current_mirror_template",
@@ -239,7 +239,7 @@ def _inverter_config(
             "pipeline": "tools/sky130_adapter/run_sky130_case_pipeline.py",
             "wsl_distro": "Ubuntu-24.04",
             "sky130a": "${SKY130A}",
-            "required_magic_version": "8.3.411",
+            "required_magic_version": "8.3.637",
         },
         "simulation": {
             "source": "inverter_template",
@@ -349,7 +349,7 @@ def _ota_config(
             "pipeline": "tools/sky130_adapter/run_sky130_case_pipeline.py",
             "wsl_distro": "Ubuntu-24.04",
             "sky130a": "${SKY130A}",
-            "required_magic_version": "8.3.411",
+            "required_magic_version": "8.3.637",
         },
         "simulation": {
             "source": "ota_template",

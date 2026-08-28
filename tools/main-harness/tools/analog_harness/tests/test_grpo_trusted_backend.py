@@ -24,7 +24,7 @@ def _ready_runtime() -> RuntimeContract:
         analoggym_commit="9f2cbba1463efeb5d6160311630e5d56b297f9bf",
         pdk_identity="pdk",
         python_version="3.12",
-        magic_version="8.3.411",
+        magic_version="8.3.637",
         netgen_version="1.5",
         ngspice_version="43",
         docker_digest=None,
