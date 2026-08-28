@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Check the consolidated IOT workspace wiring."""
+
+from __future__ import annotations
+
+import hashlib
+from pathlib import Path
+import sys
+
+_ROOT = Path(__file__).resolve().parents[1]
+if str(_ROOT) not in sys.path:
+    sys.path.insert(0, str(_ROOT))
+
+from tools.common.iot_workspace.data import inspect_dfcfc2
+from tools.common.iot_workspace.paths import load_toolchain_lock, repo_root, workspace_paths
+
+
+def _sha256(path):
+    digest = hashlib.sha256()
+    with path.open("rb") as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b""):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def main() -> int:
+    root = repo_root()
+    paths = workspace_paths(root)
+    failures: list[str] = []
+
+    print(f"IOT root: {root}")
+    for label, path in paths.required_paths().items():
+        if path.exists():
+            print(f"{label}: OK")
+        else:
+            failures.append(f"{label}: missing at {path}")
+
+    try:
+        lock = load_toolchain_lock(root)
+    except Exception as exc:  # noqa: BLE001 - doctor should report any readable failure.
+        failures.append(f"toolchain lock: {exc}")
+        lock = {}
+
+    runtime_data = lock.get("runtime_data", {}) if isinstance(lock, dict) else {}
+    checkpoint = runtime_data.get("dfcfc2_step300_checkpoint", {}) if isinstance(runtime_data, dict) else {}
+    checkpoint_path = paths.root / str(checkpoint.get("path", ""))
+    expected_sha = checkpoint.get("sha256")
+    if checkpoint_path.is_file() and expected_sha:
+        actual_sha = _sha256(checkpoint_path)
+        if actual_sha == expected_sha:
+            print("dfcfc2 Step300 checkpoint: OK")
+        else:
+            failures.append("dfcfc2 Step300 checkpoint: sha256 mismatch")
+
+    report = inspect_dfcfc2(root)
+    print(
+        "dfcfc2 modeling: "
+        f"records={report.record_count} pex={report.pex_count} "
+        f"states={report.state_count} step300={report.step300_count}"
+    )
+    if not report.ok:
+        failures.append("dfcfc2 modeling: inspection failed")
+        failures.extend(report.checksum_failures)
+
+    if failures:
+        print("IOT doctor: FAIL")
+        for failure in failures:
+            print(f"- {failure}")
+        return 1
+    print("main-harness: OK")
+    print("IOT doctor: OK")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

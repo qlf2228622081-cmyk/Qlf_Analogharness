@@ -207,3 +207,15 @@ The following is the exact `git status --short` output captured when the T001 so
 - Size audit: `tools/analoggym-grpo` 109MB, `tools/magical` 4.0MB, `tools/main-harness` 19MB, `data/dfcfc2/grpo` 6.9MB, `data/dfcfc2/circuit` 12KB, `data/dfcfc2/l0-l6` 4.3MB.
 - Ignore-rule decision: `main-harness` fixtures and GRPO SPICE files are intentionally force-added because local `.gitignore` files would otherwise hide reproducibility-critical payloads.
 - Artifacts: `tools/analoggym-grpo/PROVENANCE.md`, `tools/magical/PROVENANCE.md`, `tools/main-harness/PROVENANCE.md`, `tools/common/tests/test_imported_toolchain.py`, and DFCFC2 runtime data under `data/dfcfc2/{circuit,grpo,l0-l6}/`.
+
+## 2026-08-28T20:01:51+08:00 — T004 completed
+
+- Method: Superpowers executing-plans, TDD, and verification-before-completion. User explicitly disabled subagents, so T004 was completed by the primary agent.
+- RED: `python3 -m unittest tools.common.tests.test_workspace_paths -v` exited 1 because `tools.common.iot_workspace.paths` did not exist.
+- GREEN artifact: `tools/common/iot_workspace/paths.py` now provides stable single-repository path resolution, a non-executing env-file parser, and a restricted lockfile parser that does not require PyYAML.
+- Environment artifacts: `config/env.example` documents canonical path variables and optional EDA runtime variables; `config/toolchain.lock.yaml` records frozen GRPO/MAGICAL/main-harness identities and DFCFC2 runtime-data SHA256 values.
+- Doctor artifact: executable `tools/doctor` checks required paths, Step300 checkpoint hash, and the canonical DFCFC2 modeling corpus.
+- Ignore-rule decision: `/config/local.env` and `/config/*.local.env` are ignored so machine-specific EDA paths do not enter Git.
+- Verification: `python3 -m unittest tools.common.tests.test_workspace_paths -v` exited 0; 3 tests ran and passed.
+- Verification: `./tools/doctor` exited 0 and reported `dfcfc2 modeling: records=95 pex=95 states=95 step300=64`, `main-harness: OK`, and `IOT doctor: OK`.
+- Artifacts: `tools/common/iot_workspace/paths.py`, `tools/common/tests/test_workspace_paths.py`, `config/env.example`, `config/toolchain.lock.yaml`, `tools/doctor`, and `.gitignore`.

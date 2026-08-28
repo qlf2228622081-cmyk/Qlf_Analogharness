@@ -1,0 +1,27 @@
+# Frozen baseline for reproducible DFCFC2 work.
+# Upgrade only through an explicit upstream-update task.
+
+tools:
+  analoggym_grpo:
+    path: tools/analoggym-grpo
+    commit: 9f2cbba1463efeb5d6160311630e5d56b297f9bf
+    upgrade_policy: frozen
+  magical:
+    path: tools/magical
+    commit: 77fa037ac58b7194b5c5646fc4e511e9eec16ff9
+    upgrade_policy: frozen-working-snapshot
+  main_harness:
+    path: tools/main-harness
+    source_identity: filesystem-snapshot-2026-08-28
+    upgrade_policy: repository-owned
+
+runtime_data:
+  dfcfc2_step300_checkpoint:
+    path: data/dfcfc2/grpo/checkpoint-step300.pth
+    sha256: 60845248dd6d87870ee9ec0ca0c5c5a2b88f64f4bfc94ea3323c6f090586f10a
+  dfcfc2_final_policy:
+    path: data/dfcfc2/grpo/final-policy-tt-reward-minus-0.11.pth
+    sha256: 3ee99076122acbe6fa82d42067724aacb7a5725b0419450f8b3f6a0c588a0fd8
+  dfcfc2_grpo_agent:
+    path: data/dfcfc2/grpo/grpo-agent-2026-08-25.pkl
+    sha256: 73322546000e0a3989aab020a9fa6b1f5304ec21ee0cf9cc46a2c78191d933e9
