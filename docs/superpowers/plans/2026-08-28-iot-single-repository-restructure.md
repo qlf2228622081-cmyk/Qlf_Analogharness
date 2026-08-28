@@ -57,20 +57,23 @@
 - [ ] **Step 1: Write the failing invariant test**
 
 ```python
-from pathlib import Path
 import json
+from pathlib import Path
+import unittest
 
 ROOT = Path(__file__).resolve().parents[3]
 
-def test_pre_migration_dfcfc2_sources_are_complete():
-    dataset = json.loads((ROOT / "datasets/dfcfc2_parasitic/current/dataset.json").read_text())
-    assert len(dataset["samples"]) == 95
-    assert all(Path(row["provenance"]["raw_pex"]).is_file() for row in dataset["samples"])
-    assert all(Path(row["provenance"]["state_path"]).is_file() for row in dataset["samples"])
 
-def test_pinned_grpo_source_and_step300_checkpoint_exist():
-    assert (ROOT / "references/AnalogGym-Opt-9f2cbba1463efeb5d6160311630e5d56b297f9bf/grpo.py").is_file()
-    assert (ROOT / "references/.codex-worktrees/analoggym-dfcfc2-grpo-checkpoint/training_saves/grpo_amp_dfcfc2_20260825-013651/grpo_policy_step_300.pth").is_file()
+class PreMigrationWorkspaceInvariantTests(unittest.TestCase):
+    def test_dfcfc2_sources_are_complete(self):
+        dataset = json.loads((ROOT / "datasets/dfcfc2_parasitic/current/dataset.json").read_text())
+        self.assertEqual(len(dataset["samples"]), 95)
+        self.assertTrue(all(Path(row["provenance"]["raw_pex"]).is_file() for row in dataset["samples"]))
+        self.assertTrue(all(Path(row["provenance"]["state_path"]).is_file() for row in dataset["samples"]))
+
+    def test_pinned_grpo_source_and_step300_checkpoint_exist(self):
+        self.assertTrue((ROOT / "references/AnalogGym-Opt-9f2cbba1463efeb5d6160311630e5d56b297f9bf/grpo.py").is_file())
+        self.assertTrue((ROOT / "references/.codex-worktrees/analoggym-dfcfc2-grpo-checkpoint/training_saves/grpo_amp_dfcfc2_20260825-013651/grpo_policy_step_300.pth").is_file())
 ```
 
 - [ ] **Step 2: Run the test and record the current result**
@@ -118,16 +121,21 @@ git commit -m "test: capture IOT restructure invariants"
 
 ```python
 from pathlib import Path
+import unittest
 from tools.common.iot_workspace.data import inspect_dfcfc2
 
-def test_canonical_dfcfc2_dataset_is_complete(repo_root: Path):
-    report = inspect_dfcfc2(repo_root)
-    assert report.ok
-    assert report.record_count == 95
-    assert report.pex_count == 95
-    assert report.state_count == 95
-    assert report.step300_count == 64
-    assert report.checksum_failures == []
+ROOT = Path(__file__).resolve().parents[3]
+
+
+class Dfcfc2DataTests(unittest.TestCase):
+    def test_canonical_dfcfc2_dataset_is_complete(self):
+        report = inspect_dfcfc2(ROOT)
+        self.assertTrue(report.ok)
+        self.assertEqual(report.record_count, 95)
+        self.assertEqual(report.pex_count, 95)
+        self.assertEqual(report.state_count, 95)
+        self.assertEqual(report.step300_count, 64)
+        self.assertEqual(report.checksum_failures, [])
 ```
 
 - [ ] **Step 2: Run the focused test and verify RED**
@@ -199,11 +207,19 @@ git commit -m "feat: establish canonical DFCFC2 data layout"
 - [ ] **Step 1: Write failing frozen-toolchain tests**
 
 ```python
-def test_frozen_toolchain_files(repo_root):
-    assert (repo_root / "tools/analoggym-grpo/grpo.py").is_file()
-    assert (repo_root / "tools/magical/tools/sky130_adapter").is_dir()
-    assert (repo_root / "tools/main-harness/tools/analog_harness/cli.py").is_file()
-    assert (repo_root / "data/dfcfc2/grpo/checkpoint-step300.pth").is_file()
+from pathlib import Path
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+class FrozenToolchainTests(unittest.TestCase):
+    def test_frozen_toolchain_files(self):
+        self.assertTrue((ROOT / "tools/analoggym-grpo/grpo.py").is_file())
+        self.assertTrue((ROOT / "tools/magical/tools/sky130_adapter").is_dir())
+        self.assertTrue((ROOT / "tools/main-harness/tools/analog_harness/cli.py").is_file())
+        self.assertTrue((ROOT / "data/dfcfc2/grpo/checkpoint-step300.pth").is_file())
 ```
 
 - [ ] **Step 2: Run the test and verify RED**
@@ -260,16 +276,28 @@ git commit -m "feat: import frozen DFCFC2 toolchain"
 - [ ] **Step 1: Write failing root-discovery and doctor tests**
 
 ```python
-def test_discovery_is_independent_of_cwd(tmp_path, monkeypatch):
-    paths = WorkspacePaths.discover(REPO_ROOT / "tools/main-harness/bin")
-    assert paths.root == REPO_ROOT
-    assert paths.grpo_root == REPO_ROOT / "tools/analoggym-grpo"
+from pathlib import Path
+import unittest
 
-def test_doctor_reports_missing_pdk_without_fallback(fake_paths):
-    results = run_checks(fake_paths, {"SKY130A": "/missing"})
-    pdk = next(item for item in results if item.name == "sky130a")
-    assert not pdk.ok
-    assert "sky130A_setup.tcl" in pdk.detail
+from tools.common.iot_workspace.doctor import run_checks
+from tools.common.iot_workspace.paths import WorkspacePaths
+
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+class WorkspacePathsAndDoctorTests(unittest.TestCase):
+    def test_discovery_is_independent_of_cwd(self):
+        paths = WorkspacePaths.discover(ROOT / "tools/main-harness/bin")
+        self.assertEqual(paths.root, ROOT)
+        self.assertEqual(paths.grpo_root, ROOT / "tools/analoggym-grpo")
+
+    def test_doctor_reports_missing_pdk_without_fallback(self):
+        paths = WorkspacePaths.discover(ROOT)
+        results = run_checks(paths, {"SKY130A": "/missing"})
+        pdk = next(item for item in results if item.name == "sky130a")
+        self.assertFalse(pdk.ok)
+        self.assertIn("sky130A_setup.tcl", pdk.detail)
 ```
 
 - [ ] **Step 2: Run tests and verify RED**
@@ -316,15 +344,28 @@ git commit -m "feat: lock and diagnose IOT toolchain"
 - [ ] **Step 1: Write the failing launcher contract tests**
 
 ```python
-def test_preflight_builds_command_from_new_paths(repo_root, tmp_path):
-    result = subprocess.run(
-        [repo_root / "tools/main-harness/bin/run-dfcfc2", "--preflight-only", "--run-root", tmp_path],
-        text=True, capture_output=True,
-    )
-    assert result.returncode == 0
-    assert "tools/analoggym-grpo" in result.stdout
-    assert "tools/main-harness" in result.stdout
-    assert "references/" not in result.stdout
+from pathlib import Path
+import subprocess
+import tempfile
+import unittest
+
+
+ROOT = Path(__file__).resolve().parents[3]
+
+
+class RunDfcfc2Tests(unittest.TestCase):
+    def test_preflight_builds_command_from_new_paths(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            result = subprocess.run(
+                [ROOT / "tools/main-harness/bin/run-dfcfc2", "--preflight-only", "--run-root", temporary_directory],
+                text=True,
+                capture_output=True,
+            )
+
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn("tools/analoggym-grpo", result.stdout)
+        self.assertIn("tools/main-harness", result.stdout)
+        self.assertNotIn("references/", result.stdout)
 ```
 
 - [ ] **Step 2: Run the test and verify RED**
