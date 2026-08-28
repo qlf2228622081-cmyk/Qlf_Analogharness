@@ -60,3 +60,10 @@
 - result: 用户批准最终 `apps/tools/data/runs/config/docs/memory` 结构，并授权在设计和计划完成后自主逐项实施，不要求中间人工复核。
 - artifact: `docs/superpowers/specs/2026-08-28-iot-single-repository-restructure-design.md`。
 - verify: 已检查 placeholder、内部一致性、范围和歧义；`rg` 仅命中 tasks 验证文字中的字面 `TBD`，设计正文无占位符；`git diff --check` 退出 0。
+
+### 2026-08-28 CST | T011
+
+- action: 使用 Superpowers `writing-plans` 将批准的单仓库规格拆为 10 个顺序任务，覆盖迁移前不变量、DFCFC2 数据、冻结工具链、环境 doctor、唯一 launcher、网页整合、文档记忆、删除前验证、旧树删除和最终回归。
+- decision: 该重组的子系统共享强删除门和运行路径，采用一份串行主计划；每个任务仍提供独立接口、RED/GREEN 步骤、验证命令和提交点。
+- artifact: `docs/superpowers/plans/2026-08-28-iot-single-repository-restructure.md`。
+- verify: placeholder 扫描无命中；规格逐节覆盖检查无缺口；修正了 app 内部 Git 与删除前 nested-Git 扫描顺序；`git diff --check` 退出 0。
