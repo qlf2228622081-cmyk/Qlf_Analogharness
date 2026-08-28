@@ -1,0 +1,181 @@
+design_id: inverter_core
+top_cell: inverter_core
+circuit_kind: inverter
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: examples/inverter_sky130_try/inverter_clean.sp
+  source_config: examples/inverter_sky130_try/inverter_trial.json
+  runs_dir: generated/analog_harness/inverter_core
+ports:
+  vdd: VPWR
+  vss: VGND
+  input: A
+  output: Y
+verification:
+  scope: mos_only_projection
+  note: Inverter closure uses MOS connectivity LVS/PEX.
+  passive_aware:
+    enabled: false
+optimizer:
+  backend: analoggym_grpo
+  analoggym_template_circuit: inverter
+  random_seed: 152
+  cold_start_sigma: 0.15
+  deterministic_feedback_enabled: true
+frontend_results:
+  enabled: false
+  max_candidates: 1
+  sources: []
+policy:
+  sizing_repair_reward_threshold: -0.25
+knowledge_transfer:
+  enabled: true
+  archive_dir: generated/analog_harness/inverter_core/knowledge_transfer
+  min_reward: -0.25
+  max_records: 32
+  require_performance_feasible: true
+  closure_levels:
+  - L4_layout_verified_mos_only
+  - L5_post_layout_nominal
+  - L6_post_layout_pvt
+  preserve_model_artifacts: false
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  wsl_distro: Ubuntu-24.04
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+simulation:
+  source: inverter_template
+  template: inverter
+  measurement_contract: inverter_logic_transient_v2
+  ngspice_binary: ngspice
+  run_ngspice: true
+  allow_proxy_fallback: false
+  vdd: 1.8
+  temp_c: 27.0
+  vcm: 0.9
+  tran_step_s: 1.0e-10
+  tran_stop_s: 1.0e-07
+  step_time_s: 1.0e-08
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: false
+  project_sky130_primitives_to_direct_models: false
+  project_magical_macros_to_sky130: false
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+    - name: tt_1v8_27C
+      model_corner: tt
+      vdd: 1.8
+      temp_c: 27.0
+    - name: ss_1v62_125C
+      model_corner: ss
+      vdd: 1.62
+      temp_c: 125.0
+    - name: ff_1v98_-25C
+      model_corner: ff
+      vdd: 1.98
+      temp_c: -25.0
+performance:
+  logic_high_v:
+    target: 1.4
+    objective: max
+  logic_low_v:
+    target: 0.2
+    objective: min
+  output_swing_v:
+    target: 1.2
+    objective: max
+  prop_delay_s:
+    target: 5.0e-09
+    objective: min
+  Power:
+    target: 0.1
+    objective: min
+    qualification: smoke
+  Active_Area:
+    target: 2.0
+    objective: min
+sizing_variables:
+- name: pull_down_nmos_w
+  kind: device
+  instances:
+  - m0
+  param: w
+  min: 0.42
+  max: 12.0
+  step: 0.02
+  init: 1.0
+  unit: u
+- name: pull_down_nmos_l
+  kind: device
+  instances:
+  - m0
+  param: l
+  min: 0.15
+  max: 2.0
+  step: 0.01
+  init: 0.15
+  unit: u
+- name: pull_down_nmos_nf
+  kind: device
+  instances:
+  - m0
+  param: nf
+  min: 1
+  max: 8
+  step: 1
+  init: 1
+  integer: true
+- name: pull_down_nmos_multi
+  kind: device
+  instances:
+  - m0
+  param: multi
+  min: 1
+  max: 16
+  step: 1
+  init: 1
+  integer: true
+- name: pull_up_pmos_w
+  kind: device
+  instances:
+  - m1
+  param: w
+  min: 0.42
+  max: 16.0
+  step: 0.02
+  init: 2.0
+  unit: u
+- name: pull_up_pmos_l
+  kind: device
+  instances:
+  - m1
+  param: l
+  min: 0.15
+  max: 2.0
+  step: 0.01
+  init: 0.15
+  unit: u
+- name: pull_up_pmos_nf
+  kind: device
+  instances:
+  - m1
+  param: nf
+  min: 1
+  max: 8
+  step: 1
+  init: 1
+  integer: true
+- name: pull_up_pmos_multi
+  kind: device
+  instances:
+  - m1
+  param: multi
+  min: 1
+  max: 16
+  step: 1
+  init: 1
+  integer: true

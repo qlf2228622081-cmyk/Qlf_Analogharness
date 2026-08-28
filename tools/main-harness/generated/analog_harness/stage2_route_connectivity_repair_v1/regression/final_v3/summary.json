@@ -1,0 +1,533 @@
+{
+  "case_count": 4,
+  "cases": [
+    {
+      "baseline_audit": {
+        "circuit_kind": "two_stage_amplifier",
+        "closure_level": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "failures": [],
+        "lvs_match": "yes",
+        "measurement_contract": "smc_two_stage_reference_bias_passives_vcm_v4",
+        "performance_feasible": true,
+        "required_closure": "L6_post_layout_pvt",
+        "status": "pass"
+      },
+      "baseline_candidate": "cand_0019",
+      "candidate_count": 1,
+      "candidate_id": "cand_0001",
+      "circuit_kind": "two_stage_amplifier",
+      "closure_level": "L6_post_layout_pvt",
+      "config": "/home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/smcnr_se_2st_amp.yaml",
+      "drc_count": 0,
+      "entered_warm_start_bank": true,
+      "executed": true,
+      "failure_counts": {
+        "passive_adapter:repair_passive_implementation": 1,
+        "stage:passive_aware_lvs:unsupported": 1
+      },
+      "failures": [],
+      "feedback_proven_transition_count": 0,
+      "feedback_trace_status": "incomplete",
+      "feedback_transition_count": 0,
+      "feedback_transitions": [],
+      "id": "smc",
+      "key_performance": {
+        "Active_Area": 113.8,
+        "FOML": 0.01522365082852231,
+        "FOMS": 152236508.2852231,
+        "GBW": 4087257.445585705,
+        "Power": 0.0361102504,
+        "dcgain": 70.75908,
+        "op_bias_headroom_min_v": 0.083163746,
+        "op_output_headroom_min_v": 0.202870789,
+        "phase_margin": 61.15592650835838,
+        "settlingTime": 2.8919999999999997e-07
+      },
+      "layout_call_count": 1,
+      "lvs_match": "yes",
+      "measurement_contract": "smc_two_stage_reference_bias_passives_vcm_v4",
+      "performance_feasible": true,
+      "pvt_passed_corners": 3,
+      "pvt_total_corners": 3,
+      "required_closure": "L6_post_layout_pvt",
+      "reward": 0.6000000000000001,
+      "run_commands": [
+        "SKY130A=$SKY130A python3 -m tools.analog_harness.cli regression --manifest /home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/regression.yaml --execute --fresh-root /home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3 --design smc --archive"
+      ],
+      "source_state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/smcnr_se_2st_amp/cand_0019/state.json",
+      "spice_call_count": 5,
+      "state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/state.json",
+      "status": "pass",
+      "total_runtime_s": 12.556,
+      "warm_start_bank": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/knowledge_transfer/warm_start_bank.json"
+    },
+    {
+      "baseline_audit": {
+        "circuit_kind": "ota",
+        "closure_level": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "failures": [],
+        "lvs_match": "yes",
+        "measurement_contract": "ota_voltage_bias_v1",
+        "performance_feasible": true,
+        "required_closure": "L6_post_layout_pvt",
+        "status": "pass"
+      },
+      "baseline_candidate": "cand_0007",
+      "candidate_count": 3,
+      "candidate_id": "cand_0003",
+      "circuit_kind": "ota",
+      "closure_level": "L6_post_layout_pvt",
+      "config": "/home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/ota_core.yaml",
+      "drc_count": 0,
+      "entered_warm_start_bank": true,
+      "executed": true,
+      "failure_counts": {
+        "sizing_optimizer:repair_post_layout_performance": 1
+      },
+      "failures": [],
+      "feedback_proven_transition_count": 1,
+      "feedback_trace_status": "proven",
+      "feedback_transition_count": 2,
+      "feedback_transitions": [
+        {
+          "candidate_closure_level": "L6_post_layout_pvt",
+          "candidate_id": "cand_0002",
+          "feedback_action": null,
+          "feedback_owner": null,
+          "feedback_reasons": [],
+          "metric_changes": [
+            {
+              "after": 0.567,
+              "before": 0.567,
+              "changed": false,
+              "delta": 0.0,
+              "improved": false,
+              "metric": "Active_Area",
+              "objective": "min"
+            },
+            {
+              "after": 44949.376781761064,
+              "before": 5190212.987521739,
+              "changed": true,
+              "delta": -5145263.610739978,
+              "improved": false,
+              "metric": "GBW",
+              "objective": "max"
+            },
+            {
+              "after": 7.95387469e-05,
+              "before": 0.0361428628,
+              "changed": true,
+              "delta": -0.036063324053100004,
+              "improved": true,
+              "metric": "Power",
+              "objective": "min"
+            },
+            {
+              "after": 18.44291,
+              "before": 17.29063,
+              "changed": true,
+              "delta": 1.152280000000001,
+              "improved": true,
+              "metric": "dcgain",
+              "objective": "max"
+            },
+            {
+              "after": 0.5,
+              "before": 0.8,
+              "changed": true,
+              "delta": -0.30000000000000004,
+              "improved": false,
+              "metric": "op_bias_headroom_min_v",
+              "objective": "max"
+            },
+            {
+              "after": 0.2875057900000002,
+              "before": 0.6299422680000001,
+              "changed": true,
+              "delta": -0.3424364779999999,
+              "improved": false,
+              "metric": "op_output_headroom_min_v",
+              "objective": "max"
+            },
+            {
+              "after": 95.79613433249493,
+              "before": 96.10426700340055,
+              "changed": true,
+              "delta": -0.30813267090562135,
+              "improved": false,
+              "metric": "phase_margin",
+              "objective": "max"
+            },
+            {
+              "after": 2.8919999999999997e-07,
+              "before": 2.882e-07,
+              "changed": true,
+              "delta": 9.999999999999692e-10,
+              "improved": false,
+              "metric": "settlingTime",
+              "objective": "min"
+            }
+          ],
+          "proof_kind": null,
+          "proof_status": "incomplete",
+          "sizing_changes": {
+            "bias_voltage_v": {
+              "after": 0.5,
+              "before": 0.8
+            }
+          },
+          "source_candidate": "cand_0001",
+          "source_closure_level": "L6_post_layout_pvt"
+        },
+        {
+          "candidate_closure_level": "L6_post_layout_pvt",
+          "candidate_id": "cand_0003",
+          "feedback_action": "repair_post_layout_performance",
+          "feedback_owner": "sizing_optimizer",
+          "feedback_reasons": [
+            "GBW:44949.4<5e+06"
+          ],
+          "metric_changes": [
+            {
+              "after": 5190212.987521739,
+              "before": 44949.376781761064,
+              "changed": true,
+              "delta": 5145263.610739978,
+              "improved": true,
+              "metric": "GBW",
+              "objective": "max"
+            }
+          ],
+          "proof_kind": "sizing_metric_response",
+          "proof_status": "proven",
+          "sizing_changes": {
+            "bias_voltage_v": {
+              "after": 0.8,
+              "before": 0.5
+            }
+          },
+          "source_candidate": "cand_0002",
+          "source_closure_level": "L6_post_layout_pvt"
+        }
+      ],
+      "id": "ota",
+      "key_performance": {
+        "Active_Area": 0.567,
+        "GBW": 5190212.987521739,
+        "Power": 0.0361428628,
+        "dcgain": 17.29063,
+        "op_bias_headroom_min_v": 0.8,
+        "op_output_headroom_min_v": 0.6299422680000001,
+        "phase_margin": 96.10426700340055,
+        "settlingTime": 2.882e-07
+      },
+      "layout_call_count": 3,
+      "lvs_match": "yes",
+      "measurement_contract": "ota_voltage_bias_v1",
+      "performance_feasible": true,
+      "pvt_passed_corners": 3,
+      "pvt_total_corners": 3,
+      "required_closure": "L6_post_layout_pvt",
+      "reward": 0.6000000000000001,
+      "run_commands": [
+        "SKY130A=$SKY130A python3 -m tools.analog_harness.cli regression --manifest /home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/regression.yaml --execute --fresh-root /home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3 --design ota --archive"
+      ],
+      "source_state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/ota_core/cand_0007/state.json",
+      "spice_call_count": 15,
+      "state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/ota_core/cand_0003/state.json",
+      "status": "pass",
+      "total_runtime_s": 269.452,
+      "warm_start_bank": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/ota_core/knowledge_transfer/warm_start_bank.json"
+    },
+    {
+      "baseline_audit": {
+        "circuit_kind": "current_mirror",
+        "closure_level": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "failures": [],
+        "lvs_match": "yes",
+        "measurement_contract": "current_mirror_dc_balance_v1",
+        "performance_feasible": true,
+        "required_closure": "L6_post_layout_pvt",
+        "status": "pass"
+      },
+      "baseline_candidate": "cand_0006",
+      "candidate_count": 1,
+      "candidate_id": "cand_0001",
+      "circuit_kind": "current_mirror",
+      "closure_level": "L6_post_layout_pvt",
+      "config": "/home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/current_mirror_core.yaml",
+      "drc_count": 0,
+      "entered_warm_start_bank": true,
+      "executed": true,
+      "failure_counts": {},
+      "failures": [],
+      "feedback_proven_transition_count": 0,
+      "feedback_trace_status": "incomplete",
+      "feedback_transition_count": 0,
+      "feedback_transitions": [],
+      "id": "current_mirror",
+      "key_performance": {
+        "Active_Area": 0.756,
+        "Power": 0.30926790972,
+        "mirror_error_fraction": 0.0694301384,
+        "op_bias_headroom_min_v": 0.8,
+        "op_output_headroom_min_v": 0.7200000000000001,
+        "output_balance_error_uA": 2.1123148,
+        "reference_current_uA": 10.6597745
+      },
+      "layout_call_count": 1,
+      "lvs_match": "yes",
+      "measurement_contract": "current_mirror_dc_balance_v1",
+      "performance_feasible": true,
+      "pvt_passed_corners": 3,
+      "pvt_total_corners": 3,
+      "required_closure": "L6_post_layout_pvt",
+      "reward": 0.6000000000000001,
+      "run_commands": [
+        "SKY130A=$SKY130A python3 -m tools.analog_harness.cli regression --manifest /home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/regression.yaml --execute --fresh-root /home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3 --design current_mirror --archive"
+      ],
+      "source_state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/current_mirror_core/cand_0006/state.json",
+      "spice_call_count": 5,
+      "state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/current_mirror_core/cand_0001/state.json",
+      "status": "pass",
+      "total_runtime_s": 89.891,
+      "warm_start_bank": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/current_mirror_core/knowledge_transfer/warm_start_bank.json"
+    },
+    {
+      "baseline_audit": {
+        "circuit_kind": "inverter",
+        "closure_level": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "failures": [],
+        "lvs_match": "yes",
+        "measurement_contract": "inverter_logic_transient_v2",
+        "performance_feasible": true,
+        "required_closure": "L6_post_layout_pvt",
+        "status": "pass"
+      },
+      "baseline_candidate": "cand_0002",
+      "candidate_count": 3,
+      "candidate_id": "cand_0003",
+      "circuit_kind": "inverter",
+      "closure_level": "L6_post_layout_pvt",
+      "config": "/home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/inverter_core.yaml",
+      "drc_count": 0,
+      "entered_warm_start_bank": true,
+      "executed": true,
+      "failure_counts": {
+        "sizing_optimizer:repair_post_layout_performance": 1
+      },
+      "failures": [],
+      "feedback_proven_transition_count": 1,
+      "feedback_trace_status": "proven",
+      "feedback_transition_count": 2,
+      "feedback_transitions": [
+        {
+          "candidate_closure_level": "L6_post_layout_pvt",
+          "candidate_id": "cand_0002",
+          "feedback_action": null,
+          "feedback_owner": null,
+          "feedback_reasons": [],
+          "metric_changes": [
+            {
+              "after": 6.0,
+              "before": 0.44999999999999996,
+              "changed": true,
+              "delta": 5.55,
+              "improved": false,
+              "metric": "Active_Area",
+              "objective": "min"
+            },
+            {
+              "after": 0.026021682957925698,
+              "before": 0.0018540545922318171,
+              "changed": true,
+              "delta": 0.02416762836569388,
+              "improved": false,
+              "metric": "Power",
+              "objective": "min"
+            },
+            {
+              "after": 1.62000078,
+              "before": 1.61999996,
+              "changed": true,
+              "delta": 8.200000001234997e-07,
+              "improved": true,
+              "metric": "logic_high_v",
+              "objective": "max"
+            },
+            {
+              "after": 2.72701626e-07,
+              "before": 3.75398261e-06,
+              "changed": true,
+              "delta": -3.481280984e-06,
+              "improved": true,
+              "metric": "logic_low_v",
+              "objective": "min"
+            },
+            {
+              "after": 1.620000507298374,
+              "before": 1.6199962060173898,
+              "changed": true,
+              "delta": 4.301280984275735e-06,
+              "improved": true,
+              "metric": "output_swing_v",
+              "objective": "max"
+            },
+            {
+              "after": 4.3899465750252106e-10,
+              "before": 3.5737003200941363e-11,
+              "changed": true,
+              "delta": 4.032576543015797e-10,
+              "improved": false,
+              "metric": "prop_delay_s",
+              "objective": "min"
+            }
+          ],
+          "proof_kind": null,
+          "proof_status": "incomplete",
+          "sizing_changes": {
+            "pull_down_nmos_l": {
+              "after": 2.0,
+              "before": 0.15
+            },
+            "pull_up_pmos_l": {
+              "after": 2.0,
+              "before": 0.15
+            }
+          },
+          "source_candidate": "cand_0001",
+          "source_closure_level": "L6_post_layout_pvt"
+        },
+        {
+          "candidate_closure_level": "L6_post_layout_pvt",
+          "candidate_id": "cand_0003",
+          "feedback_action": "repair_post_layout_performance",
+          "feedback_owner": "sizing_optimizer",
+          "feedback_reasons": [
+            "Active_Area:6>2"
+          ],
+          "metric_changes": [
+            {
+              "after": 0.44999999999999996,
+              "before": 6.0,
+              "changed": true,
+              "delta": -5.55,
+              "improved": true,
+              "metric": "Active_Area",
+              "objective": "min"
+            }
+          ],
+          "proof_kind": "sizing_metric_response",
+          "proof_status": "proven",
+          "sizing_changes": {
+            "pull_down_nmos_l": {
+              "after": 0.15,
+              "before": 2.0
+            },
+            "pull_up_pmos_l": {
+              "after": 0.15,
+              "before": 2.0
+            }
+          },
+          "source_candidate": "cand_0002",
+          "source_closure_level": "L6_post_layout_pvt"
+        }
+      ],
+      "id": "inverter",
+      "key_performance": {
+        "Active_Area": 0.44999999999999996,
+        "Power": 0.001854054592231958,
+        "logic_high_v": 1.61999996,
+        "logic_low_v": 3.75398261e-06,
+        "output_swing_v": 1.6199962060173898,
+        "prop_delay_s": 3.5737003200941363e-11
+      },
+      "layout_call_count": 3,
+      "lvs_match": "yes",
+      "measurement_contract": "inverter_logic_transient_v2",
+      "performance_feasible": true,
+      "pvt_passed_corners": 3,
+      "pvt_total_corners": 3,
+      "required_closure": "L6_post_layout_pvt",
+      "reward": 0.6000000000000001,
+      "run_commands": [
+        "SKY130A=$SKY130A python3 -m tools.analog_harness.cli regression --manifest /home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/regression.yaml --execute --fresh-root /home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3 --design inverter --archive"
+      ],
+      "source_state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/inverter_core/cand_0002/state.json",
+      "spice_call_count": 15,
+      "state": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/inverter_core/cand_0003/state.json",
+      "status": "pass",
+      "total_runtime_s": 284.341,
+      "warm_start_bank": "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/inverter_core/knowledge_transfer/warm_start_bank.json"
+    }
+  ],
+  "environment": {
+    "SKY130A": "/home/to/.ciel/ciel/sky130/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/sky130A",
+    "captured_at": "2026-07-29T05:21:37Z",
+    "docker": {
+      "command": [
+        "docker",
+        "version",
+        "--format",
+        "client={{.Client.Version}} server={{.Server.Version}}"
+      ],
+      "output": "client=29.4.1 server=29.4.1",
+      "returncode": 0
+    },
+    "docker_daemon_available": true,
+    "git_commit": {
+      "command": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "output": "81e214dd6f622a79b6b3a0d7dd78f26bd6579b3f",
+      "returncode": 0
+    },
+    "git_status": {
+      "command": [
+        "git",
+        "status",
+        "--short"
+      ],
+      "output": "M device_generation/device_generation/Mosfet.py\n M device_generation/device_generation/geometry_utils.py\n M docs/sky130_adapter/gds_remap_report.md\n M docs/sky130_adapter/sky130_pin_shape_postprocess.md\n M docs/sky130_adapter/trial_gds_layer_report.md\n M flow/python/Placer.py\n M tools/analog_harness/sim.py\n M tools/analog_harness/tests/test_layout_optimizer_state.py\n M tools/sky130_adapter/probe_gds_element_short_subsets.py\n M tools/sky130_adapter/strip_passive_geometry_from_gds.py\n M tools/sky130_adapter/test_geometry_utils.py\n M tools/sky130_adapter/test_mosfet_leaf_regressions.py\n M tools/sky130_adapter/test_strip_passive_geometry_from_gds.py\n?? $tmpnet\n?? SMCNR_SE_2st_AMP_ACDC_AC\n?? SMCNR_SE_2st_AMP_ACDC_GBW_PM\n?? SMCNR_SE_2st_AMP_ACDC_POWER\n?? SMCNR_SE_2st_AMP_ACDC_SWEEP\n?? configs/\n?? \"docs/analog_harness/2026.7.26\\345\\221\\250\\346\\212\\245-\\346\\275\\230\\346\\230\\266\\347\\203\\201_\\345\\206\\205\\345\\256\\271\\346\\225\\264\\347\\220\\206\\347\\211\\210.md\"\n?? docs/analog_harness/generate_standard_io_flow_docx.py\n?? docs/analog_harness/weekly_report_2026_w29.md\n?? docs/sky130_adapter/gds_text_label_analysis.md\n?? docs/sky130_adapter/gds_text_label_analysis_single.md\n?? docs/sky130_adapter/generate_paper_docx.py\n?? docs/sky130_adapter/inverter_pipeline.md\n?? docs/sky130_adapter/magical_runtime_repro_bundle_review.md\n?? docs/sky130_adapter/sky130_pin_label_postprocess.md\n?? docs/sky130_adapter/yandiansai_paper_draft.docx\n?? docs/sky130_adapter/yandiansai_paper_draft.md\n?? examples/inverter_sky130_try_powernets/\n?? examples/inverter_sky130_try_terminal_swap/\n?? examples/inverter_sky130_try_terminal_swap_powernets/\n?? examples/smcnr_se_2st_amp_sky130_try/artifact_index.md\n?? flow/python/power_pin_utils.py\n?? tools/perf_sim/\n?? tools/sky130_adapter/audit_route_added_geometry.py\n?? tools/sky130_adapter/filter_gds_boxes.py\n?? tools/sky130_adapter/inspect_gds_text_labels.py\n?? tools/sky130_adapter/partition_route_added_by_pin_connectivity.py\n?? tools/sky130_adapter/run_inverter_sky130_pipeline.sh\n?? tools/sky130_adapter/run_magic_lvs_inverter_pinned.sh\n?? tools/sky130_adapter/run_ota_perf_from_results.sh\n?? tools/sky130_adapter/run_yandiansai_reruns.sh\n?? tools/sky130_adapter/test_audit_route_added_geometry.py\n?? tools/sky130_adapter/test_filter_gds_boxes.py\n?? tools/sky130_adapter/test_partition_route_added_by_pin_connectivity.py\n?? tools/sky130_adapter/test_power_pin_utils.py\n?? tools/sky130_adapter/translate_gds_element_selector.py",
+      "returncode": 0
+    },
+    "host": "Linux-6.6.87.2-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "magic": {
+      "command": [
+        "magic",
+        "--version"
+      ],
+      "output": "8.3.637",
+      "returncode": 0
+    },
+    "netgen": {
+      "command": [
+        "/usr/lib/netgen/bin/netgen",
+        "-batch"
+      ],
+      "output": "Netgen 1.5.133 compiled on Thu Dec  1 22:32:11 UTC 2022\nWarning: netgen command 'global' use fully-qualified name '::netgen::global'",
+      "returncode": 0
+    },
+    "ngspice": {
+      "command": [
+        "ngspice",
+        "--version"
+      ],
+      "output": "******\n** ngspice-42 : Circuit level simulation program\n** Compiled with KLU Direct Linear Solver\n** The U. C. Berkeley CAD Group\n** Copyright 1985-1994, Regents of the University of California.\n** Copyright 2001-2023, The ngspice team.\n** Please get your ngspice manual from https://ngspice.sourceforge.io/docs.html\n** Please file your bug-reports at http://ngspice.sourceforge.net/bugrep.html\n** Creation Date: Sun Mar 31 20:15:14 UTC 2024\n******",
+      "returncode": 0
+    },
+    "python": "3.12.3"
+  },
+  "manifest": "/home/to/eda/tools/src/MAGICAL/tools/analog_harness/configs/regression.yaml",
+  "mode": "execute",
+  "passed_case_count": 4,
+  "status": "pass",
+  "total_runtime_s": 656.24
+}

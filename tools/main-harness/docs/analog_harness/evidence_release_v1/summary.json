@@ -1,0 +1,79 @@
+{
+  "schema_version": "analog_harness.publication_summary.v1",
+  "last_verified": "2026-07-23",
+  "verification_scope": "mos_only_projection + hybrid passive overlay",
+  "reference_regression": {
+    "status": "pass",
+    "passed": 4,
+    "total": 4,
+    "designs": {
+      "smc": {
+        "closure": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "lvs_match": "yes",
+        "pex_present": true,
+        "pvt": "3/3",
+        "performance_feasible": true
+      },
+      "ota": {
+        "closure": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "lvs_match": "yes",
+        "pex_present": true,
+        "pvt": "3/3",
+        "performance_feasible": true
+      },
+      "current_mirror": {
+        "closure": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "lvs_match": "yes",
+        "pex_present": true,
+        "pvt": "3/3",
+        "performance_feasible": true
+      },
+      "inverter": {
+        "closure": "L6_post_layout_pvt",
+        "drc_count": 0,
+        "lvs_match": "yes",
+        "pex_present": true,
+        "pvt": "3/3",
+        "performance_feasible": true
+      }
+    }
+  },
+  "pilots": {
+    "fan_smc_pin_3": {
+      "candidate": "fan_smc/cand_0002",
+      "closure": "L2_pre_layout_pvt",
+      "canonical_net_identity": "pass",
+      "detailed_route": "pass",
+      "drc_count": 0,
+      "lvs_match": "fail",
+      "source_after_merge": {"mos": 24, "nets": 18},
+      "extracted_after_merge": {"mos": 21, "nets": 13},
+      "performance_feasible": false
+    },
+    "leung_nmcf_pin_3": {
+      "candidate": "leung_nmcf/cand_0001",
+      "closure": "L2_pre_layout_pvt",
+      "canonical_net_identity": "pass",
+      "detailed_route": "pass",
+      "drc_count": 0,
+      "lvs_match": "fail",
+      "source_after_merge": {"mos": 24, "nets": 18},
+      "extracted_after_merge": {"mos": 21, "nets": 13},
+      "performance_feasible": false
+    }
+  },
+  "active_blocker": {
+    "owner": "connectivity_adapter",
+    "action": "diagnose_lvs_mismatch",
+    "summary": "route-added over-connectivity collapses three MOS devices and five nets"
+  },
+  "claims_not_made": [
+    "passive-inclusive full-GDS LVS",
+    "native passive signoff",
+    "Fan or Leung L4+",
+    "Fan or Leung performance feasibility"
+  ]
+}

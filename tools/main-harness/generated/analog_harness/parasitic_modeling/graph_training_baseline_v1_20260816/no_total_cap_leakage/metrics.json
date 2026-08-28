@@ -1,0 +1,929 @@
+{
+  "evaluation": {
+    "protocol": "leave_one_out",
+    "ridge_alpha": 1.0,
+    "sample_count": 11,
+    "scope": "training-interface baseline; not a model-quality claim"
+  },
+  "excluded_features": [
+    "edge_total_cap_ff",
+    "node_incident_cap_max_ff",
+    "node_incident_cap_mean_ff",
+    "node_positive_incident_cap_max_ff",
+    "node_positive_incident_cap_mean_ff"
+  ],
+  "feature_names": [
+    "edge_max_cap_ff",
+    "edge_mean_cap_ff",
+    "edge_positive_count",
+    "edge_positive_mean_cap_ff",
+    "edge_power_count",
+    "edge_zero_count",
+    "node_degree_max",
+    "node_degree_mean",
+    "num_edges",
+    "num_nodes",
+    "output_like_node_count",
+    "power_node_count"
+  ],
+  "feature_profile": "no_total_cap_leakage",
+  "feature_profile_description": "Drop direct full-graph capacitance sum features that leak total_cap_ff.",
+  "matrix_schema": "parasitic_graph_training_matrix.v1",
+  "models": {
+    "mean_baseline": {
+      "metrics": {
+        "cap_count": {
+          "mae": 13.436363636363637,
+          "max_abs_error": 35.599999999999994
+        },
+        "output_node_cap_ff": {
+          "mae": 45.93690945454546,
+          "max_abs_error": 158.572451
+        },
+        "total_cap_ff": {
+          "mae": 441.8801049090909,
+          "max_abs_error": 1415.802881
+        }
+      },
+      "predictions": [
+        {
+          "absolute_error": {
+            "cap_count": 7.0,
+            "output_node_cap_ff": 30.998238,
+            "total_cap_ff": 408.834571
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 0.80601,
+            "total_cap_ff": 99.32308
+          },
+          "design_id": "alfio_raffc_pin_3",
+          "error": {
+            "cap_count": -7.0,
+            "output_node_cap_ff": 30.998238,
+            "total_cap_ff": 408.834571
+          },
+          "graph_id": "alfio_raffc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 123.0,
+            "output_node_cap_ff": 31.804248,
+            "total_cap_ff": 508.157651
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 35.599999999999994,
+            "output_node_cap_ff": 29.509520000000002,
+            "total_cap_ff": 218.35679999999996
+          },
+          "actual": {
+            "cap_count": 156.0,
+            "output_node_cap_ff": 2.15939,
+            "total_cap_ff": 272.48469
+          },
+          "design_id": "hoilee_affc_pin_3",
+          "error": {
+            "cap_count": -35.599999999999994,
+            "output_node_cap_ff": 29.509520000000002,
+            "total_cap_ff": 218.35679999999996
+          },
+          "graph_id": "hoilee_affc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 120.4,
+            "output_node_cap_ff": 31.66891,
+            "total_cap_ff": 490.84148999999996
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 20.200000000000003,
+            "output_node_cap_ff": 158.572451,
+            "total_cap_ff": 968.198746
+          },
+          "actual": {
+            "cap_count": 142.0,
+            "output_node_cap_ff": 173.143,
+            "total_cap_ff": 1351.17155
+          },
+          "design_id": "leung_dfcfc1_pin_3",
+          "error": {
+            "cap_count": -20.200000000000003,
+            "output_node_cap_ff": -158.572451,
+            "total_cap_ff": -968.198746
+          },
+          "graph_id": "leung_dfcfc1_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 121.8,
+            "output_node_cap_ff": 14.570549,
+            "total_cap_ff": 382.972804
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 19.400000000000006,
+            "output_node_cap_ff": 25.608029000000002,
+            "total_cap_ff": 46.33895000000007
+          },
+          "actual": {
+            "cap_count": 106.0,
+            "output_node_cap_ff": 5.7062,
+            "total_cap_ff": 513.11719
+          },
+          "design_id": "leung_dfcfc2_pin_3",
+          "error": {
+            "cap_count": 19.400000000000006,
+            "output_node_cap_ff": 25.608029000000002,
+            "total_cap_ff": -46.33895000000007
+          },
+          "graph_id": "leung_dfcfc2_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 125.4,
+            "output_node_cap_ff": 31.314229,
+            "total_cap_ff": 466.77824
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 6.200000000000003,
+            "output_node_cap_ff": 20.937935000000003,
+            "total_cap_ff": 215.833708
+          },
+          "actual": {
+            "cap_count": 118.0,
+            "output_node_cap_ff": 9.95174,
+            "total_cap_ff": 274.77841
+          },
+          "design_id": "leung_nmcnr_pin_3",
+          "error": {
+            "cap_count": 6.200000000000003,
+            "output_node_cap_ff": 20.937935000000003,
+            "total_cap_ff": 215.833708
+          },
+          "graph_id": "leung_nmcnr_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 124.2,
+            "output_node_cap_ff": 30.889675,
+            "total_cap_ff": 490.612118
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 3.700000000000003,
+            "output_node_cap_ff": 28.932944,
+            "total_cap_ff": 240.923542
+          },
+          "actual": {
+            "cap_count": 127.0,
+            "output_node_cap_ff": 2.68355,
+            "total_cap_ff": 251.96947
+          },
+          "design_id": "peng_acbc_pin_3",
+          "error": {
+            "cap_count": -3.700000000000003,
+            "output_node_cap_ff": 28.932944,
+            "total_cap_ff": 240.923542
+          },
+          "graph_id": "peng_acbc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 123.3,
+            "output_node_cap_ff": 31.616494,
+            "total_cap_ff": 492.893012
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.4000000000000057,
+            "output_node_cap_ff": 30.045385,
+            "total_cap_ff": 339.430621
+          },
+          "actual": {
+            "cap_count": 124.0,
+            "output_node_cap_ff": 1.67224,
+            "total_cap_ff": 162.41758
+          },
+          "design_id": "qu2017_azc_pin_3",
+          "error": {
+            "cap_count": -0.4000000000000057,
+            "output_node_cap_ff": 30.045385,
+            "total_cap_ff": 339.430621
+          },
+          "graph_id": "qu2017_azc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 123.6,
+            "output_node_cap_ff": 31.717624999999998,
+            "total_cap_ff": 501.84820099999996
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 10.599999999999994,
+            "output_node_cap_ff": 94.080551,
+            "total_cap_ff": 1415.802881
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 114.514,
+            "total_cap_ff": 1758.0844
+          },
+          "design_id": "ramos_pfc_pin_3",
+          "error": {
+            "cap_count": 10.599999999999994,
+            "output_node_cap_ff": -94.080551,
+            "total_cap_ff": -1415.802881
+          },
+          "graph_id": "ramos_pfc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 124.6,
+            "output_node_cap_ff": 20.433449,
+            "total_cap_ff": 342.281519
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 27.099999999999994,
+            "output_node_cap_ff": 29.22869,
+            "total_cap_ff": 267.38595599999996
+          },
+          "actual": {
+            "cap_count": 99.0,
+            "output_node_cap_ff": 2.41469,
+            "total_cap_ff": 227.91273
+          },
+          "design_id": "sau_cfcc_pin_3",
+          "error": {
+            "cap_count": 27.099999999999994,
+            "output_node_cap_ff": 29.22869,
+            "total_cap_ff": 267.38595599999996
+          },
+          "graph_id": "sau_cfcc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 126.1,
+            "output_node_cap_ff": 31.64338,
+            "total_cap_ff": 495.298686
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 7.0,
+            "output_node_cap_ff": 28.286408,
+            "total_cap_ff": 370.38131
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 3.27131,
+            "total_cap_ff": 134.28059
+          },
+          "design_id": "tan_clia_pin_3",
+          "error": {
+            "cap_count": -7.0,
+            "output_node_cap_ff": 28.286408,
+            "total_cap_ff": 370.38131
+          },
+          "graph_id": "tan_clia_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 123.0,
+            "output_node_cap_ff": 31.557718,
+            "total_cap_ff": 504.66189999999995
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 10.599999999999994,
+            "output_node_cap_ff": 29.105853,
+            "total_cap_ff": 369.1940689999999
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 2.52636,
+            "total_cap_ff": 135.3599
+          },
+          "design_id": "yan_az_pin_3",
+          "error": {
+            "cap_count": 10.599999999999994,
+            "output_node_cap_ff": 29.105853,
+            "total_cap_ff": 369.1940689999999
+          },
+          "graph_id": "yan_az_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 124.6,
+            "output_node_cap_ff": 31.632213,
+            "total_cap_ff": 504.55396899999994
+          }
+        }
+      ],
+      "sample_count": 11
+    },
+    "nearest_neighbor": {
+      "metrics": {
+        "cap_count": {
+          "mae": 9.363636363636363,
+          "max_abs_error": 32.0
+        },
+        "output_node_cap_ff": {
+          "mae": 23.41264090909091,
+          "max_abs_error": 170.45945
+        },
+        "total_cap_ff": {
+          "mae": 249.3257972727273,
+          "max_abs_error": 1099.20208
+        }
+      },
+      "predictions": [
+        {
+          "absolute_error": {
+            "cap_count": 0.0,
+            "output_node_cap_ff": 2.4653,
+            "total_cap_ff": 34.957509999999985
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 0.80601,
+            "total_cap_ff": 99.32308
+          },
+          "design_id": "alfio_raffc_pin_3",
+          "error": {
+            "cap_count": 0.0,
+            "output_node_cap_ff": 2.4653,
+            "total_cap_ff": 34.957509999999985
+          },
+          "graph_id": "alfio_raffc_pin_3:cand_0001",
+          "nearest_graph_id": "tan_clia_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 3.27131,
+            "total_cap_ff": 134.28059
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 32.0,
+            "output_node_cap_ff": 0.4871500000000002,
+            "total_cap_ff": 110.06711000000001
+          },
+          "actual": {
+            "cap_count": 156.0,
+            "output_node_cap_ff": 2.15939,
+            "total_cap_ff": 272.48469
+          },
+          "design_id": "hoilee_affc_pin_3",
+          "error": {
+            "cap_count": -32.0,
+            "output_node_cap_ff": -0.4871500000000002,
+            "total_cap_ff": -110.06711000000001
+          },
+          "graph_id": "hoilee_affc_pin_3:cand_0001",
+          "nearest_graph_id": "qu2017_azc_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 124.0,
+            "output_node_cap_ff": 1.67224,
+            "total_cap_ff": 162.41758
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 15.0,
+            "output_node_cap_ff": 170.45945,
+            "total_cap_ff": 1099.20208
+          },
+          "actual": {
+            "cap_count": 142.0,
+            "output_node_cap_ff": 173.143,
+            "total_cap_ff": 1351.17155
+          },
+          "design_id": "leung_dfcfc1_pin_3",
+          "error": {
+            "cap_count": -15.0,
+            "output_node_cap_ff": -170.45945,
+            "total_cap_ff": -1099.20208
+          },
+          "graph_id": "leung_dfcfc1_pin_3:cand_0001",
+          "nearest_graph_id": "peng_acbc_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 127.0,
+            "output_node_cap_ff": 2.68355,
+            "total_cap_ff": 251.96947
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 7.0,
+            "output_node_cap_ff": 3.29151,
+            "total_cap_ff": 285.20446000000004
+          },
+          "actual": {
+            "cap_count": 106.0,
+            "output_node_cap_ff": 5.7062,
+            "total_cap_ff": 513.11719
+          },
+          "design_id": "leung_dfcfc2_pin_3",
+          "error": {
+            "cap_count": -7.0,
+            "output_node_cap_ff": -3.29151,
+            "total_cap_ff": -285.20446000000004
+          },
+          "graph_id": "leung_dfcfc2_pin_3:cand_0001",
+          "nearest_graph_id": "sau_cfcc_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 99.0,
+            "output_node_cap_ff": 2.41469,
+            "total_cap_ff": 227.91273
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 4.0,
+            "output_node_cap_ff": 7.425379999999999,
+            "total_cap_ff": 139.41851
+          },
+          "actual": {
+            "cap_count": 118.0,
+            "output_node_cap_ff": 9.95174,
+            "total_cap_ff": 274.77841
+          },
+          "design_id": "leung_nmcnr_pin_3",
+          "error": {
+            "cap_count": -4.0,
+            "output_node_cap_ff": -7.425379999999999,
+            "total_cap_ff": -139.41851
+          },
+          "graph_id": "leung_nmcnr_pin_3:cand_0001",
+          "nearest_graph_id": "yan_az_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 2.52636,
+            "total_cap_ff": 135.3599
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 3.0,
+            "output_node_cap_ff": 0.5877600000000003,
+            "total_cap_ff": 117.68888000000001
+          },
+          "actual": {
+            "cap_count": 127.0,
+            "output_node_cap_ff": 2.68355,
+            "total_cap_ff": 251.96947
+          },
+          "design_id": "peng_acbc_pin_3",
+          "error": {
+            "cap_count": 3.0,
+            "output_node_cap_ff": 0.5877600000000003,
+            "total_cap_ff": -117.68888000000001
+          },
+          "graph_id": "peng_acbc_pin_3:cand_0001",
+          "nearest_graph_id": "tan_clia_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 3.27131,
+            "total_cap_ff": 134.28059
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 3.0,
+            "output_node_cap_ff": 1.01131,
+            "total_cap_ff": 89.55189000000001
+          },
+          "actual": {
+            "cap_count": 124.0,
+            "output_node_cap_ff": 1.67224,
+            "total_cap_ff": 162.41758
+          },
+          "design_id": "qu2017_azc_pin_3",
+          "error": {
+            "cap_count": 3.0,
+            "output_node_cap_ff": 1.01131,
+            "total_cap_ff": 89.55189000000001
+          },
+          "graph_id": "qu2017_azc_pin_3:cand_0001",
+          "nearest_graph_id": "peng_acbc_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 127.0,
+            "output_node_cap_ff": 2.68355,
+            "total_cap_ff": 251.96947
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 28.0,
+            "output_node_cap_ff": 58.629000000000005,
+            "total_cap_ff": 406.91284999999993
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 114.514,
+            "total_cap_ff": 1758.0844
+          },
+          "design_id": "ramos_pfc_pin_3",
+          "error": {
+            "cap_count": 28.0,
+            "output_node_cap_ff": 58.629000000000005,
+            "total_cap_ff": -406.91284999999993
+          },
+          "graph_id": "ramos_pfc_pin_3:cand_0001",
+          "nearest_graph_id": "leung_dfcfc1_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 142.0,
+            "output_node_cap_ff": 173.143,
+            "total_cap_ff": 1351.17155
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 7.0,
+            "output_node_cap_ff": 3.29151,
+            "total_cap_ff": 285.20446000000004
+          },
+          "actual": {
+            "cap_count": 99.0,
+            "output_node_cap_ff": 2.41469,
+            "total_cap_ff": 227.91273
+          },
+          "design_id": "sau_cfcc_pin_3",
+          "error": {
+            "cap_count": 7.0,
+            "output_node_cap_ff": 3.29151,
+            "total_cap_ff": 285.20446000000004
+          },
+          "graph_id": "sau_cfcc_pin_3:cand_0001",
+          "nearest_graph_id": "leung_dfcfc2_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 106.0,
+            "output_node_cap_ff": 5.7062,
+            "total_cap_ff": 513.11719
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.0,
+            "output_node_cap_ff": 2.4653,
+            "total_cap_ff": 34.957509999999985
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 3.27131,
+            "total_cap_ff": 134.28059
+          },
+          "design_id": "tan_clia_pin_3",
+          "error": {
+            "cap_count": 0.0,
+            "output_node_cap_ff": -2.4653,
+            "total_cap_ff": -34.957509999999985
+          },
+          "graph_id": "tan_clia_pin_3:cand_0001",
+          "nearest_graph_id": "alfio_raffc_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 0.80601,
+            "total_cap_ff": 99.32308
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 4.0,
+            "output_node_cap_ff": 7.425379999999999,
+            "total_cap_ff": 139.41851
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 2.52636,
+            "total_cap_ff": 135.3599
+          },
+          "design_id": "yan_az_pin_3",
+          "error": {
+            "cap_count": 4.0,
+            "output_node_cap_ff": 7.425379999999999,
+            "total_cap_ff": 139.41851
+          },
+          "graph_id": "yan_az_pin_3:cand_0001",
+          "nearest_graph_id": "leung_nmcnr_pin_3:cand_0001",
+          "predicted": {
+            "cap_count": 118.0,
+            "output_node_cap_ff": 9.95174,
+            "total_cap_ff": 274.77841
+          }
+        }
+      ],
+      "sample_count": 11
+    },
+    "ridge_regression": {
+      "metrics": {
+        "cap_count": {
+          "mae": 0.7917945918911239,
+          "max_abs_error": 4.067826684153715
+        },
+        "output_node_cap_ff": {
+          "mae": 30.356789936509664,
+          "max_abs_error": 103.33731996418702
+        },
+        "total_cap_ff": {
+          "mae": 33.939786346081966,
+          "max_abs_error": 83.00375382993889
+        }
+      },
+      "predictions": [
+        {
+          "absolute_error": {
+            "cap_count": 0.4737059358541842,
+            "output_node_cap_ff": 15.667380820752129,
+            "total_cap_ff": 30.703225655460727
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 0.80601,
+            "total_cap_ff": 99.32308
+          },
+          "design_id": "alfio_raffc_pin_3",
+          "error": {
+            "cap_count": -0.4737059358541842,
+            "output_node_cap_ff": 15.667380820752129,
+            "total_cap_ff": 30.703225655460727
+          },
+          "graph_id": "alfio_raffc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 129.52629406414582,
+            "output_node_cap_ff": 16.47339082075213,
+            "total_cap_ff": 130.02630565546073
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 2.0789928319478292,
+            "output_node_cap_ff": 54.22434156980986,
+            "total_cap_ff": 38.34879854067168
+          },
+          "actual": {
+            "cap_count": 156.0,
+            "output_node_cap_ff": 2.15939,
+            "total_cap_ff": 272.48469
+          },
+          "design_id": "hoilee_affc_pin_3",
+          "error": {
+            "cap_count": -2.0789928319478292,
+            "output_node_cap_ff": 54.22434156980986,
+            "total_cap_ff": 38.34879854067168
+          },
+          "graph_id": "hoilee_affc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 153.92100716805217,
+            "output_node_cap_ff": 56.38373156980986,
+            "total_cap_ff": 310.8334885406717
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.5411685619590401,
+            "output_node_cap_ff": 92.13335794564986,
+            "total_cap_ff": 83.00375382993889
+          },
+          "actual": {
+            "cap_count": 142.0,
+            "output_node_cap_ff": 173.143,
+            "total_cap_ff": 1351.17155
+          },
+          "design_id": "leung_dfcfc1_pin_3",
+          "error": {
+            "cap_count": -0.5411685619590401,
+            "output_node_cap_ff": -92.13335794564986,
+            "total_cap_ff": -83.00375382993889
+          },
+          "graph_id": "leung_dfcfc1_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 141.45883143804096,
+            "output_node_cap_ff": 81.00964205435014,
+            "total_cap_ff": 1268.1677961700611
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.4379612717159205,
+            "output_node_cap_ff": 3.7817339916756287,
+            "total_cap_ff": 25.9977927198604
+          },
+          "actual": {
+            "cap_count": 106.0,
+            "output_node_cap_ff": 5.7062,
+            "total_cap_ff": 513.11719
+          },
+          "design_id": "leung_dfcfc2_pin_3",
+          "error": {
+            "cap_count": 0.4379612717159205,
+            "output_node_cap_ff": 3.7817339916756287,
+            "total_cap_ff": -25.9977927198604
+          },
+          "graph_id": "leung_dfcfc2_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 106.43796127171592,
+            "output_node_cap_ff": 9.487933991675629,
+            "total_cap_ff": 487.11939728013965
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.08183107009728019,
+            "output_node_cap_ff": 4.335265819399716,
+            "total_cap_ff": 18.780390480423875
+          },
+          "actual": {
+            "cap_count": 118.0,
+            "output_node_cap_ff": 9.95174,
+            "total_cap_ff": 274.77841
+          },
+          "design_id": "leung_nmcnr_pin_3",
+          "error": {
+            "cap_count": 0.08183107009728019,
+            "output_node_cap_ff": 4.335265819399716,
+            "total_cap_ff": 18.780390480423875
+          },
+          "graph_id": "leung_nmcnr_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 118.08183107009728,
+            "output_node_cap_ff": 14.287005819399715,
+            "total_cap_ff": 293.5588004804239
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.040102363489538106,
+            "output_node_cap_ff": 6.237392567559409,
+            "total_cap_ff": 0.6832039179015226
+          },
+          "actual": {
+            "cap_count": 127.0,
+            "output_node_cap_ff": 2.68355,
+            "total_cap_ff": 251.96947
+          },
+          "design_id": "peng_acbc_pin_3",
+          "error": {
+            "cap_count": -0.040102363489538106,
+            "output_node_cap_ff": 6.237392567559409,
+            "total_cap_ff": -0.6832039179015226
+          },
+          "graph_id": "peng_acbc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 126.95989763651046,
+            "output_node_cap_ff": 8.92094256755941,
+            "total_cap_ff": 251.28626608209848
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 4.067826684153715,
+            "output_node_cap_ff": 25.820288455056485,
+            "total_cap_ff": 40.90995615971815
+          },
+          "actual": {
+            "cap_count": 124.0,
+            "output_node_cap_ff": 1.67224,
+            "total_cap_ff": 162.41758
+          },
+          "design_id": "qu2017_azc_pin_3",
+          "error": {
+            "cap_count": 4.067826684153715,
+            "output_node_cap_ff": -25.820288455056485,
+            "total_cap_ff": 40.90995615971815
+          },
+          "graph_id": "qu2017_azc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 128.06782668415372,
+            "output_node_cap_ff": -24.148048455056486,
+            "total_cap_ff": 203.32753615971814
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.22619886822901947,
+            "output_node_cap_ff": 103.33731996418702,
+            "total_cap_ff": 62.45715161304088
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 114.514,
+            "total_cap_ff": 1758.0844
+          },
+          "design_id": "ramos_pfc_pin_3",
+          "error": {
+            "cap_count": 0.22619886822901947,
+            "output_node_cap_ff": 103.33731996418702,
+            "total_cap_ff": 62.45715161304088
+          },
+          "graph_id": "ramos_pfc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 114.22619886822902,
+            "output_node_cap_ff": 217.851319964187,
+            "total_cap_ff": 1820.5415516130408
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.3469356457522821,
+            "output_node_cap_ff": 20.3183292065031,
+            "total_cap_ff": 16.607544734907776
+          },
+          "actual": {
+            "cap_count": 99.0,
+            "output_node_cap_ff": 2.41469,
+            "total_cap_ff": 227.91273
+          },
+          "design_id": "sau_cfcc_pin_3",
+          "error": {
+            "cap_count": 0.3469356457522821,
+            "output_node_cap_ff": -20.3183292065031,
+            "total_cap_ff": -16.607544734907776
+          },
+          "graph_id": "sau_cfcc_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 99.34693564575228,
+            "output_node_cap_ff": -17.9036392065031,
+            "total_cap_ff": 211.30518526509223
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.1974245264808303,
+            "output_node_cap_ff": 4.234332050594089,
+            "total_cap_ff": 19.7819071707589
+          },
+          "actual": {
+            "cap_count": 130.0,
+            "output_node_cap_ff": 3.27131,
+            "total_cap_ff": 134.28059
+          },
+          "design_id": "tan_clia_pin_3",
+          "error": {
+            "cap_count": -0.1974245264808303,
+            "output_node_cap_ff": 4.234332050594089,
+            "total_cap_ff": 19.7819071707589
+          },
+          "graph_id": "tan_clia_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 129.80257547351917,
+            "output_node_cap_ff": 7.50564205059409,
+            "total_cap_ff": 154.0624971707589
+          }
+        },
+        {
+          "absolute_error": {
+            "cap_count": 0.21759275112272292,
+            "output_node_cap_ff": 3.834946910418984,
+            "total_cap_ff": 36.06392498421883
+          },
+          "actual": {
+            "cap_count": 114.0,
+            "output_node_cap_ff": 2.52636,
+            "total_cap_ff": 135.3599
+          },
+          "design_id": "yan_az_pin_3",
+          "error": {
+            "cap_count": 0.21759275112272292,
+            "output_node_cap_ff": -3.834946910418984,
+            "total_cap_ff": 36.06392498421883
+          },
+          "graph_id": "yan_az_pin_3:cand_0001",
+          "nearest_graph_id": null,
+          "predicted": {
+            "cap_count": 114.21759275112272,
+            "output_node_cap_ff": -1.3085869104189845,
+            "total_cap_ff": 171.42382498421884
+          }
+        }
+      ],
+      "ridge_alpha": 1.0,
+      "sample_count": 11
+    }
+  },
+  "schema_version": "parasitic_graph_training_baseline.v1",
+  "target_names": [
+    "cap_count",
+    "total_cap_ff",
+    "output_node_cap_ff"
+  ],
+  "warnings": [
+    "Only 11 graph samples are available; metrics are smoke-test diagnostics.",
+    "Direct full-graph capacitance sum features are excluded; this profile is the preferred non-leaky smoke check for total_cap_ff.",
+    "Ridge regression is implemented without external dependencies for reproducible plumbing checks.",
+    "Performance labels are excluded because Stage3 performance remains observation-only."
+  ]
+}

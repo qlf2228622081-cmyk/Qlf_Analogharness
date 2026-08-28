@@ -1,0 +1,1742 @@
+{
+  "batch_replay_manifest": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/batch_replay_manifest.json",
+  "created_at": "2026-08-25T11:05:22.331337+00:00",
+  "dry_run": false,
+  "environment_contract": {
+    "checks": {
+      "MAGICAL_DOCKER_IMAGE": "pass",
+      "MAGICAL_PEX_MAGIC_DOCKER_IMAGE": "pass",
+      "analog_gym_root": "pass",
+      "frozen_pex_image_id": "pass",
+      "magic": "pass",
+      "sky130a": "pass",
+      "source_netlist": "pass"
+    },
+    "docker_images": {
+      "MAGICAL_DOCKER_IMAGE": "sha256:f5e8909673c9cb33185b6ed2a8437050417584e3c99553980d65fa614e8a46bd",
+      "MAGICAL_PEX_MAGIC_DOCKER_IMAGE": "sha256:09c1c5f465142e1d0de0c3488bc650bd334c29feb9ab828093121a549ad2b8b8"
+    },
+    "environment_loader": "/home/qlf/IOT/scripts/env/magical_sky130_env.sh",
+    "environment_script": "/home/qlf/IOT/config/magical_sky130.local.env",
+    "expected_magic_version": "8.3.637",
+    "failures": [],
+    "magic_path": "/home/qlf/IOT/scripts/env/bin/magic",
+    "magic_version": "8.3.637",
+    "schema_version": "grpo_to_pcs_admission_runner.environment.v1",
+    "status": "pass",
+    "variables": {
+      "ANALOG_BENCH_ROOT": "/home/qlf/IOT/Others'Projects/Analog/AnalogGym-main—LJT/AnalogGym-main",
+      "ANALOG_GYM_ROOT": "/home/qlf/IOT/Others'Projects/Analog/AnalogGym-main—LJT/AnalogGym-main",
+      "MAGICAL_MAGIC_PROFILE": "pcs_pex_8_3_637",
+      "SKY130A": "/home/qlf/.ciel/ciel/sky130/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/sky130A"
+    }
+  },
+  "environment_preflight": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/environment_preflight.json",
+  "jobs": [
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0000",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0000.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0000.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0000.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0000",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0000.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0001",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0001.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0001.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0001.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0001",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0001.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0002",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0002.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0002.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0002.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0002",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0002.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0003",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0003.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0003.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0003.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0003",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0003.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0004",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0004.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0004.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0004.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0004",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0004.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0005",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0005.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0005.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0005.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0005",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0005.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0006",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0006.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0006.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0006.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0006",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0006.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0007",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0007.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0007.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0007.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0007",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0007.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0008",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0008.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0008.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0008.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0008",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0008.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0009",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0009.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0009.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0009.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0009",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0009.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0010",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0010.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0010.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0010.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0010",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0010.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0011",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0011.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0011.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0011.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0011",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0011.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0012",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0012.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0012.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0012.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0012",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0012.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0013",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0013.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0013.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0013.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0013",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0013.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0014",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0014.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0014.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0014.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0014",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0014.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0015",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0015.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0015.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0015.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0015",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0015.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0016",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0016.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0016.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0016.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0016",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0016.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0017",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0017.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0017.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0017.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0017",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0017.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0018",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0018.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0018.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0018.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0018",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0018.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0019",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0019.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0019.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0019.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0019",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0019.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0020",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0020.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0020.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0020.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0020",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0020.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0021",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0021.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0021.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0021.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0021",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0021.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0022",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0022.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0022.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0022.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0022",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0022.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0023",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0023.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0023.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0023.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0023",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0023.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0024",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0024.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0024.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0024.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0024",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0024.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0025",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0025.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0025.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0025.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0025",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0025.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0026",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0026.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0026.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0026.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0026",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0026.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0027",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0027.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0027.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0027.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0027",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0027.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0028",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0028.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0028.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0028.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0028",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0028.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0029",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0029.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0029.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0029.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0029",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0029.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0030",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0030.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0030.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0030.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0030",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0030.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0031",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0031.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0031.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0031.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0031",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0031.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0032",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0032.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0032.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0032.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0032",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0032.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0033",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0033.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0033.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0033.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0033",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0033.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0034",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0034.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0034.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0034.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0034",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0034.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0035",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0035.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0035.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0035.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0035",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0035.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0036",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0036.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0036.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0036.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0036",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0036.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0037",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0037.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0037.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0037.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0037",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0037.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0038",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0038.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0038.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0038.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0038",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0038.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0039",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0039.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0039.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0039.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0039",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0039.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0040",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0040.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0040.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0040.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0040",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0040.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0041",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0041.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0041.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0041.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0041",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0041.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0042",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0042.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0042.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0042.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0042",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0042.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0043",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0043.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0043.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0043.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0043",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0043.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0044",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0044.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0044.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0044.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0044",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0044.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0045",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0045.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0045.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0045.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0045",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0045.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0046",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0046.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0046.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0046.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0046",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0046.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0047",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0047.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0047.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0047.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0047",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0047.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0048",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0048.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0048.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0048.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0048",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0048.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0049",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0049.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0049.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0049.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0049",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0049.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0050",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0050.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0050.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0050.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0050",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0050.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0051",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0051.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0051.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0051.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0051",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0051.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0052",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0052.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0052.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0052.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0052",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0052.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0053",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0053.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0053.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0053.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0053",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0053.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0054",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0054.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0054.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0054.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0054",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0054.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0055",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0055.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0055.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0055.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0055",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0055.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0056",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0056.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0056.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0056.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0056",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0056.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0057",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0057.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0057.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0057.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0057",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0057.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0058",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0058.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0058.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0058.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0058",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0058.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0059",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0059.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0059.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0059.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0059",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0059.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0060",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0060.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0060.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0060.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0060",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0060.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0061",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0061.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0061.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0061.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0061",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0061.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0062",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0062.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0062.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0062.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0062",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0062.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0063",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0063.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0063.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0063.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0063",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0063.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0064",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0064.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0064.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0064.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0064",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0064.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0065",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0065.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0065.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0065.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0065",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0065.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0066",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0066.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0066.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0066.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0066",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0066.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0067",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0067.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0067.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0067.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0067",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0067.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0068",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0068.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0068.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0068.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0068",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0068.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0069",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0069.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0069.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0069.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0069",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0069.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0070",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0070.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0070.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0070.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0070",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0070.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0071",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0071.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0071.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0071.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0071",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0071.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0072",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0072.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0072.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0072.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0072",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0072.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0073",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0073.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0073.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0073.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0073",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0073.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0074",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0074.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0074.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0074.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0074",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0074.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0075",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0075.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0075.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0075.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0075",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0075.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0076",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0076.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0076.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0076.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0076",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0076.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0077",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0077.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0077.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0077.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0077",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0077.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0078",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0078.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0078.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0078.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0078",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0078.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0079",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0079.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0079.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0079.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0079",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0079.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0080",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0080.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0080.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0080.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0080",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0080.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0081",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0081.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0081.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0081.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0081",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0081.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0082",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0082.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0082.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0082.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0082",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0082.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0083",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0083.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0083.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0083.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0083",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0083.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0084",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0084.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0084.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0084.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0084",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0084.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0085",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0085.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0085.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0085.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0085",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0085.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0086",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0086.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0086.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0086.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0086",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0086.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0087",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0087.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0087.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0087.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0087",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0087.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0088",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0088.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0088.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0088.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0088",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0088.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0089",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0089.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0089.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0089.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0089",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0089.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0090",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0090.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0090.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0090.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0090",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0090.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0091",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0091.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0091.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0091.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0091",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0091.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0092",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0092.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0092.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0092.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0092",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0092.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0093",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0093.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0093.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0093.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0093",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0093.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0094",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0094.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0094.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0094.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0094",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0094.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0095",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0095.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0095.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0095.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0095",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0095.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0096",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0096.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0096.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0096.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0096",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0096.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0097",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0097.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0097.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0097.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0097",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0097.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0098",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0098.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0098.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0098.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0098",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0098.source_state.json"
+    },
+    {
+      "candidate_id": "grpo_leung_dfcfc2_0099",
+      "command": [
+        "python3",
+        "-m",
+        "tools.analog_harness.cli",
+        "promote-source-candidate",
+        "--config",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0099.yaml",
+        "--source-state",
+        "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0099.source_state.json",
+        "--no-knowledge-archive"
+      ],
+      "config_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/configs/grpo_leung_dfcfc2_0099.yaml",
+      "run_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0099",
+      "source_state_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/l0_replay_preparation/source_states/grpo_leung_dfcfc2_0099.source_state.json"
+    }
+  ],
+  "kill_after_s": 60,
+  "output_dir": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1",
+  "resume": true,
+  "schema_version": "grpo_to_pcs_admission_runner.v1",
+  "timeout_s": 1800
+}

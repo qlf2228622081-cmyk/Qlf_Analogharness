@@ -1,0 +1,98 @@
+design_id: current_mirror_core
+top_cell: current_mirror_core
+circuit_kind: current_mirror
+
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: examples/current_mirror_sky130_try/current_mirror_magical.sp
+  source_config: examples/current_mirror_sky130_try/current_mirror.json
+  runs_dir: generated/analog_harness/current_mirror_core
+
+ports: {vdd: VDD, vss: GND, bias: IBIAS, output: IOUT}
+
+verification:
+  scope: mos_only_projection
+  note: "Current mirror closure uses MOS-only connectivity LVS/PEX."
+  passive_aware: {enabled: false}
+
+optimizer:
+  backend: analoggym_grpo
+  analoggym_template_circuit: current_mirror
+  random_seed: 152
+  cold_start_sigma: 0.2
+  deterministic_feedback_enabled: true
+
+frontend_results: {enabled: false, max_candidates: 1, sources: []}
+policy: {sizing_repair_reward_threshold: -0.25}
+
+knowledge_transfer:
+  enabled: true
+  archive_dir: generated/analog_harness/current_mirror_core/knowledge_transfer
+  min_reward: -0.25
+  max_records: 32
+  require_performance_feasible: true
+  closure_levels: [L4_layout_verified_mos_only, L5_post_layout_nominal, L6_post_layout_pvt]
+  preserve_model_artifacts: false
+
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  wsl_distro: Ubuntu-24.04
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+
+simulation:
+  source: current_mirror_template
+  template: current_mirror
+  measurement_contract: current_mirror_dc_balance_v1
+  ngspice_binary: ngspice
+  run_ngspice: true
+  allow_proxy_fallback: false
+  vdd: 1.8
+  temp_c: 27.0
+  vcm: 0.9
+  output_voltage_v: 0.9
+  output_step_v: 0.05
+  tran_step_s: 1.0e-9
+  tran_stop_s: 3.0e-7
+  step_time_s: 1.0e-8
+  bias: {mode: voltage, variable: bias_voltage_v, default: 0.8}
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: false
+  project_sky130_primitives_to_direct_models: false
+  project_magical_macros_to_sky130: false
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+      - {name: tt_1v8_27C, model_corner: tt, vdd: 1.8, temp_c: 27.0}
+      - {name: ss_1v62_125C, model_corner: ss, vdd: 1.62, temp_c: 125.0}
+      - {name: ff_1v98_-25C, model_corner: ff, vdd: 1.98, temp_c: -25.0}
+
+performance:
+  reference_current_uA: {target: 0.1, objective: max}
+  output_balance_error_uA: {target: 5.0, objective: min}
+  mirror_error_fraction: {target: 0.25, objective: min}
+  op_output_headroom_min_v: {target: 0.05, objective: max}
+  op_bias_headroom_min_v: {target: 0.05, objective: max}
+  Power: {target: 0.35, objective: min, qualification: smoke, provenance: local_harness_smoke_threshold_no_external_current_mirror_spec}
+  Active_Area: {target: 10.0, objective: min}
+
+sizing_variables:
+  - {name: reference_nmos_w, kind: device, instances: [m0], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: reference_nmos_l, kind: device, instances: [m0], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: reference_nmos_nf, kind: device, instances: [m0], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: reference_nmos_multi, kind: device, instances: [m0], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: output_nmos_w, kind: device, instances: [m1], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: output_nmos_l, kind: device, instances: [m1], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: output_nmos_nf, kind: device, instances: [m1], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: output_nmos_multi, kind: device, instances: [m1], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: reference_pmos_w, kind: device, instances: [m2], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: reference_pmos_l, kind: device, instances: [m2], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: reference_pmos_nf, kind: device, instances: [m2], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: reference_pmos_multi, kind: device, instances: [m2], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: output_pmos_w, kind: device, instances: [m3], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: output_pmos_l, kind: device, instances: [m3], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: output_pmos_nf, kind: device, instances: [m3], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: output_pmos_multi, kind: device, instances: [m3], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_voltage_v, kind: testbench, param: bias_voltage, min: 0.5, max: 1.2, step: 0.01, init: 0.8}

@@ -1,0 +1,40 @@
+RUN: check explicit power-net config
+RUN: MAGICAL placement/routing in Docker
+RUN: build LVS-oriented ioPin
+RUN: remap GDS
+RUN: add Sky130 pin labels
+warning: --only-top-ports not set; all ioPin entries will be labeled
+RUN: add Sky130 pin shapes
+RUN: Magic DRC
+RUN: filter extraction-only GDS layers
+RUN: Magic extraction
+RUN: prepare raw/connectivity LVS netlists
+RUN: Netgen connectivity LVS
+RUN: analyze LVS result
+RUN: summarize Magic PEX
+Summary written: /home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/summary.md
+CASE_NAME=smcnr_se_2st_amp_cand_0001
+TOP_CELL=SMCNR_SE_2st_AMP
+RAW_SUBCKT_PORTS=
+ANONYMOUS_NODES=none
+DRC_COUNT=0
+CONNECTIVITY_LVS_MATCH=yes
+NET_RENAMES_USED=no
+PEX_CAPS=34
+PEX_TOTAL_CAP_FF=432.739 fF
+RUN: /home/to/eda/tools/src/MAGICAL/tools/sky130_adapter/run_sky130_case_pipeline.sh --case-name smcnr_se_2st_amp_cand_0001 --case-dir generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/case --top-cell SMCNR_SE_2st_AMP --magical-netlist generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/case/SMCNR_SE_2st_AMP_cand_0001.sp --config generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/case/smcnr_se_2st_amp_cand_0001.json --vdd vdda --vss gnda --out-dir generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout --convert-xschem no --output-node vout
+
+SKY130_PIPELINE_RESULT
+CASE_NAME=smcnr_se_2st_amp_cand_0001
+TOP_CELL=SMCNR_SE_2st_AMP
+FINAL_GDS=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/case/SMCNR_SE_2st_AMP.sky130.pinned_shapes.gds
+DRC_COUNT=0
+CONNECTIVITY_LVS_MATCH=yes
+PEX_CAPS=34
+PEX_TOTAL_CAP_FF=432.739 fF
+DRC_REPORT=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/magic_drc.log
+RAW_EXTRACTED_NETLIST=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/SMCNR_SE_2st_AMP_extracted.raw.spice
+CONNECTIVITY_LVS_RESULT=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/lvs_result_summary.md
+PEX_SUMMARY=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/pex_summary.md
+KLAYOUT_GDS=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/case/SMCNR_SE_2st_AMP.sky130.pinned_shapes.gds
+SUMMARY_MD=/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/summary.md

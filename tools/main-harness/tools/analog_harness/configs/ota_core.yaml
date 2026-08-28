@@ -1,0 +1,110 @@
+design_id: ota_core
+top_cell: ota_core
+circuit_kind: ota
+
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: examples/ota_core_sky130_try/ota_core_magical.sp
+  source_config: examples/ota_core_sky130_try/ota_core.json
+  runs_dir: generated/analog_harness/ota_core
+
+ports:
+  vdd: VDD
+  vss: GND
+  inputs: [VINM, VINP]
+  bias: IB
+  output: VOUT
+
+verification:
+  scope: mos_only_projection
+  note: "OTA M2 closure uses MOS-only connectivity LVS/PEX."
+  passive_aware:
+    enabled: false
+
+optimizer:
+  backend: analoggym_grpo
+  analoggym_template_circuit: five_transistor_ota
+  random_seed: 152
+  cold_start_sigma: 0.2
+
+frontend_results:
+  enabled: false
+  max_candidates: 1
+  sources: []
+
+policy:
+  sizing_repair_reward_threshold: -0.25
+
+knowledge_transfer:
+  enabled: true
+  archive_dir: generated/analog_harness/ota_core/knowledge_transfer
+  min_reward: -0.25
+  max_records: 32
+  require_performance_feasible: true
+  closure_levels:
+    - L4_layout_verified_mos_only
+    - L5_post_layout_nominal
+    - L6_post_layout_pvt
+  preserve_model_artifacts: false
+
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  wsl_distro: Ubuntu-24.04
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+
+simulation:
+  source: ota_template
+  template: ota
+  measurement_contract: ota_voltage_bias_v1
+  ngspice_binary: ngspice
+  run_ngspice: true
+  allow_proxy_fallback: false
+  vdd: 1.8
+  temp_c: 27.0
+  vcm: 0.9
+  load_cap_f: 1.0e-12
+  input_step_v: 0.005
+  ac_stop_hz: 1000000000.0
+  tran_step_s: 1.0e-9
+  tran_stop_s: 3.0e-7
+  step_time_s: 1.0e-8
+  settling_tolerance_fraction: 0.01
+  bias: {mode: voltage, variable: bias_voltage_v, default: 0.8}
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: false
+  project_sky130_primitives_to_direct_models: false
+  project_magical_macros_to_sky130: false
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+      - {name: tt_1v8_27C, model_corner: tt, vdd: 1.8, temp_c: 27.0}
+      - {name: ss_1v62_125C, model_corner: ss, vdd: 1.62, temp_c: 125.0}
+      - {name: ff_1v98_-25C, model_corner: ff, vdd: 1.98, temp_c: -25.0}
+
+performance:
+  op_output_headroom_min_v: {target: 0.05, objective: max}
+  op_bias_headroom_min_v: {target: 0.05, objective: max}
+  dcgain: {target: 15.0, objective: max}
+  GBW: {target: 5000000.0, objective: max}
+  phase_margin: {target: 60.0, objective: max}
+  Power: {target: 0.05, objective: min}
+  Active_Area: {target: 20.0, objective: min}
+  settlingTime: {target: 0.000001, objective: min}
+
+sizing_variables:
+  - {name: input_pair_w, kind: device, instances: [m6, m2], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: input_pair_l, kind: device, instances: [m6, m2], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: input_pair_nf, kind: device, instances: [m6, m2], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: input_pair_multi, kind: device, instances: [m6, m2], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: load_pmos_w, kind: device, instances: [m7, m8], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: load_pmos_l, kind: device, instances: [m7, m8], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: load_pmos_nf, kind: device, instances: [m7, m8], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: load_pmos_multi, kind: device, instances: [m7, m8], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: tail_nmos_w, kind: device, instances: [m1], param: w, min: 0.42, max: 12.0, step: 0.02, init: 1.26, unit: u}
+  - {name: tail_nmos_l, kind: device, instances: [m1], param: l, min: 0.15, max: 2.0, step: 0.01, init: 0.15, unit: u}
+  - {name: tail_nmos_nf, kind: device, instances: [m1], param: nf, min: 1, max: 8, step: 1, init: 2, integer: true}
+  - {name: tail_nmos_multi, kind: device, instances: [m1], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_voltage_v, kind: testbench, param: bias_voltage, min: 0.5, max: 1.2, step: 0.01, init: 0.8}

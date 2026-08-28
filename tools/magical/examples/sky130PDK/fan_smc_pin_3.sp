@@ -1,0 +1,1 @@
+/home/qlf/IOT/references/MAGICAL-/generated/analoggym_adapter_audits/fan_smc_pin_3/magical_case/fan_smc_pin_3.sp

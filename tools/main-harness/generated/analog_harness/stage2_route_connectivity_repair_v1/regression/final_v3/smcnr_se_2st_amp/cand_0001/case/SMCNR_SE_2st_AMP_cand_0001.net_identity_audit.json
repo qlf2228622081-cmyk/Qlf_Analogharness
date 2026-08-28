@@ -1,0 +1,66 @@
+{
+  "all_encountered_net_spellings": [
+    "gnda",
+    "ibias",
+    "net53",
+    "outn",
+    "outp",
+    "vdda",
+    "vin",
+    "vip",
+    "vout"
+  ],
+  "ambiguous_aliases": {},
+  "canonical_mapping": {},
+  "canonical_power_names": {
+    "vdd": "vdda",
+    "vss": "gnda"
+  },
+  "canonicalization_provenance": [],
+  "casefold_equivalence_classes": {},
+  "configured_power_names": {
+    "vdd": "vdda",
+    "vss": "gnda"
+  },
+  "declared_ports": [
+    "vdda",
+    "gnda",
+    "vin",
+    "vip",
+    "ibias",
+    "vout"
+  ],
+  "layout_semantics": "MAGICAL_case_sensitive_net_names",
+  "ports_with_no_connected_device_terminals": [],
+  "power_like_internal_nets_not_classified_as_power": [],
+  "schema_version": "analog_harness.net_identity_audit.v1",
+  "source_semantics": "SPICE_case_insensitive_nodes",
+  "terminal_reference_counts_after": {
+    "mos": {
+      "gnda": 6,
+      "ibias": 4,
+      "net53": 3,
+      "outn": 3,
+      "outp": 4,
+      "vdda": 8,
+      "vin": 1,
+      "vip": 1,
+      "vout": 2
+    }
+  },
+  "terminal_reference_counts_before": {
+    "mos": {
+      "gnda": 6,
+      "ibias": 4,
+      "net53": 3,
+      "outn": 3,
+      "outp": 4,
+      "vdda": 8,
+      "vin": 1,
+      "vip": 1,
+      "vout": 2
+    }
+  },
+  "top_cell": "SMCNR_SE_2st_AMP",
+  "unresolved_split_power_nets": []
+}

@@ -1,0 +1,361 @@
+* NGSPICE file created from leung_nmcf_pin_3_flat.ext - technology: sky130A
+
+* Harness source parameter dependencies
+.param mosfet_0_8_w_biascm_pmos=1 mosfet_0_8_l_biascm_pmos=1 mosfet_0_8_m_biascm_pmos=4 mosfet_8_2_w_gm1_pmos=1.3 mosfet_8_2_l_gm1_pmos=0.5 mosfet_8_2_m_gm1_pmos=4 mosfet_10_1_w_gm2_pmos=1 mosfet_10_1_l_gm2_pmos=1 mosfet_10_1_m_gm2_pmos=4 mosfet_11_1_w_gmf2_pmos=1 mosfet_11_1_l_gmf2_pmos=1 mosfet_11_1_m_gmf2_pmos=4 mosfet_17_7_w_biascm_nmos=1 mosfet_17_7_l_biascm_nmos=1 mosfet_17_7_m_biascm_nmos=4 mosfet_21_2_w_load2_nmos=1 mosfet_21_2_l_load2_nmos=1 mosfet_21_2_m_load2_nmos=4 mosfet_23_1_w_gm3_nmos=1 mosfet_23_1_l_gm3_nmos=1 mosfet_23_1_m_gm3_nmos=4 capacitor_0=5p capacitor_1=3p current_0_bias=20u
+.subckt leung_nmcf_pin_3_flat
+X0 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X1 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X2 vdda net013 VB3 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X3 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X4 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X5 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X6 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X7 VB3 VB3 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X8 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X9 net050 VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X10 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X11 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X12 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X13 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X14 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X15 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X16 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X17 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X18 gnda VB3 VB3 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X19 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X20 vdda VOUTN net050 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X21 vout net049 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X22 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X23 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X24 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X25 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X26 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X27 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X28 net049 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X29 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X30 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X31 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X32 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X33 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X34 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X35 VOUTN VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X36 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X37 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X38 net31 vinp net063 net31 sky130_fd_pr__pfet_01v8 ad=0.2925 pd=3.05 as=0.195 ps=1.6 w=1.3 l=0.5
+X39 gnda net049 vout gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X40 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X41 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X42 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X43 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X44 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X45 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X46 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X47 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X48 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X49 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X50 vdda net013 DM_1 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X51 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X52 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X53 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X54 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X55 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X56 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X57 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X58 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X59 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X60 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X61 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X62 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X63 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X64 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X65 VB4 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X66 gnda net043 net049 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X67 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X68 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X69 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X70 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X71 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X72 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X73 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X74 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X75 vdda net013 net049 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X76 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X77 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X78 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X79 net013 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X80 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X81 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X82 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X83 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X84 vdda VOUTN net050 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X85 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X86 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X87 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X88 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X89 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X90 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X91 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X92 net063 vinp net31 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.2925 ps=3.05 w=1.3 l=0.5
+X93 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X94 DM_1 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X95 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X96 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X97 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X98 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X99 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X100 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X101 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X102 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X103 net31 vinn DM_2 net31 sky130_fd_pr__pfet_01v8 ad=0.2925 pd=3.05 as=0.195 ps=1.6 w=1.3 l=0.5
+X104 VOUTN VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X105 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X106 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X107 gnda VB3 VB3 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X108 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X109 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X110 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X111 vdda VOUTN VOUTN vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X112 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X113 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X114 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X115 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X116 net049 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X117 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X118 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X119 vdda net013 VB4 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X120 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X121 vdda net013 VB3 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X122 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X123 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X124 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X125 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X126 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X127 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X128 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X129 vdda net013 DM_1 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X130 net31 vinp net063 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.195 ps=1.6 w=1.3 l=0.5
+X131 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X132 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X133 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X134 net013 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X135 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X136 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X137 net043 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X138 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X139 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X140 VB3 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X141 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X142 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X143 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X144 VB4 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X145 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X146 vdda net013 net049 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X147 DM_2 vinn net31 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.2925 ps=3.05 w=1.3 l=0.5
+X148 net050 VOUTN vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X149 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X150 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X151 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X152 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X153 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X154 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X155 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X156 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X157 vdda net013 net013 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X158 vout net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X159 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X160 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X161 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X162 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X163 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X164 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X165 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X166 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X167 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X168 net063 vinp net31 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.195 ps=1.6 w=1.3 l=0.5
+X169 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X170 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X171 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X172 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X173 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X174 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X175 VB3 VB3 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X176 vdda net050 vout vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X177 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X178 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X179 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X180 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X181 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X182 DM_1 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X183 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X184 DM_1 VB3 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X185 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X186 DM_2 VB3 VOUTN gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X187 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X188 net043 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X189 vout net049 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X190 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X191 net31 vinn DM_2 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.195 ps=1.6 w=1.3 l=0.5
+X192 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X193 net56 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X194 vdda VOUTN VOUTN vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X195 VOUTN VB3 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X196 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X197 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X198 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X199 gnda net043 net043 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X200 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X201 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X202 gnda VB4 net56 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X203 VB3 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X204 DM_2 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X205 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X206 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X207 net043 net050 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X208 gnda net049 vout gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X209 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X210 net54 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X211 VB4 VB3 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X212 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X213 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X214 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X215 vdda net013 net31 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X216 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X217 vdda net050 net043 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X218 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X219 net54 VB3 VB4 gnda sky130_fd_pr__nfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=1
+X220 net049 net043 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X221 vdda net050 net043 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X222 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X223 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X224 net050 VB3 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X225 gnda VB4 net54 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X226 vdda net013 net013 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X227 vdda net013 VB4 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X228 gnda VB4 net063 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X229 net31 net013 vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X230 net063 VB4 gnda gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=1
+X231 net063 VB3 net050 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X232 gnda VB4 DM_2 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X233 DM_2 vinn net31 net31 sky130_fd_pr__pfet_01v8 ad=0.195 pd=1.6 as=0.195 ps=1.6 w=1.3 l=0.5
+X234 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+X235 net56 VB3 DM_1 gnda sky130_fd_pr__nfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=1
+C0 net043 net063 0.0059f
+C1 net013 vinn 0.02189f
+C2 vdda vout 0.59142f
+C3 net050 vout 0.38542f
+C4 net043 DM_2 0.00223f
+C5 net56 vdda 0.05356f
+C6 net050 net56 0.04049f
+C7 vout VB3 0.03144f
+C8 vdda DM_1 0.87925f
+C9 net050 DM_1 0.10505f
+C10 net56 VB3 4.4305f
+C11 DM_1 VB3 1.10146f
+C12 vdda net063 0.23531f
+C13 net050 net063 0.84689f
+C14 VB4 net043 0.09442f
+C15 net043 net54 0.12672f
+C16 net063 VB3 4.47543f
+C17 vdda DM_2 0.29052f
+C18 net050 DM_2 0.26784f
+C19 vinp net063 0.24452f
+C20 DM_2 VB3 4.026f
+C21 vinp DM_2 0.0028f
+C22 VOUTN vdda 3.59333f
+C23 net050 VOUTN 0.30141f
+C24 net56 vout 0.00691f
+C25 VOUTN VB3 1.18208f
+C26 VB4 vdda 1.30839f
+C27 vdda net54 0.06279f
+C28 net050 VB4 0.09085f
+C29 VOUTN vinp 0.02376f
+C30 DM_1 vout 0.0178f
+C31 net56 DM_1 0.84606f
+C32 net54 VB3 3.93583f
+C33 VB4 VB3 2.25552f
+C34 vout net063 0
+C35 net56 net063 0.05251f
+C36 DM_1 net063 0
+C37 net56 DM_2 0.15398f
+C38 DM_1 DM_2 0.02672f
+C39 VOUTN net56 0.02858f
+C40 net013 net31 1.63405f
+C41 DM_2 net063 0.42182f
+C42 VOUTN DM_1 0.09408f
+C43 VB4 vout 0
+C44 net56 VB4 1.16223f
+C45 VB4 DM_1 0.02587f
+C46 VOUTN net063 0.19626f
+C47 VOUTN DM_2 0.95679f
+C48 VB4 net063 2.58335f
+C49 net063 net54 0.04562f
+C50 VB4 DM_2 3.21899f
+C51 DM_2 net54 0.05136f
+C52 net013 net043 0.04367f
+C53 VOUTN VB4 0.00655f
+C54 VB4 net54 2.29181f
+C55 net31 vinn 1.04397f
+C56 net013 vdda 15.7762f
+C57 net050 net013 0.08377f
+C58 net013 VB3 0.42896f
+C59 net013 vinp 0.01755f
+C60 net043 net049 0.59405f
+C61 vdda net049 0.55751f
+C62 net050 net049 0.13269f
+C63 net013 vout 0.0264f
+C64 net56 net013 0
+C65 net049 VB3 0.17526f
+C66 net013 DM_1 0.41833f
+C67 net013 net063 0.03254f
+C68 vdda vinn 0.02446f
+C69 net050 vinn 0.01174f
+C70 net013 DM_2 0.06348f
+C71 vinn VB3 0
+C72 vinp vinn 0.00497f
+C73 VOUTN net013 0
+C74 vout net049 0.28014f
+C75 DM_1 net049 0
+C76 VB4 net013 0.38041f
+C77 vinn net063 0.0028f
+C78 vinn DM_2 0.24452f
+C79 VOUTN vinn 0.01037f
+C80 net31 vdda 1.38001f
+C81 net050 net31 0.00492f
+C82 net31 VB3 0
+C83 net31 vinp 1.04397f
+C84 net043 vdda 0.38379f
+C85 net050 net043 0.30331f
+C86 net043 VB3 0.41059f
+C87 net31 net063 0.37305f
+C88 net050 vdda 3.63664f
+C89 net31 DM_2 0.37305f
+C90 vdda VB3 0.95867f
+C91 net050 VB3 2.07296f
+C92 vdda vinp 0.02014f
+C93 VOUTN net31 0.01372f
+C94 net043 vout 0.02523f
+C95 net013 net049 0.42808f
+C96 net56 net043 0.0071f
+C97 net043 DM_1 0
+C98 vinp gnda 0.23386f
+C99 vinn gnda 0.23776f
+C100 net013 gnda 4.54802f
+C101 vout gnda 0.7238f
+C102 DM_1 gnda 1.4514f
+C103 net049 gnda 2.59599f
+C104 VOUTN gnda 1.80604f
+C105 net050 gnda 1.63393f
+C106 net56 gnda 1.54484f
+C107 net043 gnda 4.91298f
+C108 net54 gnda 1.62389f
+C109 VB3 gnda 16.6802f
+C110 net063 gnda 6.02199f
+C111 DM_2 gnda 5.53996f
+C112 VB4 gnda 49.8082f
+C113 net31 gnda 4.14813f
+C114 vdda gnda 52.0028f
+* Harness hybrid passive overlay
+C_harness_overlay_0 net049 vout 'CAPACITOR_1'
+C_harness_overlay_1 net050 vout 'CAPACITOR_0'
+.ends
+

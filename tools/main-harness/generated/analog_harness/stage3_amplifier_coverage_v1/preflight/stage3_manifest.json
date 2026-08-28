@@ -1,0 +1,278 @@
+{
+  "schema_version": "stage3_amplifier_manifest.v1",
+  "scope": "non-LDO AnalogGym amplifier coverage; no GRPO or sizing search",
+  "waves": {
+    "A": [
+      "Alfio_RAFFC_Pin_3",
+      "Sau_CFCC_Pin_3",
+      "Ramos_PFC_Pin_3",
+      "Leung_DFCFC1_Pin_3",
+      "Leung_DFCFC2_Pin_3",
+      "HoiLee_AFFC_Pin_3",
+      "Peng_ACBC_Pin_3"
+    ],
+    "B": [
+      "Leung_NMCNR_Pin_3",
+      "Tan_CLIA_Pin_3"
+    ],
+    "C": [
+      "Qu2017_AZC_Pin_3",
+      "Yan_AZ_Pin_3"
+    ]
+  },
+  "circuits": [
+    {
+      "wave": "A",
+      "source_name": "Alfio_RAFFC_Pin_3",
+      "design_id": "alfio_raffc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Alfio_RAFFC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Alfio_RAFFC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 24,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "Sau_CFCC_Pin_3",
+      "design_id": "sau_cfcc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Sau_CFCC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Sau_CFCC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 24,
+        "R": 0,
+        "C": 1,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "Ramos_PFC_Pin_3",
+      "design_id": "ramos_pfc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Ramos_PFC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Ramos_PFC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 24,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "Leung_DFCFC1_Pin_3",
+      "design_id": "leung_dfcfc1_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Leung_DFCFC1_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Leung_DFCFC1_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 26,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "Leung_DFCFC2_Pin_3",
+      "design_id": "leung_dfcfc2_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Leung_DFCFC2_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Leung_DFCFC2_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 26,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "HoiLee_AFFC_Pin_3",
+      "design_id": "hoilee_affc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/HoiLee_AFFC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/HoiLee_AFFC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 30,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "A",
+      "source_name": "Peng_ACBC_Pin_3",
+      "design_id": "peng_acbc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Peng_ACBC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Peng_ACBC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 27,
+        "R": 0,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "B",
+      "source_name": "Leung_NMCNR_Pin_3",
+      "design_id": "leung_nmcnr_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Leung_NMCNR_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Leung_NMCNR_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 24,
+        "R": 1,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "B",
+      "source_name": "Tan_CLIA_Pin_3",
+      "design_id": "tan_clia_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Tan_CLIA_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Tan_CLIA_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 25,
+        "R": 1,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "C",
+      "source_name": "Qu2017_AZC_Pin_3",
+      "design_id": "qu2017_azc_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Qu2017_AZC_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Qu2017_AZC_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 25,
+        "R": 4,
+        "C": 3,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    },
+    {
+      "wave": "C",
+      "source_name": "Yan_AZ_Pin_3",
+      "design_id": "yan_az_pin_3",
+      "source_netlist": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/spice_netlist/Yan_AZ_Pin_3",
+      "design_variables": "/home/to/eda/tools/src/_external_repo_audit/CODA-Team_AnalogGym_audit/AnalogGym/Amplifier/design_variables/Yan_AZ_Pin_3",
+      "ports": [
+        "gnda",
+        "vdda",
+        "vinn",
+        "vinp",
+        "vout"
+      ],
+      "devices": {
+        "MOS": 21,
+        "R": 3,
+        "C": 2,
+        "I": 1,
+        "other_X": 0
+      },
+      "source_ready": true,
+      "passive_boundary": "mos_only_projection + hybrid_passive_overlay"
+    }
+  ]
+}

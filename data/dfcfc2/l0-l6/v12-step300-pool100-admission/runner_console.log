@@ -1,0 +1,37 @@
+Traceback (most recent call last):
+  File "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/tools/analog_harness/grpo_to_pcs_admission_runner.py", line 823, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/tools/analog_harness/grpo_to_pcs_admission_runner.py", line 509, in main
+    result = run_admission_batch(
+             ^^^^^^^^^^^^^^^^^^^^
+  File "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/tools/analog_harness/grpo_to_pcs_admission_runner.py", line 327, in run_admission_batch
+    result = _run_one_plan(
+             ^^^^^^^^^^^^^^
+  File "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/tools/analog_harness/grpo_to_pcs_admission_runner.py", line 534, in _run_one_plan
+    completed = subprocess.run(
+                ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/subprocess.py", line 2115, in _communicate
+    ready = selector.select(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/selectors.py", line 415, in select
+    fd_event_list = self._selector.poll(timeout)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+{
+  "completed": 100,
+  "returncodes": {
+    "0": 99,
+    "124": 1
+  },
+  "schema_version": "grpo_to_pcs_admission_runner.progress.v1",
+  "status": "finished",
+  "total": 100,
+  "updated_at": "2026-08-25T19:30:45.704173+00:00"
+}

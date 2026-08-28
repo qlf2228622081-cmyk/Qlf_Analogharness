@@ -1,0 +1,171 @@
+{
+  "all_encountered_net_spellings": [
+    "DM_1",
+    "DM_2",
+    "GNDA",
+    "VB3",
+    "VB4",
+    "VDDA",
+    "VINN",
+    "VINP",
+    "VOUT",
+    "VOUTN",
+    "gnda",
+    "net013",
+    "net043",
+    "net049",
+    "net050",
+    "net063",
+    "net31",
+    "net54",
+    "net56",
+    "vdda",
+    "vinn",
+    "vinp",
+    "vout"
+  ],
+  "ambiguous_aliases": {},
+  "canonical_mapping": {
+    "GNDA": "gnda",
+    "VDDA": "vdda",
+    "VINN": "vinn",
+    "VINP": "vinp",
+    "VOUT": "vout"
+  },
+  "canonical_power_names": {
+    "vdd": "vdda",
+    "vss": "gnda"
+  },
+  "canonicalization_provenance": [
+    {
+      "basis": "case-insensitive SPICE terminal matches unique formal subckt port",
+      "canonical": "gnda",
+      "original": "GNDA",
+      "scope": "selected_top_subcircuit_terminal_references"
+    },
+    {
+      "basis": "case-insensitive SPICE terminal matches unique formal subckt port",
+      "canonical": "vdda",
+      "original": "VDDA",
+      "scope": "selected_top_subcircuit_terminal_references"
+    },
+    {
+      "basis": "case-insensitive SPICE terminal matches unique formal subckt port",
+      "canonical": "vinn",
+      "original": "VINN",
+      "scope": "selected_top_subcircuit_terminal_references"
+    },
+    {
+      "basis": "case-insensitive SPICE terminal matches unique formal subckt port",
+      "canonical": "vinp",
+      "original": "VINP",
+      "scope": "selected_top_subcircuit_terminal_references"
+    },
+    {
+      "basis": "case-insensitive SPICE terminal matches unique formal subckt port",
+      "canonical": "vout",
+      "original": "VOUT",
+      "scope": "selected_top_subcircuit_terminal_references"
+    }
+  ],
+  "casefold_equivalence_classes": {
+    "gnda": [
+      "GNDA",
+      "gnda"
+    ],
+    "vdda": [
+      "VDDA",
+      "vdda"
+    ],
+    "vinn": [
+      "VINN",
+      "vinn"
+    ],
+    "vinp": [
+      "VINP",
+      "vinp"
+    ],
+    "vout": [
+      "VOUT",
+      "vout"
+    ]
+  },
+  "configured_power_names": {
+    "vdd": "vdda",
+    "vss": "gnda"
+  },
+  "declared_ports": [
+    "gnda",
+    "vdda",
+    "vinn",
+    "vinp",
+    "vout"
+  ],
+  "layout_semantics": "MAGICAL_case_sensitive_net_names",
+  "ports_with_no_connected_device_terminals": [],
+  "power_like_internal_nets_not_classified_as_power": [],
+  "schema_version": "analog_harness.net_identity_audit.v1",
+  "source_semantics": "SPICE_case_insensitive_nodes",
+  "terminal_reference_counts_after": {
+    "independent_source": {
+      "gnda": 1,
+      "net013": 1
+    },
+    "mos": {
+      "DM_1": 2,
+      "DM_2": 3,
+      "VB3": 7,
+      "VB4": 6,
+      "VOUTN": 4,
+      "gnda": 20,
+      "net013": 7,
+      "net043": 4,
+      "net049": 3,
+      "net050": 4,
+      "net063": 3,
+      "net31": 5,
+      "net54": 2,
+      "net56": 2,
+      "vdda": 20,
+      "vinn": 1,
+      "vinp": 1,
+      "vout": 2
+    },
+    "passive": {
+      "net050": 1,
+      "vout": 1
+    }
+  },
+  "terminal_reference_counts_before": {
+    "independent_source": {
+      "GNDA": 1,
+      "net013": 1
+    },
+    "mos": {
+      "DM_1": 2,
+      "DM_2": 3,
+      "GNDA": 20,
+      "VB3": 7,
+      "VB4": 6,
+      "VDDA": 20,
+      "VINN": 1,
+      "VINP": 1,
+      "VOUT": 2,
+      "VOUTN": 4,
+      "net013": 7,
+      "net043": 4,
+      "net049": 3,
+      "net050": 4,
+      "net063": 3,
+      "net31": 5,
+      "net54": 2,
+      "net56": 2
+    },
+    "passive": {
+      "VOUT": 1,
+      "net050": 1
+    }
+  },
+  "top_cell": "fan_smc_pin_3",
+  "unresolved_split_power_nets": []
+}

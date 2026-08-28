@@ -1,0 +1,4622 @@
+{
+  "counts": {
+    "flow_l6": 14,
+    "performance_trusted_for_training": 1,
+    "records": 14,
+    "stage2_fixed_gds": 3,
+    "stage3_fresh": 11
+  },
+  "dataset_scope": "PCS MOS-only PEX baselines for parasitic modeling",
+  "notes": [
+    "This dataset is built from committed state and compact evidence; it does not rerun layout, extraction, or simulation.",
+    "Connectivity LVS is not property-level LVS or native-passive full-GDS signoff.",
+    "performance_label_validity must be checked before using pre/post metrics as training labels."
+  ],
+  "records": [
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [],
+        "present": {
+          "candidate_netlist": true,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": true,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "smcnr_se_2st_amp",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": null,
+          "pre_total": null
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -142687.47968832124,
+          "Power": 0.0,
+          "dcgain": -3.999999999848569e-05,
+          "phase_margin": -2.2005462329387484,
+          "settlingTime": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 113.8,
+          "GBW": 4679659.075019295,
+          "Power": 0.030739401,
+          "dcgain": 70.75908,
+          "phase_margin": 61.253689550978166,
+          "settlingTime": 2.8919999999999997e-07
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 5668993.473204886,
+          "pvt_max_Power": 0.0361102504,
+          "pvt_max_phase_margin": 61.54887252438138,
+          "pvt_max_settlingTime": 2.8919999999999997e-07,
+          "pvt_min_GBW": 4087257.445585705,
+          "pvt_min_Power": 0.024140767,
+          "pvt_min_phase_margin": 61.15592650835838,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 113.8,
+          "GBW": 4822346.554707617,
+          "Power": 0.030739401,
+          "dcgain": 70.75912,
+          "phase_margin": 63.454235783916914,
+          "settlingTime": 2.8919999999999997e-07
+        },
+        "pre_layout_pvt": {},
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": null,
+          "pre_total": null
+        }
+      },
+      "performance_feasible": true,
+      "performance_label_validity": {
+        "mode": "performance_evaluated",
+        "performance_feasible": true,
+        "reasons": [],
+        "trusted_for_training": true
+      },
+      "pex": {
+        "cap_count": 34,
+        "largest_caps": [
+          {
+            "cap": "C21",
+            "node1": "vout",
+            "node2": "outn",
+            "value_ff": 137.14
+          },
+          {
+            "cap": "C33",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 114.49
+          },
+          {
+            "cap": "C12",
+            "node1": "ibias",
+            "node2": "vdda",
+            "value_ff": 68.4154
+          },
+          {
+            "cap": "C30",
+            "node1": "outn",
+            "node2": "gnda",
+            "value_ff": 43.0951
+          },
+          {
+            "cap": "C26",
+            "node1": "vout",
+            "node2": "gnda",
+            "value_ff": 21.7724
+          },
+          {
+            "cap": "C32",
+            "node1": "ibias",
+            "node2": "gnda",
+            "value_ff": 15.5865
+          },
+          {
+            "cap": "C24",
+            "node1": "vout",
+            "node2": "vdda",
+            "value_ff": 7.50491
+          },
+          {
+            "cap": "C27",
+            "node1": "outp",
+            "node2": "gnda",
+            "value_ff": 6.7746
+          },
+          {
+            "cap": "C1",
+            "node1": "vout",
+            "node2": "ibias",
+            "value_ff": 5.87092
+          },
+          {
+            "cap": "C11",
+            "node1": "vdda",
+            "node2": "net53",
+            "value_ff": 1.66403
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 8,
+            "node": "vout",
+            "sum_cap_ff": 172.429
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 8,
+            "node": "gnda",
+            "sum_cap_ff": 202.934
+          },
+          {
+            "cap_count": 8,
+            "node": "vdda",
+            "sum_cap_ff": 194.549
+          },
+          {
+            "cap_count": 7,
+            "node": "outn",
+            "sum_cap_ff": 183.123
+          },
+          {
+            "cap_count": 8,
+            "node": "vout",
+            "sum_cap_ff": 172.429
+          },
+          {
+            "cap_count": 8,
+            "node": "ibias",
+            "sum_cap_ff": 92.1581
+          },
+          {
+            "cap_count": 7,
+            "node": "outp",
+            "sum_cap_ff": 9.73664
+          },
+          {
+            "cap_count": 8,
+            "node": "net53",
+            "sum_cap_ff": 5.48574
+          },
+          {
+            "cap_count": 7,
+            "node": "vip",
+            "sum_cap_ff": 2.53064
+          },
+          {
+            "cap_count": 7,
+            "node": "vin",
+            "sum_cap_ff": 2.5301
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 432.739
+      },
+      "record_id": "smcnr_se_2st_amp:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          0.4871794871794872,
+          -0.3913043478260869,
+          -1.0,
+          -1.0,
+          -0.7391304347826086,
+          0.6521739130434783,
+          -1.0,
+          -0.7994858611825193,
+          0.6521739130434783,
+          -1.0,
+          -0.7391304347826086,
+          -0.935483870967742,
+          0.6521739130434783,
+          0.09677419354838701,
+          -0.7773913043478261,
+          0.6521739130434783,
+          -0.5483870967741935,
+          -0.6842105263157895,
+          -0.5,
+          -0.4920634920634921,
+          -0.7435897435897436,
+          -0.11111111111111116,
+          -0.02564102564102566
+        ],
+        "count": 23,
+        "values": {
+          "bias_pmos_l": 10.0,
+          "bias_pmos_w": 1.0,
+          "bias_ref_multi": 1,
+          "bias_tail_multi": 4,
+          "comp_cap_lr": 10.0,
+          "comp_cap_nr": 24,
+          "comp_res_lr": 4.0,
+          "comp_res_series": 17,
+          "comp_res_wr": 400.0,
+          "diff_pair_l": 4.0,
+          "diff_pair_multi": 1,
+          "diff_pair_nf": 1,
+          "diff_pair_w": 15.0,
+          "ibias_current_uA": 1.0,
+          "load_nmos_l": 10.0,
+          "load_nmos_multi": 1,
+          "load_nmos_w": 2.0,
+          "second_stage_nmos_l": 10.0,
+          "second_stage_nmos_multi": 8,
+          "second_stage_nmos_w": 1.78,
+          "second_stage_pmos_l": 10.0,
+          "second_stage_pmos_multi": 18,
+          "second_stage_pmos_w": 0.6
+        }
+      },
+      "source_family": "stage2_fixed_gds",
+      "state_path": "generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/state.json",
+      "top_cell": "SMCNR_SE_2st_AMP",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [],
+        "present": {
+          "candidate_netlist": true,
+          "layout_projection_report": true,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": true,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0008",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "fan_smc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -6589407.040780977,
+          "Power": -0.746767543053339,
+          "dcgain": -58.99181,
+          "phase_margin": 63.09028918151006,
+          "settlingTime": -9.468736000000001e-05
+        },
+        "post_layout": {
+          "Active_Area": 9.3,
+          "GBW": 10.062204188425799,
+          "Power": 6.94946661e-07,
+          "dcgain": 42.60709,
+          "phase_margin": 219.34479388807006,
+          "settlingTime": 0.00030531263999999996
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 12.902292692649224,
+          "pvt_max_Power": 1.60572274e-06,
+          "pvt_max_phase_margin": 222.8273861468111,
+          "pvt_max_settlingTime": 0.00035231263999999996,
+          "pvt_min_GBW": 4.957870372345995,
+          "pvt_min_Power": 6.94946661e-07,
+          "pvt_min_phase_margin": 207.01778880733016,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 9.3,
+          "GBW": 6589417.102985166,
+          "Power": 0.746768238,
+          "dcgain": 101.5989,
+          "phase_margin": 156.25450470656,
+          "settlingTime": 0.00039999999999999996
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 8607906.905866085,
+          "pvt_max_Power": 0.842342732,
+          "pvt_max_phase_margin": 238.05299955774362,
+          "pvt_max_settlingTime": 0.00039999999999999996,
+          "pvt_min_GBW": 2502553.2905784496,
+          "pvt_min_Power": 0.660289565,
+          "pvt_min_phase_margin": 129.5869856924917,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": false,
+      "performance_label_validity": {
+        "mode": "performance_evaluated",
+        "performance_feasible": false,
+        "reasons": [
+          "missing_or_legacy_bias_overlay"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 115,
+        "largest_caps": [
+          {
+            "cap": "C114",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 140.91
+          },
+          {
+            "cap": "C35",
+            "node1": "net013",
+            "node2": "vdda",
+            "value_ff": 78.745
+          },
+          {
+            "cap": "C112",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 61.3804
+          },
+          {
+            "cap": "C107",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 22.7896
+          },
+          {
+            "cap": "C41",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 22.283
+          },
+          {
+            "cap": "C100",
+            "node1": "net013",
+            "node2": "gnda",
+            "value_ff": 19.6674
+          },
+          {
+            "cap": "C2",
+            "node1": "VOUTN",
+            "node2": "vdda",
+            "value_ff": 18.8199
+          },
+          {
+            "cap": "C113",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 12.3866
+          },
+          {
+            "cap": "C102",
+            "node1": "net049",
+            "node2": "gnda",
+            "value_ff": 10.3197
+          },
+          {
+            "cap": "C105",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 6.73537
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 13,
+            "node": "vout",
+            "sum_cap_ff": 11.9045
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 302.854
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 279.823
+          },
+          {
+            "cap_count": 16,
+            "node": "net013",
+            "sum_cap_ff": 113.569
+          },
+          {
+            "cap_count": 13,
+            "node": "VB4",
+            "sum_cap_ff": 80.5897
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 56.5218
+          },
+          {
+            "cap_count": 13,
+            "node": "net050",
+            "sum_cap_ff": 37.007
+          },
+          {
+            "cap_count": 13,
+            "node": "net31",
+            "sum_cap_ff": 30.4611
+          },
+          {
+            "cap_count": 15,
+            "node": "VOUTN",
+            "sum_cap_ff": 28.9305
+          },
+          {
+            "cap_count": 11,
+            "node": "net049",
+            "sum_cap_ff": 17.7544
+          },
+          {
+            "cap_count": 12,
+            "node": "net063",
+            "sum_cap_ff": 17.1078
+          },
+          {
+            "cap_count": 15,
+            "node": "DM_2",
+            "sum_cap_ff": 16.9867
+          },
+          {
+            "cap_count": 13,
+            "node": "vout",
+            "sum_cap_ff": 11.9045
+          },
+          {
+            "cap_count": 15,
+            "node": "net043",
+            "sum_cap_ff": 11.1884
+          },
+          {
+            "cap_count": 8,
+            "node": "net56",
+            "sum_cap_ff": 10.4624
+          },
+          {
+            "cap_count": 8,
+            "node": "net54",
+            "sum_cap_ff": 10.2113
+          },
+          {
+            "cap_count": 12,
+            "node": "DM_1",
+            "sum_cap_ff": 8.79028
+          },
+          {
+            "cap_count": 10,
+            "node": "vinn",
+            "sum_cap_ff": 3.79569
+          },
+          {
+            "cap_count": 6,
+            "node": "vinp",
+            "sum_cap_ff": 3.73733
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage2_route_connectivity_repair_v1/fan_smc/cand_0008/layout/pex_summary.md",
+        "total_cap_ff": 520.847
+      },
+      "record_id": "fan_smc_pin_3:cand_0008",
+      "sizing": {
+        "action_normalized": [
+          -0.8947368421052632,
+          -0.6000000000000001,
+          -0.3877551020408163,
+          -0.49473684210526314,
+          -0.6000000000000001,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.6000000000000001,
+          -0.7142857142857143,
+          -0.8947368421052632,
+          -0.6000000000000001,
+          -0.875751503006012,
+          -0.8947368421052632,
+          -0.6000000000000001,
+          -0.8775510204081632,
+          -0.8105263157894738,
+          -0.6000000000000001,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.6000000000000001,
+          -0.3877551020408163,
+          -0.020408163265306256,
+          -0.41414141414141414
+        ],
+        "count": 23,
+        "values": {
+          "bias_current_ua": 30.0,
+          "bias_nmos_l": 1.4,
+          "bias_nmos_m": 4,
+          "bias_nmos_w": 1.0,
+          "bias_pmos_l": 1.4,
+          "bias_pmos_m": 16,
+          "bias_pmos_w": 1.0,
+          "compensation_cap_pf": 5.0,
+          "gm2_pmos_l": 1.4,
+          "gm2_pmos_m": 8,
+          "gm2_pmos_w": 1.0,
+          "gm3_nmos_l": 1.4,
+          "gm3_nmos_m": 16,
+          "gm3_nmos_w": 1.0,
+          "gmf2_pmos_l": 1.4,
+          "gmf2_pmos_m": 32,
+          "gmf2_pmos_w": 1.0,
+          "input_pair_l": 1.4,
+          "input_pair_m": 4,
+          "input_pair_w": 2.9,
+          "load2_nmos_l": 1.4,
+          "load2_nmos_m": 4,
+          "load2_nmos_w": 1.4
+        }
+      },
+      "source_family": "stage2_fixed_gds",
+      "state_path": "generated/analog_harness/stage2_route_connectivity_repair_v1/fan_smc/cand_0008/state.json",
+      "top_cell": "fan_smc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [],
+        "present": {
+          "candidate_netlist": true,
+          "layout_projection_report": true,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": true,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0002",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "leung_nmcf_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": 998859441.8809276,
+          "Power": -0.40085401516569097,
+          "dcgain": -106.1812223,
+          "phase_margin": 152.16388739130718,
+          "settlingTime": -0.00012568736
+        },
+        "post_layout": {
+          "Active_Area": 7.3,
+          "GBW": 1000000000.0,
+          "GBW_lower_bound": 1000000000.0,
+          "Power": 1.98834309e-07,
+          "dcgain": 0.3914777,
+          "phase_margin": 255.7070046,
+          "phase_margin_at_closest_unity": 255.7070046,
+          "settlingTime": 0.00027431263999999996
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 1000000000.0,
+          "pvt_max_Power": 6.86719669e-07,
+          "pvt_max_phase_margin": 265.9893441717618,
+          "pvt_max_settlingTime": 0.00027431263999999996,
+          "pvt_min_GBW": 0.12203696213165398,
+          "pvt_min_Power": 1.98834309e-07,
+          "pvt_min_phase_margin": 229.68768566558103,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 7.3,
+          "GBW": 1140558.1190724408,
+          "Power": 0.400854214,
+          "dcgain": 106.5727,
+          "phase_margin": 103.54311720869283,
+          "settlingTime": 0.00039999999999999996
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 1453281.352997895,
+          "pvt_max_Power": 0.453192857,
+          "pvt_max_phase_margin": 116.07061673312904,
+          "pvt_max_settlingTime": 0.00039999999999999996,
+          "pvt_min_GBW": 825420.1308572553,
+          "pvt_min_Power": 0.352560871,
+          "pvt_min_phase_margin": 99.98110083742876,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": false,
+      "performance_label_validity": {
+        "mode": "performance_evaluated",
+        "performance_feasible": false,
+        "reasons": [
+          "missing_or_legacy_bias_overlay"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 115,
+        "largest_caps": [
+          {
+            "cap": "C114",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 52.0028
+          },
+          {
+            "cap": "C112",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 49.8082
+          },
+          {
+            "cap": "C109",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 16.6802
+          },
+          {
+            "cap": "C56",
+            "node1": "net013",
+            "node2": "vdda",
+            "value_ff": 15.7762
+          },
+          {
+            "cap": "C110",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 6.02199
+          },
+          {
+            "cap": "C111",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 5.53996
+          },
+          {
+            "cap": "C107",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 4.91298
+          },
+          {
+            "cap": "C100",
+            "node1": "net013",
+            "node2": "gnda",
+            "value_ff": 4.54802
+          },
+          {
+            "cap": "C16",
+            "node1": "net063",
+            "node2": "VB3",
+            "value_ff": 4.47543
+          },
+          {
+            "cap": "C10",
+            "node1": "net56",
+            "node2": "VB3",
+            "value_ff": 4.4305
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 2.08856
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 155.514
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 81.7548
+          },
+          {
+            "cap_count": 13,
+            "node": "VB4",
+            "sum_cap_ff": 63.2266
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 42.1649
+          },
+          {
+            "cap_count": 16,
+            "node": "net013",
+            "sum_cap_ff": 23.9033
+          },
+          {
+            "cap_count": 15,
+            "node": "DM_2",
+            "sum_cap_ff": 15.6401
+          },
+          {
+            "cap_count": 16,
+            "node": "net063",
+            "sum_cap_ff": 15.538
+          },
+          {
+            "cap_count": 10,
+            "node": "net31",
+            "sum_cap_ff": 10.0149
+          },
+          {
+            "cap_count": 15,
+            "node": "net050",
+            "sum_cap_ff": 9.91791
+          },
+          {
+            "cap_count": 12,
+            "node": "net56",
+            "sum_cap_ff": 8.32676
+          },
+          {
+            "cap_count": 13,
+            "node": "VOUTN",
+            "sum_cap_ff": 8.21297
+          },
+          {
+            "cap_count": 7,
+            "node": "net54",
+            "sum_cap_ff": 8.13802
+          },
+          {
+            "cap_count": 13,
+            "node": "net043",
+            "sum_cap_ff": 6.90999
+          },
+          {
+            "cap_count": 13,
+            "node": "DM_1",
+            "sum_cap_ff": 4.96602
+          },
+          {
+            "cap_count": 8,
+            "node": "net049",
+            "sum_cap_ff": 4.76372
+          },
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 2.08856
+          },
+          {
+            "cap_count": 10,
+            "node": "vinn",
+            "sum_cap_ff": 1.60248
+          },
+          {
+            "cap_count": 8,
+            "node": "vinp",
+            "sum_cap_ff": 1.59157
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage2_route_connectivity_repair_v1/leung_nmcf/cand_0002/layout/pex_summary.md",
+        "total_cap_ff": 232.137
+      },
+      "record_id": "leung_nmcf_pin_3:cand_0002",
+      "sizing": {
+        "action_normalized": [
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.8775510204081632,
+          -0.8315789473684211,
+          -1.0,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.9879759519038076,
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.7777777777777778,
+          -0.8775510204081632,
+          -0.020408163265306256,
+          -0.4285714285714286,
+          0.31034482758620685
+        ],
+        "count": 24,
+        "values": {
+          "bias_current_ua": 20.0,
+          "bias_nmos_l": 1.0,
+          "bias_nmos_m": 4,
+          "bias_nmos_w": 1.0,
+          "bias_pmos_l": 1.0,
+          "bias_pmos_m": 4,
+          "bias_pmos_w": 1.0,
+          "compensation_cap0_pf": 5.0,
+          "compensation_cap1_pf": 3.0,
+          "gm2_pmos_l": 1.0,
+          "gm2_pmos_m": 4,
+          "gm2_pmos_w": 1.0,
+          "gm3_nmos_l": 1.0,
+          "gm3_nmos_m": 4,
+          "gm3_nmos_w": 1.0,
+          "gmf2_pmos_l": 1.0,
+          "gmf2_pmos_m": 4,
+          "gmf2_pmos_w": 1.0,
+          "input_pair_l": 0.5,
+          "input_pair_m": 4,
+          "input_pair_w": 1.3,
+          "load2_nmos_l": 1.0,
+          "load2_nmos_m": 4,
+          "load2_nmos_w": 1.0
+        }
+      },
+      "source_family": "stage2_fixed_gds",
+      "state_path": "generated/analog_harness/stage2_route_connectivity_repair_v1/leung_nmcf/cand_0002/state.json",
+      "top_cell": "leung_nmcf_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "alfio_raffc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": 0.0,
+          "GBW_lower_bound": 0.0,
+          "Power": 0.0,
+          "dcgain": 0.0,
+          "phase_margin": 0.0,
+          "phase_margin_at_closest_unity": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1000000000.0,
+          "GBW_lower_bound": 1000000000.0,
+          "Power": 0.317660436,
+          "dcgain": 15.37084,
+          "phase_margin": 179.999782,
+          "phase_margin_at_closest_unity": 179.999782
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 1000000000.0,
+          "pvt_max_Power": 0.442070655,
+          "pvt_max_phase_margin": 179.999782,
+          "pvt_min_GBW": 1000000000.0,
+          "pvt_min_Power": 0.22940335,
+          "pvt_min_phase_margin": 179.999678,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1000000000.0,
+          "GBW_lower_bound": 1000000000.0,
+          "Power": 0.317660436,
+          "dcgain": 15.37084,
+          "phase_margin": 179.999782,
+          "phase_margin_at_closest_unity": 179.999782
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 1000000000.0,
+          "pvt_max_Power": 0.442070659,
+          "pvt_max_phase_margin": 179.999782,
+          "pvt_min_GBW": 1000000000.0,
+          "pvt_min_Power": 0.229403259,
+          "pvt_min_phase_margin": 179.999678,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 130,
+        "largest_caps": [
+          {
+            "cap": "C129",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 33.4134
+          },
+          {
+            "cap": "C127",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 17.5575
+          },
+          {
+            "cap": "C8",
+            "node1": "vdda",
+            "node2": "VOUTN",
+            "value_ff": 7.40578
+          },
+          {
+            "cap": "C122",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 3.7837
+          },
+          {
+            "cap": "C123",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 3.52644
+          },
+          {
+            "cap": "C117",
+            "node1": "VOUTN",
+            "node2": "gnda",
+            "value_ff": 2.82832
+          },
+          {
+            "cap": "C60",
+            "node1": "net1",
+            "node2": "vdda",
+            "value_ff": 2.13782
+          },
+          {
+            "cap": "C128",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 1.63596
+          },
+          {
+            "cap": "C124",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 1.50251
+          },
+          {
+            "cap": "C2",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 1.3789
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 0.80601
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 70.7138
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 46.9346
+          },
+          {
+            "cap_count": 17,
+            "node": "VB4",
+            "sum_cap_ff": 22.9385
+          },
+          {
+            "cap_count": 15,
+            "node": "VOUTN",
+            "sum_cap_ff": 11.839
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 9.1089
+          },
+          {
+            "cap_count": 16,
+            "node": "net043",
+            "sum_cap_ff": 6.23667
+          },
+          {
+            "cap_count": 17,
+            "node": "net050",
+            "sum_cap_ff": 4.32883
+          },
+          {
+            "cap_count": 17,
+            "node": "net1",
+            "sum_cap_ff": 4.22202
+          },
+          {
+            "cap_count": 17,
+            "node": "DM_2",
+            "sum_cap_ff": 3.89477
+          },
+          {
+            "cap_count": 11,
+            "node": "net54",
+            "sum_cap_ff": 3.5112
+          },
+          {
+            "cap_count": 14,
+            "node": "net063",
+            "sum_cap_ff": 3.47488
+          },
+          {
+            "cap_count": 13,
+            "node": "net31",
+            "sum_cap_ff": 3.22659
+          },
+          {
+            "cap_count": 14,
+            "node": "net013",
+            "sum_cap_ff": 2.90481
+          },
+          {
+            "cap_count": 10,
+            "node": "net56",
+            "sum_cap_ff": 1.98616
+          },
+          {
+            "cap_count": 13,
+            "node": "DM_1",
+            "sum_cap_ff": 1.52203
+          },
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 0.80601
+          },
+          {
+            "cap_count": 14,
+            "node": "vinn",
+            "sum_cap_ff": 0.55802
+          },
+          {
+            "cap_count": 11,
+            "node": "vinp",
+            "sum_cap_ff": 0.43941
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/alfio_raffc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 99.3231
+      },
+      "record_id": "alfio_raffc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5017064846416384,
+          -0.9396984924623115,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.9591836734693877,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.9183673469387755,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632
+        ],
+        "count": 27,
+        "values": {
+          "capacitor_0": 11.0,
+          "capacitor_1": 0.35,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 1,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_10_1_l_gm2_pmos": 1.0,
+          "mosfet_10_1_m_gm2_pmos": 1,
+          "mosfet_10_1_w_gm2_pmos": 1.0,
+          "mosfet_11_1_l_gmf_pmos": 1.0,
+          "mosfet_11_1_m_gmf_pmos": 1,
+          "mosfet_11_1_w_gmf_pmos": 1.0,
+          "mosfet_15_2_l_gmb_nmos": 1.0,
+          "mosfet_15_2_m_gmb_nmos": 2,
+          "mosfet_15_2_w_gmb_nmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 1,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_21_2_l_load2_nmos": 1.0,
+          "mosfet_21_2_m_load2_nmos": 3,
+          "mosfet_21_2_w_load2_nmos": 1.0,
+          "mosfet_7_1_l_gm3_pmos": 1.0,
+          "mosfet_7_1_m_gm3_pmos": 1,
+          "mosfet_7_1_w_gm3_pmos": 1.0,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 1,
+          "mosfet_8_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/alfio_raffc_pin_3/cand_0001/state.json",
+      "top_cell": "alfio_raffc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "hoilee_affc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": 23.422250081435777,
+          "Power": 0.0,
+          "dcgain": 0.0,
+          "phase_margin": -1.6012279999999999,
+          "settlingTime": 5.876085999999991e-06
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 834638.8975102856,
+          "Power": 0.423634309,
+          "dcgain": 90.07545,
+          "phase_margin": 6.4324,
+          "settlingTime": 3.7068628e-05
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 1393278.6324567888,
+          "pvt_max_Power": 0.476403814,
+          "pvt_max_phase_margin": 16.43448,
+          "pvt_max_settlingTime": 3.7068628e-05,
+          "pvt_min_GBW": 301476.88076248084,
+          "pvt_min_Power": 0.372851133,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 834615.4752602042,
+          "Power": 0.423634309,
+          "dcgain": 90.07545,
+          "phase_margin": 8.033628,
+          "settlingTime": 3.119254200000001e-05
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 1396998.2683463437,
+          "pvt_max_Power": 0.476403837,
+          "pvt_max_phase_margin": 16.69859,
+          "pvt_max_settlingTime": 3.119254200000001e-05,
+          "pvt_min_GBW": 301500.43247208383,
+          "pvt_min_Power": 0.372851216,
+          "pvt_min_phase_margin": 0.9171965,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 156,
+        "largest_caps": [
+          {
+            "cap": "C153",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 61.4521
+          },
+          {
+            "cap": "C155",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 61.0927
+          },
+          {
+            "cap": "C150",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 19.1025
+          },
+          {
+            "cap": "C51",
+            "node1": "vdda",
+            "node2": "net013",
+            "value_ff": 12.838
+          },
+          {
+            "cap": "C152",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 6.45136
+          },
+          {
+            "cap": "C154",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 6.03862
+          },
+          {
+            "cap": "C151",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 6.03059
+          },
+          {
+            "cap": "C42",
+            "node1": "VB3",
+            "node2": "net063",
+            "value_ff": 4.48383
+          },
+          {
+            "cap": "C86",
+            "node1": "net2",
+            "node2": "vdda",
+            "value_ff": 4.35608
+          },
+          {
+            "cap": "C11",
+            "node1": "net050",
+            "node2": "vdda",
+            "value_ff": 4.32184
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 15,
+            "node": "vout",
+            "sum_cap_ff": 2.15939
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 20,
+            "node": "gnda",
+            "sum_cap_ff": 184.069
+          },
+          {
+            "cap_count": 20,
+            "node": "vdda",
+            "sum_cap_ff": 92.5184
+          },
+          {
+            "cap_count": 18,
+            "node": "VB4",
+            "sum_cap_ff": 78.4091
+          },
+          {
+            "cap_count": 19,
+            "node": "VB3",
+            "sum_cap_ff": 48.0108
+          },
+          {
+            "cap_count": 16,
+            "node": "net013",
+            "sum_cap_ff": 19.0288
+          },
+          {
+            "cap_count": 19,
+            "node": "DM_2",
+            "sum_cap_ff": 16.4335
+          },
+          {
+            "cap_count": 17,
+            "node": "net063",
+            "sum_cap_ff": 15.9824
+          },
+          {
+            "cap_count": 18,
+            "node": "net050",
+            "sum_cap_ff": 13.0564
+          },
+          {
+            "cap_count": 14,
+            "node": "net31",
+            "sum_cap_ff": 11.4513
+          },
+          {
+            "cap_count": 16,
+            "node": "VOUTN",
+            "sum_cap_ff": 9.26937
+          },
+          {
+            "cap_count": 10,
+            "node": "net54",
+            "sum_cap_ff": 8.23994
+          },
+          {
+            "cap_count": 14,
+            "node": "net56",
+            "sum_cap_ff": 8.13043
+          },
+          {
+            "cap_count": 15,
+            "node": "net2",
+            "sum_cap_ff": 7.55056
+          },
+          {
+            "cap_count": 13,
+            "node": "net043",
+            "sum_cap_ff": 6.55336
+          },
+          {
+            "cap_count": 17,
+            "node": "net049",
+            "sum_cap_ff": 5.36985
+          },
+          {
+            "cap_count": 11,
+            "node": "net1",
+            "sum_cap_ff": 4.64197
+          },
+          {
+            "cap_count": 14,
+            "node": "net3",
+            "sum_cap_ff": 4.58697
+          },
+          {
+            "cap_count": 13,
+            "node": "DM_1",
+            "sum_cap_ff": 4.42529
+          },
+          {
+            "cap_count": 8,
+            "node": "vinn",
+            "sum_cap_ff": 2.54543
+          },
+          {
+            "cap_count": 5,
+            "node": "vinp",
+            "sum_cap_ff": 2.53759
+          },
+          {
+            "cap_count": 15,
+            "node": "vout",
+            "sum_cap_ff": 2.15939
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/hoilee_affc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 272.485
+      },
+      "record_id": "hoilee_affc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5010423905489925,
+          -0.506276150627615,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632
+        ],
+        "count": 33,
+        "values": {
+          "capacitor_0": 18.0,
+          "capacitor_1": 3.0,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 4,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_12_1_l_gmf2_pmos": 1.0,
+          "mosfet_12_1_m_gmf2_pmos": 4,
+          "mosfet_12_1_w_gmf2_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 4,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_18_7_l_biascm_nmos": 1.0,
+          "mosfet_18_7_m_biascm_nmos": 4,
+          "mosfet_18_7_w_biascm_nmos": 1.0,
+          "mosfet_22_2_l_load2_nmos": 1.0,
+          "mosfet_22_2_m_load2_nmos": 4,
+          "mosfet_22_2_w_load2_nmos": 1.0,
+          "mosfet_25_1_l_gm3_nmos": 1.0,
+          "mosfet_25_1_m_gm3_nmos": 4,
+          "mosfet_25_1_w_gm3_nmos": 1.0,
+          "mosfet_59_2_l_hsbcm_pmos": 1.0,
+          "mosfet_59_2_m_hsbcm_pmos": 4,
+          "mosfet_59_2_w_hsbcm_pmos": 1.0,
+          "mosfet_60_2_l_gma_nmos": 1.0,
+          "mosfet_60_2_m_gma_nmos": 4,
+          "mosfet_60_2_w_gma_nmos": 1.0,
+          "mosfet_9_2_l_gm1_pmos": 1.0,
+          "mosfet_9_2_m_gm1_pmos": 4,
+          "mosfet_9_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/hoilee_affc_pin_3/cand_0001/state.json",
+      "top_cell": "hoilee_affc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "leung_dfcfc1_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -2184285.2430647686,
+          "Power": 9.999999717180685e-10,
+          "dcgain": -122.8072,
+          "phase_margin": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 0.1,
+          "Power": 0.433195224,
+          "dcgain": 0.0,
+          "phase_margin": 0.0
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 0.112201845,
+          "pvt_max_Power": 0.478685568,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 0.1,
+          "pvt_min_Power": 0.387879708,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 2184285.3430647687,
+          "Power": 0.433195223,
+          "dcgain": 122.8072,
+          "phase_margin": 0.0
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 2542749.4245780096,
+          "pvt_max_Power": 0.478685567,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 1774317.9757955107,
+          "pvt_min_Power": 0.387879844,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 142,
+        "largest_caps": [
+          {
+            "cap": "C141",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 272.18
+          },
+          {
+            "cap": "C79",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 239.65
+          },
+          {
+            "cap": "C127",
+            "node1": "net049",
+            "node2": "gnda",
+            "value_ff": 220.13
+          },
+          {
+            "cap": "C140",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 82.8544
+          },
+          {
+            "cap": "C138",
+            "node1": "vout",
+            "node2": "gnda",
+            "value_ff": 77.289
+          },
+          {
+            "cap": "C129",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 45.195
+          },
+          {
+            "cap": "C139",
+            "node1": "net050",
+            "node2": "gnda",
+            "value_ff": 40.3783
+          },
+          {
+            "cap": "C10",
+            "node1": "vinn",
+            "node2": "net31",
+            "value_ff": 38.6972
+          },
+          {
+            "cap": "C26",
+            "node1": "net31",
+            "node2": "vinp",
+            "value_ff": 38.6972
+          },
+          {
+            "cap": "C78",
+            "node1": "vdda",
+            "node2": "vout",
+            "value_ff": 33.4221
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 12,
+            "node": "vout",
+            "sum_cap_ff": 173.143
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 18,
+            "node": "gnda",
+            "sum_cap_ff": 789.794
+          },
+          {
+            "cap_count": 18,
+            "node": "vdda",
+            "sum_cap_ff": 588.292
+          },
+          {
+            "cap_count": 13,
+            "node": "net050",
+            "sum_cap_ff": 334.198
+          },
+          {
+            "cap_count": 16,
+            "node": "net049",
+            "sum_cap_ff": 253.798
+          },
+          {
+            "cap_count": 16,
+            "node": "net31",
+            "sum_cap_ff": 188.441
+          },
+          {
+            "cap_count": 12,
+            "node": "vout",
+            "sum_cap_ff": 173.143
+          },
+          {
+            "cap_count": 17,
+            "node": "VB4",
+            "sum_cap_ff": 58.6889
+          },
+          {
+            "cap_count": 15,
+            "node": "vinp",
+            "sum_cap_ff": 55.3944
+          },
+          {
+            "cap_count": 12,
+            "node": "vinn",
+            "sum_cap_ff": 55.0295
+          },
+          {
+            "cap_count": 17,
+            "node": "net043",
+            "sum_cap_ff": 47.7913
+          },
+          {
+            "cap_count": 17,
+            "node": "VB3",
+            "sum_cap_ff": 41.0018
+          },
+          {
+            "cap_count": 17,
+            "node": "net063",
+            "sum_cap_ff": 32.7007
+          },
+          {
+            "cap_count": 15,
+            "node": "DM_2",
+            "sum_cap_ff": 32.4285
+          },
+          {
+            "cap_count": 18,
+            "node": "net013",
+            "sum_cap_ff": 20.548
+          },
+          {
+            "cap_count": 14,
+            "node": "VOUTN",
+            "sum_cap_ff": 8.79611
+          },
+          {
+            "cap_count": 11,
+            "node": "net54",
+            "sum_cap_ff": 8.72812
+          },
+          {
+            "cap_count": 12,
+            "node": "net56",
+            "sum_cap_ff": 8.59722
+          },
+          {
+            "cap_count": 13,
+            "node": "DM_1",
+            "sum_cap_ff": 3.76274
+          },
+          {
+            "cap_count": 13,
+            "node": "net1",
+            "sum_cap_ff": 1.20903
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_dfcfc1_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 1351.17
+      },
+      "record_id": "leung_dfcfc1_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5010423905489925,
+          -0.506276150627615,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5018773466833542,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.50093808630394,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.6842105263157895,
+          -0.8947368421052632,
+          -0.50093808630394,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5037593984962406,
+          -0.8947368421052632
+        ],
+        "count": 30,
+        "values": {
+          "capacitor_0": 18.0,
+          "capacitor_1": 3.0,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 200,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_12_1_l_gmf2_pmos": 1.0,
+          "mosfet_12_1_m_gmf2_pmos": 400,
+          "mosfet_12_1_w_gmf2_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 4,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_18_7_l_biascm_nmos": 1.0,
+          "mosfet_18_7_m_biascm_nmos": 4,
+          "mosfet_18_7_w_biascm_nmos": 1.0,
+          "mosfet_22_2_l_load2_nmos": 1.0,
+          "mosfet_22_2_m_load2_nmos": 4,
+          "mosfet_22_2_w_load2_nmos": 1.0,
+          "mosfet_24_1_l_gm4_nmos": 1.0,
+          "mosfet_24_1_m_gm4_nmos": 1,
+          "mosfet_24_1_w_gm4_nmos": 2.0,
+          "mosfet_25_1_l_gm3_nmos": 1.0,
+          "mosfet_25_1_m_gm3_nmos": 400,
+          "mosfet_25_1_w_gm3_nmos": 1.0,
+          "mosfet_9_2_l_gm1_pmos": 1.0,
+          "mosfet_9_2_m_gm1_pmos": 100,
+          "mosfet_9_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_dfcfc1_pin_3/cand_0001/state.json",
+      "top_cell": "leung_dfcfc1_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "leung_dfcfc2_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": 5377.238663184224,
+          "Power": 1.0000000272292198e-09,
+          "dcgain": 0.0,
+          "phase_margin": -0.7392000000000039,
+          "settlingTime": 5.016401999999997e-07
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1100715.98586145,
+          "Power": 0.42857947,
+          "dcgain": 108.4195,
+          "phase_margin": 57.06346,
+          "settlingTime": 8.41361161e-06
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 1477784.7961080612,
+          "pvt_max_Power": 0.474215345,
+          "pvt_max_phase_margin": 58.6979,
+          "pvt_max_settlingTime": 9.5499919e-06,
+          "pvt_min_GBW": 707778.6282732761,
+          "pvt_min_Power": 0.382315242,
+          "pvt_min_phase_margin": 51.93982,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1095338.7471982657,
+          "Power": 0.428579469,
+          "dcgain": 108.4195,
+          "phase_margin": 57.80266,
+          "settlingTime": 7.91197141e-06
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 1468478.9339661016,
+          "pvt_max_Power": 0.474215344,
+          "pvt_max_phase_margin": 59.59124,
+          "pvt_max_settlingTime": 8.11994247e-06,
+          "pvt_min_GBW": 705788.4772083355,
+          "pvt_min_Power": 0.382315407,
+          "pvt_min_phase_margin": 52.46878,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 106,
+        "largest_caps": [
+          {
+            "cap": "C105",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 93.4841
+          },
+          {
+            "cap": "C104",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 81.8011
+          },
+          {
+            "cap": "C96",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 55.2309
+          },
+          {
+            "cap": "C15",
+            "node1": "net31",
+            "node2": "vinn",
+            "value_ff": 38.6944
+          },
+          {
+            "cap": "C21",
+            "node1": "net31",
+            "node2": "vinp",
+            "value_ff": 38.6944
+          },
+          {
+            "cap": "C97",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 20.124
+          },
+          {
+            "cap": "C40",
+            "node1": "vdda",
+            "node2": "net1",
+            "value_ff": 11.9458
+          },
+          {
+            "cap": "C29",
+            "node1": "net31",
+            "node2": "DM_2",
+            "value_ff": 10.5044
+          },
+          {
+            "cap": "C20",
+            "node1": "net31",
+            "node2": "net063",
+            "value_ff": 10.5023
+          },
+          {
+            "cap": "C101",
+            "node1": "vinn",
+            "node2": "gnda",
+            "value_ff": 9.15954
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 5.7062
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 18,
+            "node": "gnda",
+            "sum_cap_ff": 311.051
+          },
+          {
+            "cap_count": 12,
+            "node": "net31",
+            "sum_cap_ff": 198.9
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 110.799
+          },
+          {
+            "cap_count": 16,
+            "node": "VB4",
+            "sum_cap_ff": 75.7542
+          },
+          {
+            "cap_count": 4,
+            "node": "vinp",
+            "sum_cap_ff": 55.7667
+          },
+          {
+            "cap_count": 4,
+            "node": "vinn",
+            "sum_cap_ff": 55.7449
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 50.9144
+          },
+          {
+            "cap_count": 13,
+            "node": "net063",
+            "sum_cap_ff": 32.01
+          },
+          {
+            "cap_count": 7,
+            "node": "DM_2",
+            "sum_cap_ff": 31.1571
+          },
+          {
+            "cap_count": 11,
+            "node": "net1",
+            "sum_cap_ff": 20.8917
+          },
+          {
+            "cap_count": 14,
+            "node": "net050",
+            "sum_cap_ff": 16.7569
+          },
+          {
+            "cap_count": 9,
+            "node": "VOUTN",
+            "sum_cap_ff": 11.625
+          },
+          {
+            "cap_count": 12,
+            "node": "net043",
+            "sum_cap_ff": 10.3487
+          },
+          {
+            "cap_count": 7,
+            "node": "net54",
+            "sum_cap_ff": 9.15642
+          },
+          {
+            "cap_count": 12,
+            "node": "net2",
+            "sum_cap_ff": 9.04829
+          },
+          {
+            "cap_count": 8,
+            "node": "net56",
+            "sum_cap_ff": 9.00356
+          },
+          {
+            "cap_count": 10,
+            "node": "DM_1",
+            "sum_cap_ff": 6.09588
+          },
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 5.7062
+          },
+          {
+            "cap_count": 12,
+            "node": "net049",
+            "sum_cap_ff": 5.50419
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_dfcfc2_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 513.117
+      },
+      "record_id": "leung_dfcfc2_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.501103752759382,
+          -0.501103752759382,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5037593984962406,
+          -0.8947368421052632
+        ],
+        "count": 27,
+        "values": {
+          "capacitor_0": 17.0,
+          "capacitor_1": 17.0,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_10_1_l_gm4_pmos": 1.0,
+          "mosfet_10_1_m_gm4_pmos": 4,
+          "mosfet_10_1_w_gm4_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 4,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_12_1_l_gmf2_pmos": 1.0,
+          "mosfet_12_1_m_gmf2_pmos": 4,
+          "mosfet_12_1_w_gmf2_pmos": 1.0,
+          "mosfet_18_7_l_biascm_nmos": 1.0,
+          "mosfet_18_7_m_biascm_nmos": 4,
+          "mosfet_18_7_w_biascm_nmos": 1.0,
+          "mosfet_23_2_l_load2_nmos": 1.0,
+          "mosfet_23_2_m_load2_nmos": 4,
+          "mosfet_23_2_w_load2_nmos": 1.0,
+          "mosfet_25_1_l_gm3_nmos": 1.0,
+          "mosfet_25_1_m_gm3_nmos": 4,
+          "mosfet_25_1_w_gm3_nmos": 1.0,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 100,
+          "mosfet_8_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_dfcfc2_pin_3/cand_0001/state.json",
+      "top_cell": "leung_dfcfc2_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "leung_nmcnr_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -1539.297596976161,
+          "Power": 9.999999994736442e-10,
+          "dcgain": 0.0,
+          "phase_margin": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 708932.204238351,
+          "Power": 0.111165596,
+          "dcgain": 122.3965,
+          "phase_margin": 0.0
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 909091.4192282922,
+          "pvt_max_Power": 0.122432688,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 508809.9659977967,
+          "pvt_min_Power": 0.0999259523,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 710471.5018353271,
+          "Power": 0.111165595,
+          "dcgain": 122.3965,
+          "phase_margin": 0.0
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 911172.2112081983,
+          "pvt_max_Power": 0.122432686,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 509852.4535755355,
+          "pvt_min_Power": 0.0999262827,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 118,
+        "largest_caps": [
+          {
+            "cap": "C117",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 69.7895
+          },
+          {
+            "cap": "C115",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 49.0282
+          },
+          {
+            "cap": "C46",
+            "node1": "net013",
+            "node2": "vdda",
+            "value_ff": 31.5291
+          },
+          {
+            "cap": "C111",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 16.3893
+          },
+          {
+            "cap": "C103",
+            "node1": "net013",
+            "node2": "gnda",
+            "value_ff": 7.7065
+          },
+          {
+            "cap": "C113",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 5.5135
+          },
+          {
+            "cap": "C116",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 5.02536
+          },
+          {
+            "cap": "C114",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 5.01275
+          },
+          {
+            "cap": "C110",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 4.50834
+          },
+          {
+            "cap": "C31",
+            "node1": "net56",
+            "node2": "VB3",
+            "value_ff": 4.43592
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 16,
+            "node": "vout",
+            "sum_cap_ff": 9.95174
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 175.462
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 117.562
+          },
+          {
+            "cap_count": 15,
+            "node": "VB4",
+            "sum_cap_ff": 61.9095
+          },
+          {
+            "cap_count": 16,
+            "node": "net013",
+            "sum_cap_ff": 47.3157
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 42.1073
+          },
+          {
+            "cap_count": 15,
+            "node": "net063",
+            "sum_cap_ff": 14.6514
+          },
+          {
+            "cap_count": 14,
+            "node": "DM_2",
+            "sum_cap_ff": 14.0703
+          },
+          {
+            "cap_count": 13,
+            "node": "net31",
+            "sum_cap_ff": 12.2815
+          },
+          {
+            "cap_count": 16,
+            "node": "vout",
+            "sum_cap_ff": 9.95174
+          },
+          {
+            "cap_count": 11,
+            "node": "VOUTN",
+            "sum_cap_ff": 8.96266
+          },
+          {
+            "cap_count": 12,
+            "node": "net56",
+            "sum_cap_ff": 8.41353
+          },
+          {
+            "cap_count": 16,
+            "node": "net050",
+            "sum_cap_ff": 7.95483
+          },
+          {
+            "cap_count": 8,
+            "node": "net54",
+            "sum_cap_ff": 7.85811
+          },
+          {
+            "cap_count": 10,
+            "node": "net043",
+            "sum_cap_ff": 6.76194
+          },
+          {
+            "cap_count": 12,
+            "node": "DM_1",
+            "sum_cap_ff": 5.01368
+          },
+          {
+            "cap_count": 10,
+            "node": "net049",
+            "sum_cap_ff": 4.52147
+          },
+          {
+            "cap_count": 11,
+            "node": "vinn",
+            "sum_cap_ff": 2.40177
+          },
+          {
+            "cap_count": 7,
+            "node": "vinp",
+            "sum_cap_ff": 2.3578
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_nmcnr_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 274.778
+      },
+      "record_id": "leung_nmcnr_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5037593984962405,
+          -0.506276150627615,
+          -0.9595959595959596,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.6
+        ],
+        "count": 22,
+        "values": {
+          "capacitor_0": 5.0,
+          "capacitor_1": 3.0,
+          "current_0_bias": 3.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_10_1_l_gm2_pmos": 1.0,
+          "mosfet_10_1_m_gm2_pmos": 4,
+          "mosfet_10_1_w_gm2_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 4,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_21_2_l_load2_nmos": 1.0,
+          "mosfet_21_2_m_load2_nmos": 4,
+          "mosfet_21_2_w_load2_nmos": 1.0,
+          "mosfet_23_1_l_gm3_nmos": 1.0,
+          "mosfet_23_1_m_gm3_nmos": 4,
+          "mosfet_23_1_w_gm3_nmos": 1.0,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 4,
+          "mosfet_8_2_w_gm1_pmos": 1.0,
+          "resistor_0": 10.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/leung_nmcnr_pin_3/cand_0001/state.json",
+      "top_cell": "leung_nmcnr_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "peng_acbc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": 1940.979315378354,
+          "Power": 0.0,
+          "dcgain": 0.0,
+          "phase_margin": -0.20714000000000254,
+          "settlingTime": 2.6465193000000094e-07
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 686627.1461325155,
+          "Power": 0.418128297,
+          "dcgain": 94.16164,
+          "phase_margin": 61.85209,
+          "settlingTime": 5.59511591e-06
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 981363.7723705402,
+          "pvt_max_Power": 0.470019574,
+          "pvt_max_phase_margin": 67.92519,
+          "pvt_max_settlingTime": 5.59511591e-06,
+          "pvt_min_GBW": 362333.20125393313,
+          "pvt_min_Power": 0.368317703,
+          "pvt_min_phase_margin": 47.8515,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 684686.1668171372,
+          "Power": 0.418128297,
+          "dcgain": 94.16164,
+          "phase_margin": 62.05923,
+          "settlingTime": 5.330463979999999e-06
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 978814.5673240178,
+          "pvt_max_Power": 0.470019573,
+          "pvt_max_phase_margin": 68.0296,
+          "pvt_max_settlingTime": 5.330463979999999e-06,
+          "pvt_min_GBW": 361836.7586700922,
+          "pvt_min_Power": 0.368317769,
+          "pvt_min_phase_margin": 48.15748,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 127,
+        "largest_caps": [
+          {
+            "cap": "C126",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 56.8312
+          },
+          {
+            "cap": "C124",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 50.8225
+          },
+          {
+            "cap": "C120",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 17.8037
+          },
+          {
+            "cap": "C99",
+            "node1": "vdda",
+            "node2": "net013",
+            "value_ff": 14.4659
+          },
+          {
+            "cap": "C122",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 7.20411
+          },
+          {
+            "cap": "C119",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 6.64349
+          },
+          {
+            "cap": "C123",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 6.33966
+          },
+          {
+            "cap": "C105",
+            "node1": "VB3",
+            "node2": "net063",
+            "value_ff": 5.0566
+          },
+          {
+            "cap": "C12",
+            "node1": "VB3",
+            "node2": "DM_2",
+            "value_ff": 4.86792
+          },
+          {
+            "cap": "C22",
+            "node1": "net56",
+            "node2": "VB3",
+            "value_ff": 4.37669
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 2.68355
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 18,
+            "node": "gnda",
+            "sum_cap_ff": 169.5
+          },
+          {
+            "cap_count": 18,
+            "node": "vdda",
+            "sum_cap_ff": 87.9553
+          },
+          {
+            "cap_count": 14,
+            "node": "VB4",
+            "sum_cap_ff": 63.2102
+          },
+          {
+            "cap_count": 17,
+            "node": "VB3",
+            "sum_cap_ff": 44.6108
+          },
+          {
+            "cap_count": 17,
+            "node": "net013",
+            "sum_cap_ff": 21.5307
+          },
+          {
+            "cap_count": 16,
+            "node": "DM_2",
+            "sum_cap_ff": 18.2963
+          },
+          {
+            "cap_count": 18,
+            "node": "net063",
+            "sum_cap_ff": 17.9722
+          },
+          {
+            "cap_count": 12,
+            "node": "net31",
+            "sum_cap_ff": 10.8013
+          },
+          {
+            "cap_count": 16,
+            "node": "net050",
+            "sum_cap_ff": 10.6132
+          },
+          {
+            "cap_count": 11,
+            "node": "VOUTN",
+            "sum_cap_ff": 9.23938
+          },
+          {
+            "cap_count": 14,
+            "node": "net043",
+            "sum_cap_ff": 9.04116
+          },
+          {
+            "cap_count": 7,
+            "node": "net54",
+            "sum_cap_ff": 8.06171
+          },
+          {
+            "cap_count": 10,
+            "node": "net56",
+            "sum_cap_ff": 8.00054
+          },
+          {
+            "cap_count": 11,
+            "node": "net049",
+            "sum_cap_ff": 6.56254
+          },
+          {
+            "cap_count": 10,
+            "node": "net1",
+            "sum_cap_ff": 6.16746
+          },
+          {
+            "cap_count": 14,
+            "node": "DM_1",
+            "sum_cap_ff": 5.05533
+          },
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 2.68355
+          },
+          {
+            "cap_count": 12,
+            "node": "vinn",
+            "sum_cap_ff": 2.36332
+          },
+          {
+            "cap_count": 9,
+            "node": "vinp",
+            "sum_cap_ff": 2.27407
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/peng_acbc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 251.969
+      },
+      "record_id": "peng_acbc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5018773466833543,
+          -0.506276150627615,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632
+        ],
+        "count": 33,
+        "values": {
+          "capacitor_0": 10.0,
+          "capacitor_1": 3.0,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 4,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_12_1_l_gmf2_pmos": 1.0,
+          "mosfet_12_1_m_gmf2_pmos": 4,
+          "mosfet_12_1_w_gmf2_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 4,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_18_7_l_biascm_nmos": 1.0,
+          "mosfet_18_7_m_biascm_nmos": 4,
+          "mosfet_18_7_w_biascm_nmos": 1.0,
+          "mosfet_22_2_l_load2_nmos": 1.0,
+          "mosfet_22_2_m_load2_nmos": 4,
+          "mosfet_22_2_w_load2_nmos": 1.0,
+          "mosfet_24_1_l_gm4_nmos": 1.0,
+          "mosfet_24_1_m_gm4_nmos": 4,
+          "mosfet_24_1_w_gm4_nmos": 1.0,
+          "mosfet_25_1_l_gm3_nmos": 1.0,
+          "mosfet_25_1_m_gm3_nmos": 4,
+          "mosfet_25_1_w_gm3_nmos": 1.0,
+          "mosfet_59_1_l_ma1_pmos": 1.0,
+          "mosfet_59_1_m_ma1_pmos": 4,
+          "mosfet_59_1_w_ma1_pmos": 1.0,
+          "mosfet_9_2_l_gm1_pmos": 1.0,
+          "mosfet_9_2_m_gm1_pmos": 4,
+          "mosfet_9_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/peng_acbc_pin_3/cand_0001/state.json",
+      "top_cell": "peng_acbc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "qu2017_azc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -24966.490863653133,
+          "Power": 9.999999439624929e-11,
+          "dcgain": 0.0,
+          "phase_margin": -5.911909999999999,
+          "settlingTime": -5.4990219999999995e-08
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1996902.8011600252,
+          "Power": 0.0760490313,
+          "dcgain": 97.93844,
+          "phase_margin": 56.04031,
+          "settlingTime": 2.31175704e-06
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 3214623.7712517623,
+          "pvt_max_Power": 0.0831581339,
+          "pvt_max_phase_margin": 87.35793,
+          "pvt_max_settlingTime": 3.0094048599999998e-05,
+          "pvt_min_GBW": 1401888.657226129,
+          "pvt_min_Power": 0.0655363461,
+          "pvt_min_phase_margin": 48.69481,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 2021869.2920236783,
+          "Power": 0.0760490312,
+          "dcgain": 97.93844,
+          "phase_margin": 61.95222,
+          "settlingTime": 2.36674726e-06
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 3318574.5213862825,
+          "pvt_max_Power": 0.0831581339,
+          "pvt_max_phase_margin": 86.53965,
+          "pvt_max_settlingTime": 3.0216949000000013e-05,
+          "pvt_min_GBW": 1416701.3226552824,
+          "pvt_min_Power": 0.0655362695,
+          "pvt_min_phase_margin": 55.51437,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 124,
+        "largest_caps": [
+          {
+            "cap": "C123",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 42.9369
+          },
+          {
+            "cap": "C57",
+            "node1": "vdda",
+            "node2": "VB1",
+            "value_ff": 20.9925
+          },
+          {
+            "cap": "C119",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 9.31418
+          },
+          {
+            "cap": "C104",
+            "node1": "net051",
+            "node2": "gnda",
+            "value_ff": 8.06021
+          },
+          {
+            "cap": "C113",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 5.69934
+          },
+          {
+            "cap": "C19",
+            "node1": "net055",
+            "node2": "vdda",
+            "value_ff": 5.49309
+          },
+          {
+            "cap": "C105",
+            "node1": "net094",
+            "node2": "gnda",
+            "value_ff": 5.06091
+          },
+          {
+            "cap": "C118",
+            "node1": "net049",
+            "node2": "gnda",
+            "value_ff": 4.46625
+          },
+          {
+            "cap": "C85",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 4.02879
+          },
+          {
+            "cap": "C122",
+            "node1": "net019",
+            "node2": "gnda",
+            "value_ff": 3.87381
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 1.67224
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 20,
+            "node": "gnda",
+            "sum_cap_ff": 100.292
+          },
+          {
+            "cap_count": 20,
+            "node": "vdda",
+            "sum_cap_ff": 84.5289
+          },
+          {
+            "cap_count": 14,
+            "node": "VB1",
+            "sum_cap_ff": 28.5605
+          },
+          {
+            "cap_count": 11,
+            "node": "VB4",
+            "sum_cap_ff": 13.5778
+          },
+          {
+            "cap_count": 11,
+            "node": "net051",
+            "sum_cap_ff": 10.2407
+          },
+          {
+            "cap_count": 13,
+            "node": "net019",
+            "sum_cap_ff": 9.48865
+          },
+          {
+            "cap_count": 12,
+            "node": "net055",
+            "sum_cap_ff": 8.8196
+          },
+          {
+            "cap_count": 7,
+            "node": "net094",
+            "sum_cap_ff": 7.39348
+          },
+          {
+            "cap_count": 14,
+            "node": "net049",
+            "sum_cap_ff": 6.99388
+          },
+          {
+            "cap_count": 12,
+            "node": "net050",
+            "sum_cap_ff": 6.86777
+          },
+          {
+            "cap_count": 8,
+            "node": "net043",
+            "sum_cap_ff": 6.7157
+          },
+          {
+            "cap_count": 17,
+            "node": "net063",
+            "sum_cap_ff": 6.6688
+          },
+          {
+            "cap_count": 12,
+            "node": "DM_2",
+            "sum_cap_ff": 6.62625
+          },
+          {
+            "cap_count": 8,
+            "node": "net057",
+            "sum_cap_ff": 6.14246
+          },
+          {
+            "cap_count": 12,
+            "node": "VOUTN",
+            "sum_cap_ff": 5.85701
+          },
+          {
+            "cap_count": 5,
+            "node": "net078",
+            "sum_cap_ff": 4.35658
+          },
+          {
+            "cap_count": 13,
+            "node": "net082",
+            "sum_cap_ff": 2.74858
+          },
+          {
+            "cap_count": 9,
+            "node": "net077",
+            "sum_cap_ff": 2.73589
+          },
+          {
+            "cap_count": 9,
+            "node": "vinn",
+            "sum_cap_ff": 2.2829
+          },
+          {
+            "cap_count": 11,
+            "node": "vinp",
+            "sum_cap_ff": 2.2659
+          },
+          {
+            "cap_count": 10,
+            "node": "vout",
+            "sum_cap_ff": 1.67224
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/qu2017_azc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 162.418
+      },
+      "record_id": "qu2017_azc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.8381838183818382,
+          -0.9193919391939194,
+          -0.9381938193819382,
+          -1.0,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.6,
+          -0.6,
+          -0.6,
+          -0.6
+        ],
+        "count": 38,
+        "values": {
+          "capacitor_0": 0.81,
+          "capacitor_1": 0.404,
+          "capacitor_2": 0.31,
+          "current_0_bias": 1.0,
+          "mosfet_0_14_l_biascm_pmos": 1.0,
+          "mosfet_0_14_m_biascm_pmos": 4,
+          "mosfet_0_14_w_biascm_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 4,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_12_1_l_azc1_nmos": 1.0,
+          "mosfet_12_1_m_azc1_nmos": 4,
+          "mosfet_12_1_w_azc1_nmos": 1.0,
+          "mosfet_13_1_l_gmf2_pmos": 1.0,
+          "mosfet_13_1_m_gmf2_pmos": 4,
+          "mosfet_13_1_w_gmf2_pmos": 1.0,
+          "mosfet_14_4_l_load1_nmos": 1.0,
+          "mosfet_14_4_m_load1_nmos": 4,
+          "mosfet_14_4_w_load1_nmos": 1.0,
+          "mosfet_18_1_l_gm3_nmos": 1.0,
+          "mosfet_18_1_m_gm3_nmos": 4,
+          "mosfet_18_1_w_gm3_nmos": 1.0,
+          "mosfet_19_16_l_biascm_nmos": 1.0,
+          "mosfet_19_16_m_biascm_nmos": 4,
+          "mosfet_19_16_w_biascm_nmos": 1.0,
+          "mosfet_24_8_l_azc3_nmos": 1.0,
+          "mosfet_24_8_m_azc3_nmos": 4,
+          "mosfet_24_8_w_azc3_nmos": 1.0,
+          "mosfet_6_3_l_azc2_pmos": 1.0,
+          "mosfet_6_3_m_azc2_pmos": 4,
+          "mosfet_6_3_w_azc2_pmos": 1.0,
+          "mosfet_9_2_l_gm1_pmos": 1.0,
+          "mosfet_9_2_m_gm1_pmos": 4,
+          "mosfet_9_2_w_gm1_pmos": 1.0,
+          "resistor_0": 35.0,
+          "resistor_1": 35.0,
+          "resistor_2": 350.0,
+          "resistor_3": 40.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/qu2017_azc_pin_3/cand_0001/state.json",
+      "top_cell": "qu2017_azc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "ramos_pfc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -9750.164380930364,
+          "Power": 1.1000000021965661e-08,
+          "dcgain": -0.0010000000000047748,
+          "phase_margin": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1767256.191230039,
+          "Power": 0.683587207,
+          "dcgain": 135.2317,
+          "phase_margin": 0.0
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 2117548.9872068423,
+          "pvt_max_Power": 0.749728244,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 1391006.6963485475,
+          "pvt_min_Power": 0.623905449,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 1777006.3556109695,
+          "Power": 0.683587196,
+          "dcgain": 135.2327,
+          "phase_margin": 0.0
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 2129904.0562082916,
+          "pvt_max_Power": 0.749728236,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 1398900.7610932717,
+          "pvt_min_Power": 0.623907248,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 114,
+        "largest_caps": [
+          {
+            "cap": "C113",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 293.36
+          },
+          {
+            "cap": "C102",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 237.11
+          },
+          {
+            "cap": "C35",
+            "node1": "net050",
+            "node2": "vdda",
+            "value_ff": 191.7
+          },
+          {
+            "cap": "C112",
+            "node1": "net31",
+            "node2": "gnda",
+            "value_ff": 116.94
+          },
+          {
+            "cap": "C109",
+            "node1": "net049",
+            "node2": "gnda",
+            "value_ff": 82.572
+          },
+          {
+            "cap": "C106",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 75.545
+          },
+          {
+            "cap": "C36",
+            "node1": "vdda",
+            "node2": "net1",
+            "value_ff": 65.681
+          },
+          {
+            "cap": "C68",
+            "node1": "net31",
+            "node2": "vinn",
+            "value_ff": 57.4979
+          },
+          {
+            "cap": "C93",
+            "node1": "net31",
+            "node2": "vinp",
+            "value_ff": 57.4979
+          },
+          {
+            "cap": "C111",
+            "node1": "net050",
+            "node2": "gnda",
+            "value_ff": 41.4319
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 8,
+            "node": "vout",
+            "sum_cap_ff": 114.514
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 997.731
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 631.197
+          },
+          {
+            "cap_count": 13,
+            "node": "VB4",
+            "sum_cap_ff": 306.094
+          },
+          {
+            "cap_count": 13,
+            "node": "net050",
+            "sum_cap_ff": 288.861
+          },
+          {
+            "cap_count": 13,
+            "node": "net31",
+            "sum_cap_ff": 271.744
+          },
+          {
+            "cap_count": 17,
+            "node": "VB3",
+            "sum_cap_ff": 193.072
+          },
+          {
+            "cap_count": 11,
+            "node": "net049",
+            "sum_cap_ff": 118.34
+          },
+          {
+            "cap_count": 8,
+            "node": "vout",
+            "sum_cap_ff": 114.514
+          },
+          {
+            "cap_count": 17,
+            "node": "net1",
+            "sum_cap_ff": 94.5903
+          },
+          {
+            "cap_count": 14,
+            "node": "DM_2",
+            "sum_cap_ff": 90.894
+          },
+          {
+            "cap_count": 13,
+            "node": "net063",
+            "sum_cap_ff": 90.5127
+          },
+          {
+            "cap_count": 11,
+            "node": "vinn",
+            "sum_cap_ff": 83.8641
+          },
+          {
+            "cap_count": 10,
+            "node": "vinp",
+            "sum_cap_ff": 83.1606
+          },
+          {
+            "cap_count": 11,
+            "node": "net54",
+            "sum_cap_ff": 39.4005
+          },
+          {
+            "cap_count": 10,
+            "node": "net56",
+            "sum_cap_ff": 39.1752
+          },
+          {
+            "cap_count": 13,
+            "node": "VOUTN",
+            "sum_cap_ff": 37.2148
+          },
+          {
+            "cap_count": 11,
+            "node": "DM_1",
+            "sum_cap_ff": 18.5644
+          },
+          {
+            "cap_count": 9,
+            "node": "net043",
+            "sum_cap_ff": 17.2403
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/ramos_pfc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 1758.08
+      },
+      "record_id": "ramos_pfc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.5002976781107362,
+          -0.5007503751875938,
+          -0.5353535353535354,
+          -0.8947368421052632,
+          -0.8798586572438163,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5046439628482973,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.50093808630394,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5189873417721519,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5018495684340321,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.5025380710659899,
+          -0.8947368421052632
+        ],
+        "count": 24,
+        "values": {
+          "capacitor_0": 63.0,
+          "capacitor_1": 25.0,
+          "current_0_bias": 24.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 18,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_10_1_l_gm2_pmos": 1.0,
+          "mosfet_10_1_m_gm2_pmos": 81,
+          "mosfet_10_1_w_gm2_pmos": 1.0,
+          "mosfet_11_1_l_gmf1_pmos": 1.0,
+          "mosfet_11_1_m_gmf1_pmos": 400,
+          "mosfet_11_1_w_gmf1_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 20,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_21_2_l_load2_nmos": 1.0,
+          "mosfet_21_2_m_load2_nmos": 1,
+          "mosfet_21_2_w_load2_nmos": 1.0,
+          "mosfet_23_1_l_gm3_nmos": 1.0,
+          "mosfet_23_1_m_gm3_nmos": 203,
+          "mosfet_23_1_w_gm3_nmos": 1.0,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 148,
+          "mosfet_8_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/ramos_pfc_pin_3/cand_0001/state.json",
+      "top_cell": "ramos_pfc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "sau_cfcc_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -372043.46096223406,
+          "Power": 1.0000000272292198e-09,
+          "dcgain": 0.0,
+          "phase_margin": -16.785062
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 8185084.28035095,
+          "Power": 0.30508283,
+          "dcgain": 101.0437,
+          "phase_margin": 5.861268
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 11080256.431311484,
+          "pvt_max_Power": 0.342706833,
+          "pvt_max_phase_margin": 44.68093,
+          "pvt_min_GBW": 4281740.434851623,
+          "pvt_min_Power": 0.269051646,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 8557127.741313184,
+          "Power": 0.305082829,
+          "dcgain": 101.0437,
+          "phase_margin": 22.64633
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 12398949.609001838,
+          "pvt_max_Power": 0.342706832,
+          "pvt_max_phase_margin": 54.72257,
+          "pvt_min_GBW": 4239636.105046555,
+          "pvt_min_Power": 0.269051755,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 99,
+        "largest_caps": [
+          {
+            "cap": "C96",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 49.3664
+          },
+          {
+            "cap": "C97",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 45.8137
+          },
+          {
+            "cap": "C82",
+            "node1": "net043",
+            "node2": "gnda",
+            "value_ff": 17.2847
+          },
+          {
+            "cap": "C89",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 13.8193
+          },
+          {
+            "cap": "C24",
+            "node1": "net013",
+            "node2": "vdda",
+            "value_ff": 10.3361
+          },
+          {
+            "cap": "C77",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 7.47774
+          },
+          {
+            "cap": "C33",
+            "node1": "VOUTN",
+            "node2": "vdda",
+            "value_ff": 5.27858
+          },
+          {
+            "cap": "C94",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 5.14082
+          },
+          {
+            "cap": "C85",
+            "node1": "net049",
+            "node2": "gnda",
+            "value_ff": 4.77615
+          },
+          {
+            "cap": "C93",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 4.44749
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 6,
+            "node": "vout",
+            "sum_cap_ff": 2.41469
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 157.497
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 76.2143
+          },
+          {
+            "cap_count": 13,
+            "node": "VB4",
+            "sum_cap_ff": 61.9221
+          },
+          {
+            "cap_count": 16,
+            "node": "VB3",
+            "sum_cap_ff": 31.9042
+          },
+          {
+            "cap_count": 7,
+            "node": "net043",
+            "sum_cap_ff": 21.4842
+          },
+          {
+            "cap_count": 14,
+            "node": "net013",
+            "sum_cap_ff": 16.089
+          },
+          {
+            "cap_count": 13,
+            "node": "net050",
+            "sum_cap_ff": 12.1513
+          },
+          {
+            "cap_count": 11,
+            "node": "net063",
+            "sum_cap_ff": 11.1676
+          },
+          {
+            "cap_count": 12,
+            "node": "DM_2",
+            "sum_cap_ff": 10.9614
+          },
+          {
+            "cap_count": 11,
+            "node": "net54",
+            "sum_cap_ff": 10.4086
+          },
+          {
+            "cap_count": 12,
+            "node": "net31",
+            "sum_cap_ff": 9.79172
+          },
+          {
+            "cap_count": 10,
+            "node": "VOUTN",
+            "sum_cap_ff": 9.28513
+          },
+          {
+            "cap_count": 7,
+            "node": "net049",
+            "sum_cap_ff": 8.4117
+          },
+          {
+            "cap_count": 6,
+            "node": "net56",
+            "sum_cap_ff": 7.99203
+          },
+          {
+            "cap_count": 7,
+            "node": "DM_1",
+            "sum_cap_ff": 3.6662
+          },
+          {
+            "cap_count": 6,
+            "node": "vout",
+            "sum_cap_ff": 2.41469
+          },
+          {
+            "cap_count": 9,
+            "node": "vinn",
+            "sum_cap_ff": 2.2339
+          },
+          {
+            "cap_count": 10,
+            "node": "vinp",
+            "sum_cap_ff": 2.23005
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/sau_cfcc_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 227.913
+      },
+      "record_id": "sau_cfcc_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.7788944723618091,
+          -0.6161616161616161,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.7142857142857143,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.7142857142857143,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.7142857142857143,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.7142857142857143,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632
+        ],
+        "count": 29,
+        "values": {
+          "capacitor_0": 1.15,
+          "current_0_bias": 20.0,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 4,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_10_1_l_gm2_pmos": 1.0,
+          "mosfet_10_1_m_gm2_pmos": 8,
+          "mosfet_10_1_w_gm2_pmos": 1.0,
+          "mosfet_11_1_l_gmf2_pmos": 1.0,
+          "mosfet_11_1_m_gmf2_pmos": 8,
+          "mosfet_11_1_w_gmf2_pmos": 1.0,
+          "mosfet_15_2_l_gmc_nmos": 1.0,
+          "mosfet_15_2_m_gmc_nmos": 8,
+          "mosfet_15_2_w_gmc_nmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 4,
+          "mosfet_17_7_w_biascm_nmos": 1.0,
+          "mosfet_21_2_l_load2_nmos": 1.0,
+          "mosfet_21_2_m_load2_nmos": 8,
+          "mosfet_21_2_w_load2_nmos": 1.0,
+          "mosfet_23_1_l_gm3_nmos": 1.0,
+          "mosfet_23_1_m_gm3_nmos": 4,
+          "mosfet_23_1_w_gm3_nmos": 1.0,
+          "mosfet_7_1_l_gmf1_pmos": 1.0,
+          "mosfet_7_1_m_gmf1_pmos": 4,
+          "mosfet_7_1_w_gmf1_pmos": 1.0,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 4,
+          "mosfet_8_2_w_gm1_pmos": 1.0
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/sau_cfcc_pin_3/cand_0001/state.json",
+      "top_cell": "sau_cfcc_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "tan_clia_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -364469.32156478195,
+          "Power": 1.4999999992104662e-09,
+          "dcgain": -38.8069,
+          "phase_margin": -13.26373
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 4100863.7551081195,
+          "Power": 0.0286713022,
+          "dcgain": 120.979,
+          "phase_margin": 0.0
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 5274471.747845308,
+          "pvt_max_Power": 0.0317348563,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 3039157.8855726407,
+          "pvt_min_Power": 0.0256905168,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 4465333.076672901,
+          "Power": 0.0286713007,
+          "dcgain": 159.7859,
+          "phase_margin": 13.26373,
+          "settlingTime": 9.647935000000002e-06
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 5510412.911368917,
+          "pvt_max_Power": 0.0317348546,
+          "pvt_max_phase_margin": 13.26373,
+          "pvt_max_settlingTime": 0.0001999987,
+          "pvt_min_GBW": 3229583.5863491595,
+          "pvt_min_Power": 0.0256908961,
+          "pvt_min_phase_margin": 10.99687,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 130,
+        "largest_caps": [
+          {
+            "cap": "C129",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 39.6033
+          },
+          {
+            "cap": "C127",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 19.3268
+          },
+          {
+            "cap": "C8",
+            "node1": "vdda",
+            "node2": "net1",
+            "value_ff": 9.21096
+          },
+          {
+            "cap": "C85",
+            "node1": "vdda",
+            "node2": "DM_1",
+            "value_ff": 7.22756
+          },
+          {
+            "cap": "C123",
+            "node1": "VB3",
+            "node2": "gnda",
+            "value_ff": 6.89894
+          },
+          {
+            "cap": "C122",
+            "node1": "net3",
+            "node2": "gnda",
+            "value_ff": 3.5078
+          },
+          {
+            "cap": "C116",
+            "node1": "net5",
+            "node2": "gnda",
+            "value_ff": 3.05557
+          },
+          {
+            "cap": "C41",
+            "node1": "net050",
+            "node2": "vdda",
+            "value_ff": 2.9243
+          },
+          {
+            "cap": "C113",
+            "node1": "net1",
+            "node2": "gnda",
+            "value_ff": 2.40537
+          },
+          {
+            "cap": "C124",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 2.20845
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 15,
+            "node": "vout",
+            "sum_cap_ff": 3.27131
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 88.4308
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 64.6923
+          },
+          {
+            "cap_count": 15,
+            "node": "VB4",
+            "sum_cap_ff": 24.221
+          },
+          {
+            "cap_count": 17,
+            "node": "VB3",
+            "sum_cap_ff": 16.3326
+          },
+          {
+            "cap_count": 15,
+            "node": "net1",
+            "sum_cap_ff": 13.8952
+          },
+          {
+            "cap_count": 16,
+            "node": "DM_1",
+            "sum_cap_ff": 12.0777
+          },
+          {
+            "cap_count": 16,
+            "node": "net050",
+            "sum_cap_ff": 7.13005
+          },
+          {
+            "cap_count": 16,
+            "node": "net5",
+            "sum_cap_ff": 6.61345
+          },
+          {
+            "cap_count": 15,
+            "node": "net8",
+            "sum_cap_ff": 6.28837
+          },
+          {
+            "cap_count": 15,
+            "node": "DM_2",
+            "sum_cap_ff": 6.28055
+          },
+          {
+            "cap_count": 14,
+            "node": "net31",
+            "sum_cap_ff": 5.29376
+          },
+          {
+            "cap_count": 14,
+            "node": "net3",
+            "sum_cap_ff": 5.29025
+          },
+          {
+            "cap_count": 15,
+            "node": "vout",
+            "sum_cap_ff": 3.27131
+          },
+          {
+            "cap_count": 15,
+            "node": "VOUTN",
+            "sum_cap_ff": 3.02763
+          },
+          {
+            "cap_count": 6,
+            "node": "net6",
+            "sum_cap_ff": 2.47082
+          },
+          {
+            "cap_count": 12,
+            "node": "net7",
+            "sum_cap_ff": 2.26529
+          },
+          {
+            "cap_count": 13,
+            "node": "vinn",
+            "sum_cap_ff": 0.49244
+          },
+          {
+            "cap_count": 12,
+            "node": "vinp",
+            "sum_cap_ff": 0.48766
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/tan_clia_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 134.281
+      },
+      "record_id": "tan_clia_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.9307930793079308,
+          -0.9521952195219522,
+          -1.0,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -1.0,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -1.0,
+          -0.7959183673469388,
+          -0.8947368421052632,
+          -0.9157894736842105,
+          -0.9183673469387755,
+          -0.8947368421052632,
+          -1.0,
+          -0.9591836734693877,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -1.0,
+          -1.0,
+          -0.8947368421052632,
+          -1.0,
+          -0.8947368421052632,
+          -0.6
+        ],
+        "count": 28,
+        "values": {
+          "capacitor_0": 0.347,
+          "capacitor_1": 0.24,
+          "current_0_bias": 0.63,
+          "mosfet_0_8_l_biascm_pmos": 1.0,
+          "mosfet_0_8_m_biascm_pmos": 1,
+          "mosfet_0_8_w_biascm_pmos": 1.0,
+          "mosfet_17_7_l_biascm_nmos": 1.0,
+          "mosfet_17_7_m_biascm_nmos": 1,
+          "mosfet_17_7_w_biascm_nmos": 0.5,
+          "mosfet_5_2_l_load1_pmos": 1.0,
+          "mosfet_5_2_m_load1_pmos": 1,
+          "mosfet_5_2_w_load1_pmos": 1.0,
+          "mosfet_68_1_l_gmf_pmos": 0.5,
+          "mosfet_68_1_m_gmf_pmos": 6,
+          "mosfet_68_1_w_gmf_pmos": 1.0,
+          "mosfet_69_1_l_gm3_nmos": 0.9,
+          "mosfet_69_1_m_gm3_nmos": 3,
+          "mosfet_69_1_w_gm3_nmos": 1.0,
+          "mosfet_70_1_l_gm21_pmos": 0.5,
+          "mosfet_70_1_m_gm21_pmos": 2,
+          "mosfet_70_1_w_gm21_pmos": 1.0,
+          "mosfet_71_1_l_gm23_nmos": 1.0,
+          "mosfet_71_1_m_gm23_nmos": 1,
+          "mosfet_71_1_w_gm23_nmos": 0.5,
+          "mosfet_8_2_l_gm1_pmos": 1.0,
+          "mosfet_8_2_m_gm1_pmos": 1,
+          "mosfet_8_2_w_gm1_pmos": 1.0,
+          "resistor_0": 247.56
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/tan_clia_pin_3/cand_0001/state.json",
+      "top_cell": "tan_clia_pin_3",
+      "verification_scope": "mos_only_projection"
+    },
+    {
+      "artifact_status": {
+        "absolute_paths_retained": false,
+        "missing_required_local_artifacts": [
+          "candidate_netlist",
+          "layout_projection_report",
+          "raw_extracted_netlist"
+        ],
+        "present": {
+          "candidate_netlist": false,
+          "layout_projection_report": false,
+          "layout_summary": true,
+          "pex_summary": true,
+          "raw_extracted_netlist": false,
+          "state": true
+        }
+      },
+      "candidate_id": "cand_0001",
+      "closure_level": "L6_post_layout_pvt",
+      "design_id": "yan_az_pin_3",
+      "flow_validity": {
+        "closure_level": "L6_post_layout_pvt",
+        "connectivity_lvs": "yes",
+        "drc_count": 0,
+        "l6_physical_flow": true,
+        "post_pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance": {
+        "delta_post_minus_pre": {
+          "Active_Area": 0.0,
+          "GBW": -407964.64650209015,
+          "Power": -4.999999997368221e-10,
+          "dcgain": -0.0004999999999881766,
+          "phase_margin": 0.0
+        },
+        "post_layout": {
+          "Active_Area": 1.0,
+          "GBW": 2362131.3952295985,
+          "Power": 0.0545390507,
+          "dcgain": 149.6344,
+          "phase_margin": 0.0
+        },
+        "post_layout_pvt": {
+          "pvt_max_GBW": 3580836.5208287416,
+          "pvt_max_Power": 0.0663618096,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_max_settlingTime": 0.0001999987,
+          "pvt_min_GBW": 1856304.1808815016,
+          "pvt_min_Power": 0.0459308244,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pre_layout": {
+          "Active_Area": 1.0,
+          "GBW": 2770096.0417316887,
+          "Power": 0.0545390512,
+          "dcgain": 149.6349,
+          "phase_margin": 0.0
+        },
+        "pre_layout_pvt": {
+          "pvt_max_GBW": 4267971.386942084,
+          "pvt_max_Power": 0.0663618101,
+          "pvt_max_phase_margin": 0.0,
+          "pvt_min_GBW": 2153313.7193759056,
+          "pvt_min_Power": 0.0459305745,
+          "pvt_min_phase_margin": 0.0,
+          "pvt_passed_corners": 3,
+          "pvt_total_corners": 3
+        },
+        "pvt": {
+          "post_passed": 3,
+          "post_total": 3,
+          "pre_passed": 3,
+          "pre_total": 3
+        }
+      },
+      "performance_feasible": null,
+      "performance_label_validity": {
+        "mode": "observation_only",
+        "performance_feasible": null,
+        "reasons": [
+          "missing_required_local_artifacts",
+          "performance_feasible_null",
+          "stage3_observation_only"
+        ],
+        "trusted_for_training": false
+      },
+      "pex": {
+        "cap_count": 114,
+        "largest_caps": [
+          {
+            "cap": "C113",
+            "node1": "vdda",
+            "node2": "gnda",
+            "value_ff": 53.2133
+          },
+          {
+            "cap": "C93",
+            "node1": "vdda",
+            "node2": "VB1",
+            "value_ff": 13.5081
+          },
+          {
+            "cap": "C110",
+            "node1": "VB4",
+            "node2": "gnda",
+            "value_ff": 6.62024
+          },
+          {
+            "cap": "C87",
+            "node1": "vdda",
+            "node2": "VOUTN",
+            "value_ff": 5.6094
+          },
+          {
+            "cap": "C112",
+            "node1": "net019",
+            "node2": "gnda",
+            "value_ff": 4.41856
+          },
+          {
+            "cap": "C40",
+            "node1": "vdda",
+            "node2": "net050",
+            "value_ff": 3.97737
+          },
+          {
+            "cap": "C98",
+            "node1": "VB1",
+            "node2": "gnda",
+            "value_ff": 3.73662
+          },
+          {
+            "cap": "C106",
+            "node1": "net094",
+            "node2": "gnda",
+            "value_ff": 3.50396
+          },
+          {
+            "cap": "C109",
+            "node1": "net063",
+            "node2": "gnda",
+            "value_ff": 3.04808
+          },
+          {
+            "cap": "C111",
+            "node1": "DM_2",
+            "node2": "gnda",
+            "value_ff": 2.83773
+          }
+        ],
+        "output_node_estimate": [
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 2.52636
+          }
+        ],
+        "per_node": [
+          {
+            "cap_count": 17,
+            "node": "gnda",
+            "sum_cap_ff": 88.5667
+          },
+          {
+            "cap_count": 17,
+            "node": "vdda",
+            "sum_cap_ff": 81.7864
+          },
+          {
+            "cap_count": 14,
+            "node": "VB1",
+            "sum_cap_ff": 20.1455
+          },
+          {
+            "cap_count": 14,
+            "node": "net019",
+            "sum_cap_ff": 10.8361
+          },
+          {
+            "cap_count": 16,
+            "node": "VB4",
+            "sum_cap_ff": 10.2053
+          },
+          {
+            "cap_count": 15,
+            "node": "VOUTN",
+            "sum_cap_ff": 8.63836
+          },
+          {
+            "cap_count": 15,
+            "node": "net050",
+            "sum_cap_ff": 7.49556
+          },
+          {
+            "cap_count": 14,
+            "node": "DM_2",
+            "sum_cap_ff": 6.869
+          },
+          {
+            "cap_count": 15,
+            "node": "net063",
+            "sum_cap_ff": 6.70447
+          },
+          {
+            "cap_count": 13,
+            "node": "net094",
+            "sum_cap_ff": 5.97486
+          },
+          {
+            "cap_count": 10,
+            "node": "net057",
+            "sum_cap_ff": 4.09083
+          },
+          {
+            "cap_count": 12,
+            "node": "net077",
+            "sum_cap_ff": 3.51783
+          },
+          {
+            "cap_count": 12,
+            "node": "net082",
+            "sum_cap_ff": 3.46394
+          },
+          {
+            "cap_count": 5,
+            "node": "net078",
+            "sum_cap_ff": 2.84803
+          },
+          {
+            "cap_count": 11,
+            "node": "vout",
+            "sum_cap_ff": 2.52636
+          },
+          {
+            "cap_count": 12,
+            "node": "vinn",
+            "sum_cap_ff": 2.40368
+          },
+          {
+            "cap_count": 10,
+            "node": "vinp",
+            "sum_cap_ff": 2.32423
+          },
+          {
+            "cap_count": 6,
+            "node": "net051",
+            "sum_cap_ff": 2.32273
+          }
+        ],
+        "summary_path": "/home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/yan_az_pin_3/cand_0001/layout/pex_summary.md",
+        "total_cap_ff": 135.36
+      },
+      "record_id": "yan_az_pin_3:cand_0001",
+      "sizing": {
+        "action_normalized": [
+          -0.728643216080402,
+          -0.7487437185929648,
+          -0.9191919191919192,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.8947368421052632,
+          -0.8775510204081632,
+          -0.8947368421052632,
+          -0.6,
+          -0.6,
+          -0.6
+        ],
+        "count": 36,
+        "values": {
+          "capacitor_0": 1.4,
+          "capacitor_1": 1.3,
+          "current_1_bias": 5.0,
+          "mosfet_0_14_l_biascm_pmos": 1.0,
+          "mosfet_0_14_m_biascm_pmos": 4,
+          "mosfet_0_14_w_biascm_pmos": 1.0,
+          "mosfet_11_1_l_gm2_pmos": 1.0,
+          "mosfet_11_1_m_gm2_pmos": 4,
+          "mosfet_11_1_w_gm2_pmos": 1.0,
+          "mosfet_13_1_l_gmf2_pmos": 1.0,
+          "mosfet_13_1_m_gmf2_pmos": 4,
+          "mosfet_13_1_w_gmf2_pmos": 1.0,
+          "mosfet_14_4_l_gm8_nmos": 1.0,
+          "mosfet_14_4_m_gm8_nmos": 4,
+          "mosfet_14_4_w_gm8_nmos": 1.0,
+          "mosfet_16_4_l_gm5_nmos": 1.0,
+          "mosfet_16_4_m_gm5_nmos": 4,
+          "mosfet_16_4_w_gm5_nmos": 1.0,
+          "mosfet_18_1_l_gm3_nmos": 1.0,
+          "mosfet_18_1_m_gm3_nmos": 4,
+          "mosfet_18_1_w_gm3_nmos": 1.0,
+          "mosfet_19_16_l_biascm_nmos": 1.0,
+          "mosfet_19_16_m_biascm_nmos": 4,
+          "mosfet_19_16_w_biascm_nmos": 1.0,
+          "mosfet_22_1_l_gmb1_nmos": 1.0,
+          "mosfet_22_1_m_gmb1_nmos": 4,
+          "mosfet_22_1_w_gmb1_nmos": 1.0,
+          "mosfet_23_1_l_gmb2_nmos": 1.0,
+          "mosfet_23_1_m_gmb2_nmos": 4,
+          "mosfet_23_1_w_gmb2_nmos": 1.0,
+          "mosfet_9_2_l_gm1_pmos": 1.0,
+          "mosfet_9_2_m_gm1_pmos": 4,
+          "mosfet_9_2_w_gm1_pmos": 1.0,
+          "resistor_0": 240.0,
+          "resistor_1": 85.7,
+          "resistor_2": 85.7
+        }
+      },
+      "source_family": "stage3_fresh",
+      "state_path": "generated/analog_harness/stage3_full_regression_20260813_v1/fresh_runs/yan_az_pin_3/cand_0001/state.json",
+      "top_cell": "yan_az_pin_3",
+      "verification_scope": "mos_only_projection"
+    }
+  ],
+  "schema_version": "parasitic_baseline_dataset.v1",
+  "verification_boundary": "mos_only_projection + hybrid_passive_overlay"
+}

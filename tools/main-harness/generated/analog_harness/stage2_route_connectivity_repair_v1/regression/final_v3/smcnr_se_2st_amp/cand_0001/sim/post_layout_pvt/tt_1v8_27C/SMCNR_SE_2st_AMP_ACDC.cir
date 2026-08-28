@@ -1,0 +1,38 @@
+* Differential OTA ACDC testbench for SMCNR_SE_2st_AMP
+.include "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/sim/post_layout_pvt/tt_1v8_27C/SMCNR_SE_2st_AMP_extracted.raw.hybrid_passives.ngspice_units.spice"
+.temp 27
+.param VDDVAL=1.8
+.param VCM=0.2
+.param BIASVAL=1u
+.param CLOAD=1e-13
+VSS_HARNESS gnda 0 0
+VDD_HARNESS vdda gnda {VDDVAL}
+IBIAS_HARNESS ibias gnda DC {BIASVAL}
+VINP_HARNESS vip gnda DC {VCM} AC 0.5
+VINN_HARNESS vin gnda DC {VCM} AC -0.5
+CLOAD_HARNESS vout gnda {CLOAD}
+XU vdda gnda vin vip ibias vout SMCNR_SE_2st_AMP_flat
+.control
+save all
+.options savecurrents
+set filetype=ascii
+set units=degrees
+op
+let supply_current = abs(i(VDD_HARNESS))
+let bias_current = 1e-06
+let output_dc = v(vout)
+let bias_voltage = v(ibias)
+let power_mw = 1.8 * supply_current * 1000
+wrdata SMCNR_SE_2st_AMP_ACDC_POWER power_mw
+wrdata SMCNR_SE_2st_AMP_ACDC_OP output_dc bias_voltage supply_current bias_current
+
+ac dec 20 1 1e+12
+meas ac dcgain_ find vdb(vout) at = 1
+meas ac gain_bandwidth_product_ when vdb(vout)=0
+meas ac phase_at_unity find vp(vout) when vdb(vout)=0
+let phase_margin = 180 + phase_at_unity
+wrdata SMCNR_SE_2st_AMP_ACDC_AC dcgain_
+wrdata SMCNR_SE_2st_AMP_ACDC_GBW_PM gain_bandwidth_product_ phase_margin
+wrdata SMCNR_SE_2st_AMP_ACDC_SWEEP vdb(vout) vp(vout)
+.endc
+.end

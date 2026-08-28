@@ -1,0 +1,147 @@
+design_id: smcnr_trusted_data_factory_v1
+top_cell: SMCNR_SE_2st_AMP
+circuit_kind: two_stage_amplifier
+
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: examples/smcnr_se_2st_amp_sky130_try/SMCNR_SE_2st_AMP_layout_physical_hspice.sp
+  source_config: examples/smcnr_se_2st_amp_sky130_try/smcnr_se_2st_amp.json
+  source_fixture: tools/analog_harness/reproduction_inputs/cand_0031.source_state.json
+  runs_dir: generated/analog_harness/smcnr_trusted_data_factory_v1
+
+ports:
+  vdd: vdda
+  vss: gnda
+  inputs: [vin, vip]
+  bias: ibias
+  output: vout
+
+runtime:
+  contract_version: smcnr_runtime_v1
+  pcs_commit: 81e214dd6f622a79b6b3a0d7dd78f26bd6579b3f
+  analoggym_commit: 9f2cbba1463efeb5d6160311630e5d56b297f9bf
+  required_commands: [magic, netgen, ngspice]
+  pdk_root: ${SKY130A}
+  pdk_sentinels:
+    - libs.tech/ngspice/sky130.lib.spice
+    - libs.tech/magic/sky130A.magicrc
+  docker_digest: null
+
+verification:
+  scope: mos_only_projection
+  allowed_scopes: [mos_only_projection, hybrid_passive_overlay]
+  passive_aware:
+    enabled: true
+    mode: hybrid_passive_overlay
+    run_full_extraction_probe: false
+    experimental_passive_remap: false
+
+optimizer:
+  backend: smcnr_grpo_trained
+  reward_contract: smcnr_grpo_reward_v1
+  random_seed: 42
+  steps: 5
+  group_size: 4
+  allow_legacy_fallback: false
+  expected_physical_combinations: 384
+  action_menus:
+    bias_pmos_l: [0.94, 0.98, 1.00, 1.06]
+    load_nmos_l: [0.92, 1.00, 1.02, 1.08]
+    second_stage_nmos_l: [0.92, 0.98, 1.00, 1.08]
+    second_stage_pmos_l: [0.93, 0.98, 1.03, 1.05, 1.09, 1.12]
+  reward_weights:
+    performance: 0.70
+    novelty: 0.20
+    coverage: 0.10
+
+frontend_results:
+  enabled: false
+  max_candidates: 0
+  sources: []
+
+policy:
+  sizing_repair_reward_threshold: -0.05
+
+knowledge_transfer:
+  enabled: false
+  archive_dir: generated/analog_harness/smcnr_trusted_data_factory_v1/knowledge_transfer
+
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  wsl_distro: Ubuntu-24.04
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+  magical_config_overrides:
+    signalAnalogWireWidthTable: [[0, 0.1], [300, 0.2]]
+    signalAnalogViaCutsTable: [[0, 2, 1, 2], [80, 4, 2, 2], [300, 9, 3, 3]]
+
+simulation:
+  source: sky130_projection_with_analoggym_measurement_style
+  template: two_stage_amplifier
+  measurement_contract: smc_two_stage_reference_bias_passives_vcm_v4
+  ngspice_binary: ngspice
+  run_ngspice: true
+  allow_proxy_fallback: false
+  vdd: 1.8
+  vcm: 0.2
+  temp_c: 27.0
+  ac_stop_hz: 1000000000000.0
+  tran_step_s: 0.000000001
+  tran_stop_s: 0.0000003
+  step_time_s: 0.00000001
+  settling_tolerance_fraction: 0.01
+  load_cap_f: 0.0000000000001
+  input_step_v: 0.005
+  bias: {mode: current, variable: ibias_current_uA, default: 0.1}
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: true
+  project_sky130_primitives_to_direct_models: true
+  project_magical_macros_to_sky130: true
+  macro_projection:
+    rppolywo_sheet_ohms: 322.5806451612903
+    cfmom_unit_cap_f: 0.00000000000002127659574468085
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+      - {name: tt_1v8_27C, model_corner: tt, vdd: 1.8, temp_c: 27.0}
+      - {name: ss_1v62_125C, model_corner: ss, vdd: 1.62, temp_c: 125.0}
+      - {name: ff_1v98_-25C, model_corner: ff, vdd: 1.98, temp_c: -25.0}
+
+performance:
+  op_output_headroom_min_v: {target: 0.05, objective: max}
+  op_bias_headroom_min_v: {target: 0.05, objective: max}
+  phase_margin: {target: 60.0, objective: max}
+  dcgain: {target: 70.0, objective: max}
+  GBW: {target: 4000000.0, objective: max}
+  Power: {target: 0.25, objective: min}
+  Active_Area: {target: 120.0, objective: min}
+  settlingTime: {target: 0.000001, objective: min}
+  FOML: {target: 0.001, objective: max}
+  FOMS: {target: 1000.0, objective: max}
+
+sizing_variables:
+  - {name: diff_pair_w, kind: device, instances: [xm0, xm2], param: w, min: 0.5, max: 20.0, step: 0.01, init: 7.52, unit: u}
+  - {name: diff_pair_l, kind: device, instances: [xm0, xm2], param: l, min: 0.5, max: 12.0, step: 0.01, init: 8.24, unit: u}
+  - {name: diff_pair_multi, kind: device, instances: [xm0, xm2], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: diff_pair_nf, kind: device, instances: [xm0, xm2], param: nf, min: 1, max: 8, step: 1, init: 1, integer: true}
+  - {name: load_nmos_w, kind: device, instances: [xm1, xm3], param: w, min: 0.5, max: 12.0, step: 0.1, init: 1.5, unit: u}
+  - {name: load_nmos_l, kind: device, instances: [xm1, xm3], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: load_nmos_multi, kind: device, instances: [xm1, xm3], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_pmos_w, kind: device, instances: [xm7, xm6], param: w, min: 0.22, max: 8.0, step: 0.02, init: 0.22, unit: u}
+  - {name: bias_pmos_l, kind: device, instances: [xm7, xm6], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: bias_ref_multi, kind: device, instances: [xm7], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_tail_multi, kind: device, instances: [xm6], param: multi, min: 1, max: 24, step: 1, init: 2, integer: true}
+  - {name: second_stage_pmos_w, kind: device, instances: [xm5], param: w, min: 0.22, max: 12.0, step: 0.02, init: 0.22, unit: u}
+  - {name: second_stage_pmos_l, kind: device, instances: [xm5], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: second_stage_pmos_multi, kind: device, instances: [xm5], param: multi, min: 1, max: 32, step: 1, init: 10, integer: true}
+  - {name: second_stage_nmos_w, kind: device, instances: [xm4], param: w, min: 0.5, max: 12.0, step: 0.01, init: 1.48, unit: u}
+  - {name: second_stage_nmos_l, kind: device, instances: [xm4], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: second_stage_nmos_multi, kind: device, instances: [xm4], param: multi, min: 1, max: 32, step: 1, init: 10, integer: true}
+  - {name: comp_res_lr, kind: device, instances: [xr0], param: lr, min: 1.0, max: 20.0, step: 0.5, init: 4.0, unit: e-6}
+  - {name: comp_res_wr, kind: device, instances: [xr0], param: wr, min: 200.0, max: 1000.0, step: 50.0, init: 400.0, unit: e-9}
+  - {name: comp_res_series, kind: device, instances: [xr0], param: series, min: 1, max: 64, step: 1, init: 31, integer: true}
+  - {name: comp_cap_nr, kind: device, instances: [xc0], param: nr, min: 4, max: 160, step: 2, init: 94, integer: true}
+  - {name: comp_cap_lr, kind: device, instances: [xc0], param: lr, min: 2.0, max: 20.0, step: 0.5, init: 10.0, unit: e-6}
+  - {name: ibias_current_uA, kind: testbench, param: ibias_current, min: 0.05, max: 2.0, step: 0.05, init: 0.1}

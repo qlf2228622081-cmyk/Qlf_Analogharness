@@ -1,0 +1,36 @@
+Class SMCNR_SE_2st_AMP_flat:  Merged 27 devices.
+
+Subcircuit summary:
+Circuit 1: SMCNR_SE_2st_AMP                |Circuit 2: SMCNR_SE_2st_AMP_flat           
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__pfet_01v8 (5)                |sky130_fd_pr__pfet_01v8 (5)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Circuits match uniquely.
+Property errors were found.
+Netlists match uniquely.
+There were property errors.
+sky130_fd_pr__pfet_01v85 vs. sky130_fd_pr__pfet_01v80:
+ w circuit1: 0.6   circuit2: 10.8   (delta=179%, cutoff=1%)
+sky130_fd_pr__pfet_01v86 vs. sky130_fd_pr__pfet_01v82:
+ w circuit1: 1   circuit2: 4   (delta=120%, cutoff=1%)
+sky130_fd_pr__nfet_01v84 vs. sky130_fd_pr__nfet_01v86:
+ w circuit1: 1.78   circuit2: 14.24   (delta=156%, cutoff=1%)
+
+Subcircuit pins:
+Circuit 1: SMCNR_SE_2st_AMP                |Circuit 2: SMCNR_SE_2st_AMP_flat           
+-------------------------------------------|-------------------------------------------
+vin                                        |(no matching pin)                          
+vip                                        |(no matching pin)                          
+vout                                       |(no matching pin)                          
+vdda                                       |(no matching pin)                          
+gnda                                       |(no matching pin)                          
+ibias                                      |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Ports of SMCNR_SE_2st_AMP_flat are unordered.  Ordering will be arbitrary.
+Cell pin lists for SMCNR_SE_2st_AMP and SMCNR_SE_2st_AMP_flat altered to match.
+Circuits match uniquely.
+Property errors were found.
+The following cells had property errors: SMCNR_SE_2st_AMP

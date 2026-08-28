@@ -1,0 +1,306 @@
+design_id: smcnr_se_2st_amp
+top_cell: SMCNR_SE_2st_AMP
+circuit_kind: two_stage_amplifier
+
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: examples/smcnr_se_2st_amp_sky130_try/SMCNR_SE_2st_AMP_layout_physical_hspice.sp
+  source_config: examples/smcnr_se_2st_amp_sky130_try/smcnr_se_2st_amp.json
+  runs_dir: generated/analog_harness/smcnr_se_2st_amp
+
+ports:
+  vdd: vdda
+  vss: gnda
+  inputs: [vin, vip]
+  bias: ibias
+  output: vout
+
+verification:
+  scope: mos_only_projection
+  note: "MOS-only projection LVS/PEX is evidence-limited; passive-aware closure is not claimed."
+  passive_aware:
+    enabled: true
+    mode: experimental_full_extraction_probe
+    require_explicit_passive_match: true
+    run_full_extraction_probe: true
+    experimental_passive_remap: true
+    reuse_existing_pinned_gds_probe: true
+    run_passive_identity_label_probe: true
+    run_resistor_remap_variant_probe: true
+    enable_mos_route_bridge_trial: true
+    mos_route_bridge_max_gap_dbu: 200
+    magical_env:
+      MAGICAL_PASSIVE_PLACEMENT_OFFSET_X_DBU: 40000
+      MAGICAL_ADD_LOCAL_VDD_STRIPE_BELOW_PASSIVES: 1
+      MAGICAL_LOCAL_VDD_STRIPE_HEIGHT_DBU: 200
+      MAGICAL_LOCAL_VDD_STRIPE_Y_DBU: 13200
+      MAGICAL_LOCAL_VDD_STRIPE_ACTIVE_KEEP_OUT_DBU: 0
+      MAGICAL_LOCAL_VDD_STRIPE_EXCLUDE_X_DBU: "3000:3450,6400:8150,9950:11250,12100:12300,12900:13650,15150:16450,18350:19650,20350:21650"
+      MAGICAL_ROUTER_PASSIVE_OBSTRUCTION_LAYERS: "35,36"
+      MAGICAL_ROUTER_PASSIVE_OBSTRUCTION_MARGIN_DBU: 400
+      MAGICAL_ROUTER_LOCAL_VDD_OBSTRUCTION_LAYERS: "35,36"
+      MAGICAL_ROUTER_LOCAL_VDD_OBSTRUCTION_BOX_DBU: "1900,13200,32900,13400"
+      MAGICAL_ROUTER_LOCAL_VDD_OBSTRUCTION_MARGIN_DBU: 100
+
+optimizer:
+  backend: analoggym_grpo
+  analoggym_template_circuit: amp_dfcfc2
+  random_seed: 152
+  cold_start_sigma: 0.35
+  deterministic_feedback_enabled: true
+  deterministic_repair_scale: 0.2
+  layout_repair_interpolation: 0.5
+  model_safe_repair_values:
+    diff_pair_w: 7.0
+    diff_pair_l: 8.0
+    load_nmos_w: 1.0
+    load_nmos_l: 8.0
+    bias_pmos_w: 0.42
+    bias_pmos_l: 8.0
+    second_stage_pmos_w: 0.42
+    second_stage_pmos_l: 8.0
+    second_stage_nmos_w: 1.0
+    second_stage_nmos_l: 8.0
+
+frontend_results:
+  enabled: true
+  max_candidates: 1
+  skip_repair_requested: true
+  sources:
+    - generated/analog_harness/smcnr_se_2st_amp
+
+policy:
+  sizing_repair_reward_threshold: -0.05
+
+knowledge_transfer:
+  enabled: true
+  archive_dir: generated/analog_harness/smcnr_se_2st_amp/knowledge_transfer
+  min_reward: -0.25
+  max_records: 32
+  require_performance_feasible: true
+  closure_levels:
+    - L4_layout_verified_mos_only
+    - L5_post_layout_nominal
+    - L6_post_layout_pvt
+  preserve_model_artifacts: true
+  model_artifact_globs:
+    - "{analog_gym_root}/training_saves/**/*.pt"
+    - "{analog_gym_root}/training_saves/**/*.pth"
+    - "{analog_gym_root}/training_saves/**/*.pkl"
+
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  wsl_distro: Ubuntu-24.04
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+  magical_config_overrides:
+    # Keep long bias nets in enlarged analog cells on the routable 0.1 um / 2x2-via rule.
+    # The SMC high-gm candidates reach about 184 um HPWL and cannot access ibias with 3x3 vias.
+    signalAnalogWireWidthTable: [[0, 0.1], [300, 0.2]]
+    signalAnalogViaCutsTable: [[0, 2, 1, 2], [80, 4, 2, 2], [300, 9, 3, 3]]
+
+simulation:
+  source: sky130_projection_with_analoggym_measurement_style
+  template: two_stage_amplifier
+  measurement_contract: smc_two_stage_reference_bias_passives_vcm_v4
+  measurement_audit:
+    variables:
+      - ibias_current_uA
+      - diff_pair_w
+      - diff_pair_l
+      - second_stage_nmos_w
+      - comp_cap_nr
+    operating_point_instances: [xm0, xm1, xm2, xm3, xm4, xm5, xm6, xm7]
+    vcm_values_v: [0.2, 0.5, 0.8, 1.1, 1.4, 1.6]
+    bias_values_uA: [0.05, 0.1, 0.2, 0.5, 1.0]
+    output_stage_instances: [xm4, xm5]
+    input_pair_instances: [xm0, xm2]
+    tail_instance: xm6
+    min_output_headroom_v: 0.05
+  ngspice_binary: ngspice
+  run_ngspice: true
+  allow_proxy_fallback: true
+  vdd: 1.8
+  vcm: 0.2
+  temp_c: 27.0
+  ac_stop_hz: 1000000000000.0
+  tran_step_s: 0.000000001
+  tran_stop_s: 0.0000003
+  step_time_s: 0.00000001
+  settling_tolerance_fraction: 0.01
+  load_cap_f: 0.0000000000001
+  input_step_v: 0.005
+  bias: {mode: current, variable: ibias_current_uA, default: 0.1}
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: true
+  project_sky130_primitives_to_direct_models: true
+  project_magical_macros_to_sky130: true
+  macro_projection:
+    # Calibrated so the checked-in initial macros reproduce raw.sp R=100k and C=2p.
+    rppolywo_sheet_ohms: 322.5806451612903
+    cfmom_unit_cap_f: 0.00000000000002127659574468085
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+      - {name: tt_1v8_27C, model_corner: tt, vdd: 1.8, temp_c: 27.0}
+      - {name: ss_1v62_125C, model_corner: ss, vdd: 1.62, temp_c: 125.0}
+      - {name: ff_1v98_-25C, model_corner: ff, vdd: 1.98, temp_c: -25.0}
+
+performance:
+  op_output_headroom_min_v: {target: 0.05, objective: max}
+  op_bias_headroom_min_v: {target: 0.05, objective: max}
+  phase_margin: {target: 60.0, objective: max}
+  dcgain: {target: 70.0, objective: max, qualification: exploratory, provenance: local_harness_initial_commit_no_external_smc_reference}
+  GBW: {target: 4000000.0, objective: max, qualification: exploratory, provenance: transferred_from_different_amp_dfcfc2_design}
+  Power: {target: 0.25, objective: min}
+  Active_Area: {target: 120.0, objective: min}
+  settlingTime: {target: 0.000001, objective: min}
+  FOML: {target: 0.001, objective: max}
+  FOMS: {target: 1000.0, objective: max}
+
+# The 4 MHz target below was transferred from AnalogGym-Opt's amp_dfcfc2 demo.
+# It is an optimization challenge, not a reproduced requirement for this 8-MOS SMC.
+reference_audit:
+  original_reference:
+    source_design: AnalogGym/Sensing Front End/SMCNR_SE_2st_AMP
+    source_testbench: AnalogGym/Sensing Front End/TB_AC_SMCNR_SE_2st_AMP.sp
+    process: TSMC180HV
+    model_library: Simulation_model/TSMC180HV/c018bcd_gen2_v1d6_usage.l
+    model_library_available: false
+    vdd_v: 1.8
+    vcm_v: 0.9
+    load_cap_f: 0.00000000001
+    bias_current_uA: 0.1
+    compensation_resistance_ohm: 100000.0
+    compensation_capacitance_f: 0.000000000002
+    measurement_method: hspice_lstb_loop_gain
+    measured_metrics: [DCGAIN, GBW, phase_margin]
+  transferred_target:
+    source_design: AnalogGym-Opt/amp_dfcfc2
+    process: Sky130
+    same_topology: false
+    mos_count: 26
+    vcm_v: 0.45
+    load_cap_f: 0.0000000001
+    dcgain_db: 70.0
+    dcgain_provenance: local_harness_initial_commit_no_external_smc_reference
+    GBW_hz: 4000000.0
+    GBW_provenance: AnalogGym-Opt_amp_dfcfc2_config
+    source_dcgain_target_db: 130.0
+  conditions:
+    - name: current_contract
+      description: Current corrected Sky130 SMC work point and harness load.
+      vcm_v: 0.2
+      load_cap_f: 0.0000000000001
+      bias_current_uA: 0.1
+    - name: original_vcm_only
+      description: Original SMC common-mode voltage with the current harness load.
+      vcm_v: 0.9
+      load_cap_f: 0.0000000000001
+      bias_current_uA: 0.1
+    - name: original_load_only
+      description: Current valid common-mode voltage with the original 10 pF external load.
+      vcm_v: 0.2
+      load_cap_f: 0.00000000001
+      bias_current_uA: 0.1
+    - name: original_tb_conditions
+      description: Original SMC common-mode voltage and external load on the Sky130 projection.
+      vcm_v: 0.9
+      load_cap_f: 0.00000000001
+      bias_current_uA: 0.1
+
+reachability_audit:
+  objective_metric: GBW
+  target: 4000000.0
+  base_overrides: {comp_cap_nr: 20}
+  continue_sizing_ratio_threshold: 0.8
+  hard_constraints:
+    - op_output_headroom_min_v
+    - op_bias_headroom_min_v
+    - phase_margin
+    - dcgain
+    - Power
+    - Active_Area
+  max_output_stage_current_mismatch_fraction: 0.05
+  stages:
+    - name: coarse_bias_output_balance
+      axes:
+        ibias_current_uA: [0.2, 0.25, 0.3, 0.35, 0.4, 0.5, 0.65, 0.8]
+        second_stage_nmos_w: [0.75, 1.0, 1.25, 1.48, 1.6, 1.75, 2.0, 2.25, 2.5, 3.0]
+    - name: fine_bias_output_balance
+      axes:
+        ibias_current_uA: [0.5, 0.55, 0.6, 0.65, 0.7, 0.75, 0.8]
+        second_stage_nmos_w: [1.5, 1.55, 1.6, 1.65, 1.7, 1.75, 1.8, 1.85, 1.9, 1.95, 2.0]
+    - name: input_pair_gm_gain_tradeoff
+      axes:
+        diff_pair_w: [3.0, 5.0, 7.52, 10.0, 15.0, 20.0]
+        diff_pair_l: [4.0, 6.0, 8.24, 10.0, 12.0]
+    - name: compensation_zero
+      axes:
+        comp_res_series: [1, 8, 16, 24, 31, 40, 48, 56, 64]
+    - name: fine_compensation_zero
+      axes:
+        comp_res_series: [34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+    - name: final_bias_output_balance
+      axes:
+        ibias_current_uA: [0.7, 0.72, 0.74, 0.75, 0.76, 0.78, 0.8]
+        second_stage_nmos_w: [1.84, 1.86, 1.88, 1.9, 1.92, 1.94, 1.96, 1.98]
+
+pvt_directed_search:
+  top_k: 5
+  # Keep the search in regions already shown to survive physical generation.
+  # bias_ref_multi > 1 shorts the diode-connected PMOS in the current PCell,
+  # while xm4 W=1.5 matches the load width and triggers a false symmetry pair.
+  base_overrides: {bias_ref_multi: 1}
+  screen_constraints:
+    - op_output_headroom_min_v
+    - op_bias_headroom_min_v
+    - phase_margin
+    - dcgain
+    - GBW
+    - Power
+    - Active_Area
+  stages:
+    - name: bias_current_output_pull_down
+      axes:
+        ibias_current_uA: [0.3, 0.35, 0.4, 0.45]
+        second_stage_nmos_w: [1.2, 1.35, 1.48, 1.65, 1.8]
+    - name: input_pair_gm_gain
+      axes:
+        diff_pair_w: [5.0, 7.52, 10.0, 12.5, 15.0, 20.0]
+        diff_pair_l: [4.0, 6.0, 8.24, 10.0, 12.0]
+    - name: output_stage_gm_balance
+      axes:
+        second_stage_pmos_multi: [8, 10, 12, 14]
+        second_stage_nmos_multi: [8, 10, 12, 14]
+    - name: compensation_bandwidth_recovery
+      axes:
+        comp_cap_nr: [4, 6, 8, 10, 14, 20]
+        comp_res_series: [20, 30, 40, 44, 50, 60]
+
+sizing_variables:
+  - {name: diff_pair_w, kind: device, instances: [xm0, xm2], param: w, min: 0.5, max: 20.0, step: 0.01, init: 7.52, unit: u}
+  - {name: diff_pair_l, kind: device, instances: [xm0, xm2], param: l, min: 0.5, max: 12.0, step: 0.01, init: 8.24, unit: u}
+  - {name: diff_pair_multi, kind: device, instances: [xm0, xm2], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: diff_pair_nf, kind: device, instances: [xm0, xm2], param: nf, min: 1, max: 8, step: 1, init: 1, integer: true}
+  - {name: load_nmos_w, kind: device, instances: [xm1, xm3], param: w, min: 0.5, max: 12.0, step: 0.1, init: 1.5, unit: u}
+  - {name: load_nmos_l, kind: device, instances: [xm1, xm3], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: load_nmos_multi, kind: device, instances: [xm1, xm3], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_pmos_w, kind: device, instances: [xm7, xm6], param: w, min: 0.22, max: 8.0, step: 0.02, init: 0.22, unit: u}
+  - {name: bias_pmos_l, kind: device, instances: [xm7, xm6], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: bias_ref_multi, kind: device, instances: [xm7], param: multi, min: 1, max: 16, step: 1, init: 1, integer: true}
+  - {name: bias_tail_multi, kind: device, instances: [xm6], param: multi, min: 1, max: 24, step: 1, init: 2, integer: true}
+  - {name: second_stage_pmos_w, kind: device, instances: [xm5], param: w, min: 0.22, max: 12.0, step: 0.02, init: 0.22, unit: u}
+  - {name: second_stage_pmos_l, kind: device, instances: [xm5], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: second_stage_pmos_multi, kind: device, instances: [xm5], param: multi, min: 1, max: 32, step: 1, init: 10, integer: true}
+  - {name: second_stage_nmos_w, kind: device, instances: [xm4], param: w, min: 0.5, max: 12.0, step: 0.01, init: 1.48, unit: u}
+  - {name: second_stage_nmos_l, kind: device, instances: [xm4], param: l, min: 0.5, max: 12.0, step: 0.1, init: 10.0, unit: u}
+  - {name: second_stage_nmos_multi, kind: device, instances: [xm4], param: multi, min: 1, max: 32, step: 1, init: 10, integer: true}
+  - {name: comp_res_lr, kind: device, instances: [xr0], param: lr, min: 1.0, max: 20.0, step: 0.5, init: 4.0, unit: e-6}
+  - {name: comp_res_wr, kind: device, instances: [xr0], param: wr, min: 200.0, max: 1000.0, step: 50.0, init: 400.0, unit: e-9}
+  - {name: comp_res_series, kind: device, instances: [xr0], param: series, min: 1, max: 64, step: 1, init: 31, integer: true}
+  - {name: comp_cap_nr, kind: device, instances: [xc0], param: nr, min: 4, max: 160, step: 2, init: 94, integer: true}
+  - {name: comp_cap_lr, kind: device, instances: [xc0], param: lr, min: 2.0, max: 20.0, step: 0.5, init: 10.0, unit: e-6}
+  - {name: ibias_current_uA, kind: testbench, param: ibias_current, min: 0.05, max: 2.0, step: 0.05, init: 0.1}

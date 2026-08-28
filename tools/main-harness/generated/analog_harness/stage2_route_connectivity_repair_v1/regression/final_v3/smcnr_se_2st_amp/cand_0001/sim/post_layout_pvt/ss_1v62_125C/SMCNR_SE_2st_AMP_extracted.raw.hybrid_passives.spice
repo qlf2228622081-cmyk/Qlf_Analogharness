@@ -1,0 +1,76 @@
+* NGSPICE file created from SMCNR_SE_2st_AMP_flat.ext - technology: sky130A
+
+.subckt SMCNR_SE_2st_AMP_flat
+X0 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X1 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X2 net53 ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=10
+X3 net53 ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.175 ps=2.35 w=1 l=10
+X4 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X5 outp outp gnda gnda sky130_fd_pr__nfet_01v8 ad=0.35 pd=4.35 as=0.35 ps=4.35 w=2 l=10
+X6 vout outn gnda gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+X7 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X8 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X9 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X10 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X11 gnda outn vout gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+X12 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.105 ps=1.55 w=0.6 l=10
+X13 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X14 vout outn gnda gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+X15 vout outn gnda gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.3115 ps=3.91 w=1.78 l=10
+X16 gnda outn vout gnda sky130_fd_pr__nfet_01v8 ad=0.3115 pd=3.91 as=0.178 ps=1.98 w=1.78 l=10
+X17 gnda outn vout gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+X18 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X19 ibias ibias vdda vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.175 ps=2.35 w=1 l=10
+X20 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X21 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.105 pd=1.55 as=0.06 ps=0.8 w=0.6 l=10
+X22 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X23 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X24 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X25 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X26 vdda ibias net53 vdda sky130_fd_pr__pfet_01v8 ad=0.1 pd=1.2 as=0.1 ps=1.2 w=1 l=10
+X27 vdda ibias net53 vdda sky130_fd_pr__pfet_01v8 ad=0.175 pd=2.35 as=0.1 ps=1.2 w=1 l=10
+X28 outp vin net53 vdda sky130_fd_pr__pfet_01v8 ad=2.625 pd=30.35 as=2.625 ps=30.35 w=15 l=4
+X29 net53 vip outn vdda sky130_fd_pr__pfet_01v8 ad=2.625 pd=30.35 as=2.625 ps=30.35 w=15 l=4
+X30 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X31 vout outn gnda gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+X32 vdda ibias vout vdda sky130_fd_pr__pfet_01v8 ad=0.06 pd=0.8 as=0.06 ps=0.8 w=0.6 l=10
+X33 gnda outp outn gnda sky130_fd_pr__nfet_01v8 ad=0.35 pd=4.35 as=0.35 ps=4.35 w=2 l=10
+X34 gnda outn vout gnda sky130_fd_pr__nfet_01v8 ad=0.178 pd=1.98 as=0.178 ps=1.98 w=1.78 l=10
+C0 outn vip 0.68623f
+C1 vout ibias 5.87092f
+C2 vout vin 0
+C3 vip vdda 0.77525f
+C4 vip net53 0.69616f
+C5 vout outp 0.13409f
+C6 ibias vip 0.05746f
+C7 outn vdda 0.48306f
+C8 outn net53 0.12288f
+C9 vip vin 0.00367f
+C10 outn ibias 0.29878f
+C11 vdda net53 1.66403f
+C12 ibias vdda 68.4154f
+C13 ibias net53 1.58876f
+C14 outn outp 1.29712f
+C15 vdda vin 0.775f
+C16 vin net53 0.69616f
+C17 vout vip 0
+C18 ibias vin 0.05678f
+C19 vdda outp 0.44165f
+C20 outp net53 0.11997f
+C22 ibias outp 0.28353f
+C23 outp vin 0.68568f
+C24 vout vdda 7.50491f
+C25 vout net53 0.00695f
+C26 vout gnda 21.7724f
+C27 outp gnda 6.7746f
+C28 vin gnda 0.31281f
+C29 net53 gnda 0.59083f
+C30 outn gnda 43.0951f
+C31 vip gnda 0.31187f
+C32 ibias gnda 15.5865f
+C33 vdda gnda 0.11449p
+* Harness hybrid passive overlay
+R_harness_overlay_0 net027 vout 54838.71
+C_harness_overlay_1 outn net027 5.106383e-13
+.ends
+

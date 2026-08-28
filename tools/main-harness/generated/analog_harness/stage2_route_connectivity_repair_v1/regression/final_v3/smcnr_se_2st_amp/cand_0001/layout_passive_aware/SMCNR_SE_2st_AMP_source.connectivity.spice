@@ -1,0 +1,10 @@
+.subckt SMCNR_SE_2st_AMP vdda gnda vin vip ibias vout
+X1 outp outp gnda gnda sky130_fd_pr__nfet_01v8 w=2 l=10
+X3 outn outp gnda gnda sky130_fd_pr__nfet_01v8 w=2 l=10
+X7 ibias ibias vdda vdda sky130_fd_pr__pfet_01v8 w=1 l=10
+X6 net53 ibias vdda vdda sky130_fd_pr__pfet_01v8 w=1 l=10
+X5 vout ibias vdda vdda sky130_fd_pr__pfet_01v8 w=0.6 l=10
+X2 outn vip net53 vdda sky130_fd_pr__pfet_01v8 w=15 l=4
+X0 outp vin net53 vdda sky130_fd_pr__pfet_01v8 w=15 l=4
+X4 vout outn gnda gnda sky130_fd_pr__nfet_01v8 w=1.78 l=10
+.ends SMCNR_SE_2st_AMP

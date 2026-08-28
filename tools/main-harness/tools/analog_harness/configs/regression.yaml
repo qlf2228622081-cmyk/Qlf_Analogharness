@@ -1,0 +1,56 @@
+output_dir: generated/analog_harness/regression
+
+cases:
+  - id: smc
+    config: tools/analog_harness/configs/smcnr_se_2st_amp.yaml
+    baseline_candidate: cand_0019
+    required_closure: L6_post_layout_pvt
+    required_stages: [pre_sim, layout_verification, post_sim, pvt_sim]
+    require_drc_zero: true
+    require_lvs_match: true
+    require_performance_feasible: true
+    require_measurement_contract: true
+
+  - id: ota
+    config: tools/analog_harness/configs/ota_core.yaml
+    baseline_candidate: cand_0007
+    feedback_sequence:
+      - name: induce_gbw_failure
+        from: baseline
+        set: {bias_voltage_v: 0.5}
+      - name: restore_bias_from_feedback
+        from: previous
+        set: {bias_voltage_v: 0.8}
+    required_closure: L6_post_layout_pvt
+    required_stages: [pre_sim, layout_verification, post_sim, pvt_sim]
+    require_drc_zero: true
+    require_lvs_match: true
+    require_performance_feasible: true
+    require_measurement_contract: true
+
+  - id: current_mirror
+    config: tools/analog_harness/configs/current_mirror_core.yaml
+    baseline_candidate: cand_0006
+    required_closure: L6_post_layout_pvt
+    required_stages: [pre_sim, layout_verification, post_sim, pvt_sim]
+    require_drc_zero: true
+    require_lvs_match: true
+    require_performance_feasible: true
+    require_measurement_contract: true
+
+  - id: inverter
+    config: tools/analog_harness/configs/inverter_core.yaml
+    baseline_candidate: cand_0002
+    feedback_sequence:
+      - name: induce_area_failure
+        from: baseline
+        set: {pull_down_nmos_l: 2.0, pull_up_pmos_l: 2.0}
+      - name: restore_lengths_from_feedback
+        from: previous
+        set: {pull_down_nmos_l: 0.15, pull_up_pmos_l: 0.15}
+    required_closure: L6_post_layout_pvt
+    required_stages: [pre_sim, layout_verification, post_sim, pvt_sim]
+    require_drc_zero: true
+    require_lvs_match: true
+    require_performance_feasible: true
+    require_measurement_contract: true

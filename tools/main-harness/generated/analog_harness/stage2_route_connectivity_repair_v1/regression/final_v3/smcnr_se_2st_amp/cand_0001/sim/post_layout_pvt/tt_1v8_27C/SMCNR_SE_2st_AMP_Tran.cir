@@ -1,0 +1,19 @@
+* Differential OTA transient testbench for SMCNR_SE_2st_AMP
+.include "/home/to/eda/tools/src/MAGICAL/generated/analog_harness/stage2_route_connectivity_repair_v1/regression/final_v3/smcnr_se_2st_amp/cand_0001/sim/post_layout_pvt/tt_1v8_27C/SMCNR_SE_2st_AMP_extracted.raw.hybrid_passives.ngspice_units.spice"
+.temp 27
+.param VDDVAL=1.8
+.param VCM=0.2
+.param BIASVAL=1u
+.param CLOAD=1e-13
+VSS_HARNESS gnda 0 0
+VDD_HARNESS vdda gnda {VDDVAL}
+IBIAS_HARNESS ibias gnda DC {BIASVAL}
+VINP_HARNESS vip gnda PULSE(0.195 0.205 1e-08 1n 1n 100n 200n)
+VINN_HARNESS vin gnda DC {VCM}
+CLOAD_HARNESS vout gnda {CLOAD}
+XU vdda gnda vin vip ibias vout SMCNR_SE_2st_AMP_flat
+.control
+tran 1e-09 3e-07
+wrdata SMCNR_SE_2st_AMP_Tran v(vout)
+.endc
+.end

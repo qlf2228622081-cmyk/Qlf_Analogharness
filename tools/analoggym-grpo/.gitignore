@@ -1,0 +1,51 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Environments
+.env
+.venv/
+venv/
+env/
+ENV/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# IDE/local files
+.vscode/
+.idea/
+.history/
+*.swp
+
+# Logs and generated simulator files
+*.log
+ACDC.log
+Tran.log
+simulation_output/
+training_saves/
+wandb/
+
+# Model/checkpoint artifacts
+*.pt
+*.pth
+*.ckpt
+*.pkl
+model/
+
+# Generated reports/plots
+*.png
+*.pdf
+*.csv
+
+# Keep required demo normalization data
+*.json
+!simulation_files/amp_dfcfc2/AMP_DFCFC2_op_mean_std.json

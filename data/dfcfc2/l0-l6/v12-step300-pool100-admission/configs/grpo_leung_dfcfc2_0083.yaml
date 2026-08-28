@@ -1,0 +1,314 @@
+design_id: leung_dfcfc2_pin_3
+top_cell: leung_dfcfc2_pin_3
+circuit_kind: analoggym_amplifier
+paths:
+  analog_gym_root: ${ANALOG_GYM_ROOT}
+  source_netlist: ${ANALOG_BENCH_ROOT}/AnalogGym/Amplifier/spice_netlist/Leung_DFCFC2_Pin_3
+  source_config: examples/smcnr_se_2st_amp_sky130_try/smcnr_se_2st_amp.json
+  runs_dir: /home/qlf/IOT/references/pcs-harness-align-origin-main-20260815/generated/analog_harness/grpo_batch_v12_trained_step300_pool100_l1_l6_admission_20260825_v1/runs/grpo_leung_dfcfc2_0083
+ports:
+  vdd: vdda
+  vss: gnda
+  inputs:
+    negative: vinn
+    positive: vinp
+  output: vout
+verification:
+  scope: mos_only_projection
+  note: Physical closure only; passive-inclusive full-GDS LVS is not implied.
+  passive_aware:
+    enabled: false
+optimizer:
+  backend: deterministic_fallback
+  analoggym_template_circuit: amp_stage3_observation_only
+  random_seed: 152
+  cold_start_sigma: 0.0
+  deterministic_feedback_enabled: false
+frontend_results:
+  enabled: false
+  max_candidates: 0
+  sources: []
+policy:
+  sizing_repair_reward_threshold: -1.0
+knowledge_transfer:
+  enabled: false
+  preserve_model_artifacts: false
+layout:
+  pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
+  sky130a: ${SKY130A}
+  required_magic_version: 8.3.411
+  magical_env:
+    MAGICAL_ANAROUTE_PYTHONPATH: /MAGICAL/generated/analog_harness/stage2_pin_shape_repair_v1/preflight/anaroute_release_module
+  symmetry_constraint_waivers:
+  - - xm15
+    - xm14
+  magical_config_overrides:
+    signalAnalogWireWidthTable:
+    - - 0
+      - 0.1
+simulation:
+  source: analoggym_public_sky130_projection
+  template: analoggym_amplifier
+  measurement_contract: leung_dfcfc2_pin_3_sky130_exploratory_v1
+  ngspice_binary: ngspice
+  run_ngspice: true
+  run_pre_layout_pvt: true
+  allow_proxy_fallback: false
+  vdd: 1.8
+  vcm: 0.45
+  temp_c: 27.0
+  load_cap_f: 5.0e-10
+  transient_low_v: 0.3
+  transient_high_v: 0.5
+  transient_pulse_width_s: 0.0002
+  transient_pulse_period_s: 1.0
+  ac_stop_hz: 1000000000.0
+  tran_step_s: 1.0e-06
+  tran_stop_s: 0.000401
+  step_time_s: 1.0e-06
+  settling_tolerance_fraction: 0.01
+  sky130_model_lib: ${SKY130A}/libs.tech/ngspice/sky130.lib.spice
+  sky130_model_corner: tt
+  snap_sky130_mos_to_model_bins: false
+  project_sky130_primitives_to_direct_models: false
+  project_magical_macros_to_sky130: false
+  pvt:
+    enabled: true
+    require_all_corners: true
+    corners:
+    - name: tt_1v8_27C
+      model_corner: tt
+      vdd: 1.8
+      temp_c: 27.0
+      vcm: 0.45
+    - name: ss_1v62_125C
+      model_corner: ss
+      vdd: 1.62
+      temp_c: 125.0
+      vcm: 0.405
+    - name: ff_1v98_-25C
+      model_corner: ff
+      vdd: 1.98
+      temp_c: -25.0
+      vcm: 0.495
+performance: {}
+performance_reporting:
+  mode: observation_only
+  reason: Stage 3 physical coverage
+sizing_variables:
+- name: capacitor_0
+  kind: parameter
+  param: CAPACITOR_0
+  init: 17.0
+  min: 0.05
+  max: 68.0
+  step: 0.05
+  unit: p
+- name: capacitor_1
+  kind: parameter
+  param: CAPACITOR_1
+  init: 17.0
+  min: 0.05
+  max: 68.0
+  step: 0.05
+  unit: p
+- name: current_0_bias
+  kind: parameter
+  param: CURRENT_0_BIAS
+  init: 20.0
+  min: 1.0
+  max: 100.0
+  step: 0.5
+  unit: u
+- name: mosfet_0_8_l_biascm_pmos
+  kind: parameter
+  param: MOSFET_0_8_L_BIASCM_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_0_8_m_biascm_pmos
+  kind: parameter
+  param: MOSFET_0_8_M_BIASCM_PMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_0_8_w_biascm_pmos
+  kind: parameter
+  param: MOSFET_0_8_W_BIASCM_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_10_1_l_gm4_pmos
+  kind: parameter
+  param: MOSFET_10_1_L_gm4_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_10_1_m_gm4_pmos
+  kind: parameter
+  param: MOSFET_10_1_M_gm4_PMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_10_1_w_gm4_pmos
+  kind: parameter
+  param: MOSFET_10_1_W_gm4_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_11_1_l_gm2_pmos
+  kind: parameter
+  param: MOSFET_11_1_L_gm2_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_11_1_m_gm2_pmos
+  kind: parameter
+  param: MOSFET_11_1_M_gm2_PMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_11_1_w_gm2_pmos
+  kind: parameter
+  param: MOSFET_11_1_W_gm2_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_12_1_l_gmf2_pmos
+  kind: parameter
+  param: MOSFET_12_1_L_gmf2_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_12_1_m_gmf2_pmos
+  kind: parameter
+  param: MOSFET_12_1_M_gmf2_PMOS
+  init: 4
+  min: 100
+  max: 500
+  step: 1
+  integer: true
+  unit: count
+  initial_reference: 4
+  provenance:
+    source: action_space_contract
+    contract_id: leung_dfcfc2_pin_3.analoggym_action_space_v1
+    source_backend: analoggym_grpo
+    source_commit: 9f2cbba1463efeb5d6160311630e5d56b297f9bf
+    source_action_name: M_M12
+    mapping_contract: amp_dfcfc2_to_stage3_leung_dfcfc2_v1
+- name: mosfet_12_1_w_gmf2_pmos
+  kind: parameter
+  param: MOSFET_12_1_W_gmf2_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_18_7_l_biascm_nmos
+  kind: parameter
+  param: MOSFET_18_7_L_BIASCM_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_18_7_m_biascm_nmos
+  kind: parameter
+  param: MOSFET_18_7_M_BIASCM_NMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_18_7_w_biascm_nmos
+  kind: parameter
+  param: MOSFET_18_7_W_BIASCM_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_23_2_l_load2_nmos
+  kind: parameter
+  param: MOSFET_23_2_L_LOAD2_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_23_2_m_load2_nmos
+  kind: parameter
+  param: MOSFET_23_2_M_LOAD2_NMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_23_2_w_load2_nmos
+  kind: parameter
+  param: MOSFET_23_2_W_LOAD2_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_25_1_l_gm3_nmos
+  kind: parameter
+  param: MOSFET_25_1_L_gm3_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_25_1_m_gm3_nmos
+  kind: parameter
+  param: MOSFET_25_1_M_gm3_NMOS
+  init: 4
+  min: 1
+  max: 50
+  step: 1
+  integer: true
+- name: mosfet_25_1_w_gm3_nmos
+  kind: parameter
+  param: MOSFET_25_1_W_gm3_NMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_8_2_l_gm1_pmos
+  kind: parameter
+  param: MOSFET_8_2_L_gm1_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+- name: mosfet_8_2_m_gm1_pmos
+  kind: parameter
+  param: MOSFET_8_2_M_gm1_PMOS
+  init: 100
+  min: 1
+  max: 400
+  step: 1
+  integer: true
+- name: mosfet_8_2_w_gm1_pmos
+  kind: parameter
+  param: MOSFET_8_2_W_gm1_PMOS
+  init: 1.0
+  min: 0.5
+  max: 10.0
+  step: 0.1
+action_space_contract_id: leung_dfcfc2_pin_3.analoggym_action_space_v1
+action_space_contract:
+  schema_version: analog_harness.action_space_contract.v1
+  contract_id: leung_dfcfc2_pin_3.analoggym_action_space_v1
+  source_backend: analoggym_grpo
+  source_commit: 9f2cbba1463efeb5d6160311630e5d56b297f9bf
+  mapping_contract: amp_dfcfc2_to_stage3_leung_dfcfc2_v1

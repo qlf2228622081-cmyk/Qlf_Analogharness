@@ -1,0 +1,185 @@
+BEGIN NET
+END NET
+Dumping symmetry constraints...
+Done...
+Dumping symmetry nets...
+Done...
+[WRN 2026-06-05 03:42:12     0 sec]  Ideaplace: Using file parser readSymFile. This is designed for internal debugging only and may not be kept maintained 
+[DBG 2026-06-05 03:42:12     0 sec]  mark net VGND as vss 
+[WRN 2026-06-05 03:42:12     0 sec]  Ideaplace: Using file parser readSymNetFile. This is designed for internal debugging only and may not be kept maintained 
+[INF 2026-06-05 03:42:12     0 sec]  Symnet parser: reading ./inverter_core.symnet...
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace: Entering global placement...
+[INF 2026-06-05 03:42:12     0 sec]  NlpWnconj::initBoundaryParams: automatical set boundary to be Box:x = [-7.98436,7.98436];y = [-9.39336,9.39336]: 
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace global placement:: number of operators 5, hpwl 2 ovl 1 oob 0 asym 0 sigFlow 0 power 2 crf 
+[INF 2026-06-05 03:42:12     0 sec]  First order NLP: iter 0 
+[INF 2026-06-05 03:42:12     0 sec]  First order NLP: iter 1 
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace: Entering legalization and detailed placement...
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: legalize horizontal LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: legalize vertical LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-06-05 03:42:12     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace: Assigning IO pin...
+[INF 2026-06-05 03:42:12     0 sec]  IdeaPlaceEx:: HPWL 6300 
+[INF 2026-06-05 03:42:12     0 sec]  IdeaPlaceEx:: HPWL with virtual pin: 6300 
+[INF 2026-06-05 03:42:12     0 sec]  
+
+
+OVERFLOW: crf 0 
+ HPWL: path 0 
+ 
+
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace: Aligning the placement to grid...
+[INF 2026-06-05 03:42:12     0 sec]  Align to grid 200 
+[INF 2026-06-05 03:42:12     0 sec]  Alignment symaxis 10900 
+[INF 2026-06-05 03:42:12     0 sec]  Ideaplace: finished alignment
+[INF 2026-06-05 03:42:12     0 sec]  IDEAPLACE::align cell 0 inverter_core_M0 center 10900 10600
+ [INF 2026-06-05 03:42:12     0 sec]  IDEAPLACE::align cell 1 inverter_core_M1 center 10900 13500
+ [INF 2026-06-05 03:42:12     3 sec]  Flow::GdsWriter:: Write circuit inverter_core layout to ./inverter_core.place.gds 
+[INF 2026-06-05 03:42:12     3 sec]  Flow::GdsWriter:: Write circuit inverter_core layout to ./inverter_core.place.gds 
+
+
+
+
+
+DrMgr::solve Start Detailed Routing
+DrSymmetry::solve Start max symmetric detection
+DrSymmetry::solve Self-sym: A
+DrSymmetry::solve Self-sym: Y
+DrSymmetry::solve Self-sym: VPWR
+DrSymmetry::solve Self-sym: VGND
+
+DrGridRoute::runNRR	Iteration 0 Unrouted nets 0,Parsing LEF file ../sky130PDK/sky130.lef
+Parsing Tech file ../sky130PDK/sky130.techfile
+Parsing placement GDS layout file ./inverter_core.place.gds
+AcsMgr::computeAcs Start Access Points Generation
+AcsMgr::computeAcs Start Access Points Generation
+
+DrGridRoute::solveDR Solved!!!!
+
+DrGridRoute::runNRR	Iteration 0 Unrouted nets 4, VGND VPWR Y A
+DrGridAstar::run	Route net A, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net Y, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net VGND, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net VGND, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridAstar::run	Route net VPWR, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net VPWR, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridRoute::solveDR Solved!!!!
+Net A, wl: 18400, #via: 0, area: 4000000.00, degSym: 1.00
+Net Y, wl: 12000, #via: 2, area: 3665600.00, degSym: 1.00
+Net VPWR, wl: 8400, #via: 0, area: 1720000.00, degSym: 0.00
+Net VGND, wl: 4000, #via: 0, area: 880000.00, degSym: 0.30
+---------- Anaroute             total  time usage -----------
+Real: 0.005127s; User: 0.000065s; System: 0.003878s
+
+Total wl: 42800, Total #via: 2, Total Sym wl: 31600, Total degSym: 0.7383, Avg degSym: 0.5750
+
+========================================================
+    MAGICAL: Machine Generated Analog IC Layout            
+        https://github.com/magical-eda/MAGICAL
+========================================================
+[I] parameters = {'spectre_netlist': 'inverter_clean.sp', 'hspice_netlist': None, 'simple_tech_file': '../sky130PDK/sky130.techfile.simple', 'resultDir': './'}
+ckt name inverter_core
+node name inverter_core_M0
+node name inverter_core_M1
+PnR: working on  inverter_core
+add pin 0 to cell inverter_core_M0
+add pin 1 to cell inverter_core_M0
+add pin 2 to cell inverter_core_M0
+add pin 0 to cell inverter_core_M1
+add pin 1 to cell inverter_core_M1
+add pin 2 to cell inverter_core_M1
+add pin 3 to cell inverter_core_M1
+computeAndAddPowerCurrentFlow
+allocate signal path 0
+add pin to signal path 0 inverter_core_M1 2
+add pin to signal path 0 inverter_core_M1 0
+add pin to signal path 0 inverter_core_M0 0
+add pin to signal path 0 inverter_core_M0 2
+placement finished:  inverter_core runtime 0.03468132019042969
+origin,  10700 10000
+node  inverter_core_M0 0 0
+inverter_core_M0 inverter_core_M0 0 0 PLACEMENT
+node  inverter_core_M1 0 2400
+inverter_core_M1 inverter_core_M1 0 2400 PLACEMENT
+Adding GuardRing to Cell
+origin 10700 10000
+addPowerStripe length  1550 2650
+width 3050
+width 3400
+fWidth 3.4
+width,  3.7999999999999927 height 0.6 vdd offset -1.4999999999999964 6.175
+width,  3.7999999999999927 height 0.6 vss offset -1.4999999999999964 -2.5
+generated vdd
+generated vss
+
+
+
+
+ add vdd 
+metal  -1500 6175 2300 6775 36
+pin shape -1500 6175 2300 6775
+layer  6
+adjust bbox  1500 -6175 2300 6775
+
+
+
+
+ add vss 
+metal  -1500 -2500 2300 -1900 36
+pin shape -1500 -2500 2300 -1900
+layer  6
+adjust bbox  1500 2500 2300 -1900
+PnR: placement finished  inverter_core
+runtime  0.11705446243286133
+runtime,  0.03468132019042969
+addPin 0 False 0
+addShape2Pin 0 0 -100 2300 900 2500
+addPin 1 False 0
+addShape2Pin 1 0 -100 9100 900 9300
+addPin 2 False 0
+addShape2Pin 2 0 700 -100 900 2100
+addPin 3 False 0
+addShape2Pin 3 0 700 4700 900 8900
+addPin 4 True 0
+addShape2Pin 4 5 -900 3900 1700 4100
+addPin 5 True 0
+addShape2Pin 5 5 -3000 12350 4600 13550
+addPin 6 True 0
+addShape2Pin 6 5 -100 -100 100 2100
+addPin 7 True 0
+addShape2Pin 7 5 -3000 -5000 4600 -3800
+addPin sub 8 True False
+addShape2Pin psub shape 5 -2100 -1300 2900 -1100
+setwidth inverter_core A 0.1
+setvia 2 1 2
+addNet netname A width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  0 0
+addPin2Net  1 0
+setwidth inverter_core Y 0.1
+setvia 2 1 2
+addNet netname Y width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  2 1
+addPin2Net  3 1
+setwidth inverter_core VPWR 0.1
+setvia 2 1 2
+addNet netname VPWR width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  4 2
+addPin2Net  5 2
+setwidth inverter_core VGND 0.1
+setvia 2 1 2
+addNet netname VGND width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  6 3
+addPin2Net  7 3
+addPin2Net pubs ver 8 3
+routing grid off set -2000 -4400
+PnR: routing finished  inverter_core
+Writing Routing GDS Layout ./inverter_core.route.gds
+Writing Dumb File ./inverter_core.ioPin

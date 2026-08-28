@@ -191,3 +191,19 @@ The following is the exact `git status --short` output captured when the T001 so
 - Tracking audit: `git check-ignore -v data/dfcfc2/modeling/samples/dfcfc2-0001/pex.spice` reports the scoped allow rule `!/data/dfcfc2/modeling/samples/**/pex.spice`; `git check-ignore -v runs/data-export-smoke/samples.csv` reports `/runs/`.
 - Count audit: `samples.jsonl` has 95 lines, `splits/all.txt` has 95 lines, `splits/step300.txt` has 64 lines, and `checksums.sha256` has 190 lines.
 - Artifacts: `tools/common/iot_workspace/data.py`, `tools/common/tests/test_dfcfc2_data.py`, `tools/data`, and `data/dfcfc2/modeling/`.
+
+## 2026-08-28T19:58:18+08:00 — T003 completed
+
+- Method: Superpowers executing-plans and verification-before-completion. User explicitly disabled subagents, so T003 was completed by the primary agent.
+- Imported frozen tools into the single repository without nested Git metadata:
+  - `tools/analoggym-grpo/` from `references/AnalogGym-Opt-9f2cbba1463efeb5d6160311630e5d56b297f9bf/`, pinned to commit `9f2cbba1463efeb5d6160311630e5d56b297f9bf`.
+  - `tools/magical/` from `references/MAGICAL-/`, pinned as the current working snapshot around commit `77fa037ac58b7194b5c5646fc4e511e9eec16ff9`; the local SKY130 adapter changes are intentionally included.
+  - `tools/main-harness/` from `references/pcs-harness-align-origin-main-20260815/`; the source worktree metadata pointed to a missing legacy Git directory, so provenance records it as a filesystem snapshot imported on 2026-08-28 rather than a claimable commit.
+- Added DFCFC2 runtime inputs under `data/dfcfc2/`: GRPO Step300 checkpoint, final policy, GRPO agent pickle, DFCFC2 circuit netlist, Step300 pool100 export, and v12 L0-L6 admission evidence.
+- Added the 11-circuit `stage3_full_regression_20260813_v1/fresh_runs` evidence needed by `main-harness` regression tests. This package is only 1.7MB and contains lightweight state/summary/evidence records.
+- Verification: `python3 -m unittest tools.common.tests.test_imported_toolchain -v` exited 0; the imported toolchain structure and Step300 checkpoint location are present.
+- Verification: `PYTHONPATH=/home/qlf/IOT/tools/main-harness python3 -m unittest discover -s tools/analog_harness/tests -p 'test*.py' -v` from `tools/main-harness/` exited 0; 313 tests ran and passed.
+- Nested Git audit: `find tools/analoggym-grpo tools/magical tools/main-harness data/dfcfc2/grpo data/dfcfc2/circuit data/dfcfc2/l0-l6 -path '*/.git' -print` produced no paths.
+- Size audit: `tools/analoggym-grpo` 109MB, `tools/magical` 4.0MB, `tools/main-harness` 19MB, `data/dfcfc2/grpo` 6.9MB, `data/dfcfc2/circuit` 12KB, `data/dfcfc2/l0-l6` 4.3MB.
+- Ignore-rule decision: `main-harness` fixtures and GRPO SPICE files are intentionally force-added because local `.gitignore` files would otherwise hide reproducibility-critical payloads.
+- Artifacts: `tools/analoggym-grpo/PROVENANCE.md`, `tools/magical/PROVENANCE.md`, `tools/main-harness/PROVENANCE.md`, `tools/common/tests/test_imported_toolchain.py`, and DFCFC2 runtime data under `data/dfcfc2/{circuit,grpo,l0-l6}/`.

@@ -1,0 +1,46 @@
+execution
+install
+placement
+routing
+constraint_generation
+thirdparty
+python_bk*
+
+# Editor / OS noise
+*.swp
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Build artifacts
+anaroute_build/
+build/
+*.o
+*.so
+
+# Generated adapter outputs and large layout artifacts
+generated/
+*.gds
+*.log
+*.raw
+*.ext
+*.spice.tmp
+
+# MAGICAL run products
+*bound
+*con
+*gr
+*gr.spec
+*ioPin
+*iopin
+*pin
+*sym
+*symnet
+
+# Codex / generated caches
+.oci-pull-cache/
+
+# Temporary trial config
+examples/inverter_sky130_try/inverter_trial.json

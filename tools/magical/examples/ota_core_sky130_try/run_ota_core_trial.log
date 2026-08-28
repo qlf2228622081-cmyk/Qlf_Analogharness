@@ -1,0 +1,273 @@
+BEGIN GROUP
+ota_core_M6 ota_core_M2
+ota_core_M8 ota_core_M7
+ota_core_M1
+END GROUP
+BEGIN NET
+net2
+VINP VINM
+IB
+END NET
+Dumping symmetry constraints...
+Done...
+Dumping symmetry nets...
+Done...
+[WRN 2026-06-05 03:44:13     0 sec]  Ideaplace: Using file parser readSymFile. This is designed for internal debugging only and may not be kept maintained 
+[DBG 2026-06-05 03:44:13     0 sec]  mark net GND as vss 
+[WRN 2026-06-05 03:44:13     0 sec]  Ideaplace: Using file parser readSymNetFile. This is designed for internal debugging only and may not be kept maintained 
+[INF 2026-06-05 03:44:13     0 sec]  Symnet parser: reading ./ota_core.symnet...
+[INF 2026-06-05 03:44:13     0 sec]  ParserSymNet:: left net VINP 0
+, right net VINM 1
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace: Entering global placement...
+[INF 2026-06-05 03:44:13     0 sec]  NlpWnconj::initBoundaryParams: automatical set boundary to be Box:x = [-7.98436,7.98436];y = [-9.39336,9.39336]: 
+[DBG 2026-06-05 03:44:13     0 sec]  SigPathMgr: add cell 1 ota_core_M7  pin 3 0-> cell 3 ota_core_M2 pin 11 0 -> cell 3 ota_core_M2 pin 13 2 -> cell 4 ota_core_M1 -> pin 14  0
+[DBG 2026-06-05 03:44:13     0 sec]  SigPathMgr: add cell 2 ota_core_M8  pin 7 0-> cell 0 ota_core_M6 pin 0 0 -> cell 0 ota_core_M6 pin 2 2 -> cell 4 ota_core_M1 -> pin 14  0
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace global placement:: number of operators 23, hpwl 6 ovl 10 oob 0 asym 1 sigFlow 0 power 2 crf 
+[INF 2026-06-05 03:44:13     0 sec]  First order NLP: iter 0 
+[INF 2026-06-05 03:44:13     0 sec]  First order NLP: iter 1 
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace: Entering legalization and detailed placement...
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: legalize horizontal LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: legalize vertical LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: detailed placement horizontal LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  CG legalizer: detailed placement vertical LP...
+[INF 2026-06-05 03:44:13     0 sec]  LP legalization solver: LP optimal 
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace: Assigning IO pin...
+[INF 2026-06-05 03:44:13     0 sec]  IdeaPlaceEx:: HPWL 19400 
+[INF 2026-06-05 03:44:13     0 sec]  IdeaPlaceEx:: HPWL with virtual pin: 19400 
+[INF 2026-06-05 03:44:13     0 sec]  
+
+
+OVERFLOW: crf 2890 
+ HPWL: path 0 
+ 
+
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace: Aligning the placement to grid...
+[INF 2026-06-05 03:44:13     0 sec]  Align to grid 200 
+[INF 2026-06-05 03:44:13     0 sec]  Alignment symaxis 13900 
+[INF 2026-06-05 03:44:13     0 sec]  Ideaplace: finished alignment
+[INF 2026-06-05 03:44:13     0 sec]  IDEAPLACE::align cell 0 ota_core_M6 center 14900 12300
+ [INF 2026-06-05 03:44:13     0 sec]  IDEAPLACE::align cell 1 ota_core_M7 center 10700 11900
+ [INF 2026-06-05 03:44:13     0 sec]  IDEAPLACE::align cell 2 ota_core_M8 center 17100 11900
+ [INF 2026-06-05 03:44:13     0 sec]  IDEAPLACE::align cell 3 ota_core_M2 center 12900 12300
+ [INF 2026-06-05 03:44:13     0 sec]  IDEAPLACE::align cell 4 ota_core_M1 center 13900 10500
+ [INF 2026-06-05 03:44:13     2 sec]  Flow::GdsWriter:: Write circuit ota_core layout to ./ota_core.place.gds 
+[INF 2026-06-05 03:44:13     2 sec]  Flow::GdsWriter:: Write circuit ota_core layout to ./ota_core.place.gds 
+
+
+
+
+
+DrMgr::solve Start Detailed Routing
+DrSymmetry::solve Start max symmetric detection
+DrSymmetry::solve Sym:      VINP VINM
+DrSymmetry::solve Self-sym: IB
+DrSymmetry::solve Self-sym: VDD
+DrSymmetry::solve Self-sym: VOUT
+DrSymmetry::solve Self-sym: GND
+DrSymmetry::solve Self-sym: net1
+DrSymmetry::solve Self-sym: net2
+
+DrGridRoute::runNRR	Iteration 0 Unrouted nets 2,Parsing LEF file ../../generated/sky130PDK_trial/sky130.lef
+Parsing Tech file ../../generated/sky130PDK_trial/sky130.techfile
+Parsing placement GDS layout file ./ota_core.place.gds
+AcsMgr::computeAcs Start Access Points Generation
+AcsMgr::computeAcs Start Access Points Generation
+ VDD GND
+DrGridAstar::run	Route net GND, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridAstar::run	Route net GND, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridAstar::run	Route net VDD, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridRoute::solveDR Solved!!!!
+
+DrGridRoute::runNRR	Iteration 0 Unrouted nets 3, net2 net1 VOUT
+DrGridAstar::run	Route net VOUT, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net VOUT, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridAstar::run	Route net net2, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net net1, Sym: 0, SelfSym: 1, StrictDRC: 1 
+DrGridAstar::run	Route net net1, Sym: 0, SelfSym: 0, StrictDRC: 1 
+DrGridRoute::solveDR Solved!!!!
+Net VINP 1-pin ignored
+Net VINM 1-pin ignored
+Net IB 1-pin ignored
+Net VDD, wl: 12000, #via: 0, area: 14000000.00, degSym: 1.00
+Net VOUT, wl: 4400, #via: 2, area: 1592000.00, degSym: 0.00
+Net GND, wl: 8400, #via: 0, area: 10400000.00, degSym: 0.33
+Net net1, wl: 17200, #via: 0, area: 3840000.00, degSym: 0.79
+Net net2, wl: 15600, #via: 0, area: 3560000.00, degSym: 1.00
+---------- Anaroute             total  time usage -----------
+Real: 0.008141s; User: 0.007484s; System: 0.000000s
+
+Total wl: 57600, Total #via: 2, Total Sym wl: 44000, Total degSym: 0.7639, Avg degSym: 0.6249
+
+========================================================
+    MAGICAL: Machine Generated Analog IC Layout            
+        https://github.com/magical-eda/MAGICAL
+========================================================
+[I] parameters = {'spectre_netlist': 'ota_core_magical.sp', 'hspice_netlist': None, 'simple_tech_file': '../../generated/sky130PDK_trial/sky130.techfile.simple', 'resultDir': './'}
+ckt name ota_core
+node name ota_core_M6
+node name ota_core_M7
+node name ota_core_M8
+node name ota_core_M2
+node name ota_core_M1
+PnR: working on  ota_core
+add pin 0 to cell ota_core_M6
+add pin 1 to cell ota_core_M6
+add pin 2 to cell ota_core_M6
+add pin 0 to cell ota_core_M7
+add pin 1 to cell ota_core_M7
+add pin 2 to cell ota_core_M7
+add pin 3 to cell ota_core_M7
+add pin 0 to cell ota_core_M8
+add pin 1 to cell ota_core_M8
+add pin 2 to cell ota_core_M8
+add pin 3 to cell ota_core_M8
+add pin 0 to cell ota_core_M2
+add pin 1 to cell ota_core_M2
+add pin 2 to cell ota_core_M2
+add pin 0 to cell ota_core_M1
+add pin 1 to cell ota_core_M1
+add pin 2 to cell ota_core_M1
+computeAndAddPowerCurrentFlow
+allocate signal path 0
+add pin to signal path 0 ota_core_M7 2
+add pin to signal path 0 ota_core_M7 0
+add pin to signal path 0 ota_core_M2 0
+add pin to signal path 0 ota_core_M2 2
+add pin to signal path 0 ota_core_M1 0
+add pin to signal path 0 ota_core_M1 2
+allocate signal path 1
+add pin to signal path 1 ota_core_M8 2
+add pin to signal path 1 ota_core_M8 0
+add pin to signal path 1 ota_core_M6 0
+add pin to signal path 1 ota_core_M6 2
+add pin to signal path 1 ota_core_M1 0
+add pin to signal path 1 ota_core_M1 2
+placement finished:  ota_core runtime 0.06075167655944824
+origin,  10300 10000
+node  ota_core_M6 4200 1800
+ota_core_M6 ota_core_M6 4200 1800 PLACEMENT
+node  ota_core_M7 0 1400
+ota_core_M7 ota_core_M7 0 1400 PLACEMENT
+node  ota_core_M8 6400 1400
+ota_core_M8 ota_core_M8 6400 1400 PLACEMENT
+node  ota_core_M2 2200 1800
+ota_core_M2 ota_core_M2 2200 1800 PLACEMENT
+node  ota_core_M1 3200 0
+ota_core_M1 ota_core_M1 3200 0 PLACEMENT
+Adding GuardRing to Cell
+origin 10300 10000
+addPowerStripe length  8350 9450
+width 9850
+width 10200
+fWidth 10.2
+width,  10.599999999999996 height 0.6 vdd offset -1.6999999999999982 3.975
+width,  10.599999999999996 height 0.6 vss offset -1.6999999999999982 -2.5
+generated vdd
+generated vss
+
+
+
+
+ add vdd 
+metal  -1700 3975 8900 4575 36
+pin shape -1700 3975 8900 4575
+layer  6
+adjust bbox  1700 -3975 8900 4575
+
+
+
+
+ add vss 
+metal  -1700 -2500 8900 -1900 36
+pin shape -1700 -2500 8900 -1900
+layer  6
+adjust bbox  1700 2500 8900 -1900
+PnR: placement finished  ota_core
+runtime  0.24759435653686523
+runtime,  0.06075167655944824
+addPin 0 False 0
+addShape2Pin 0 0 8300 5500 10100 5700
+addPin 1 False 0
+addShape2Pin 1 0 4300 5500 6100 5700
+addPin 2 False 0
+addShape2Pin 2 0 6300 1900 8100 2100
+addPin 3 True 0
+addShape2Pin 3 5 -900 1900 2500 2100
+addPin 4 True 0
+addShape2Pin 4 5 11900 1900 15300 2100
+addPin 5 True 1
+addShape2Pin 5 5 -3400 7950 17800 9150
+addPin 6 False 0
+addShape2Pin 6 0 700 2700 900 4100
+addPin 7 False 0
+addShape2Pin 7 0 5100 3500 5300 4900
+addPin 8 True 0
+addShape2Pin 8 5 6300 1500 8100 1700
+addPin 9 True 1
+addShape2Pin 9 5 -3400 -5000 17800 -3800
+addPin sub 10 True False
+addShape2Pin psub shape 5 -2100 -1300 16500 -1100
+addPin 11 False 0
+addShape2Pin 11 0 9100 3500 9300 4900
+addPin 12 False 0
+addShape2Pin 12 0 -100 4700 1700 4900
+addPin 13 False 0
+addShape2Pin 13 0 12700 4700 14500 4900
+addPin 14 False 0
+addShape2Pin 14 0 8300 5100 10100 5300
+addPin 15 False 0
+addShape2Pin 15 0 4300 5100 6100 5300
+addPin 16 False 0
+addShape2Pin 16 0 7100 -100 7300 1300
+setwidth ota_core VINP 0.1
+setvia 2 1 2
+addNet netname VINP width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  0 0
+setwidth ota_core VINM 0.1
+setvia 2 1 2
+addNet netname VINM width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  1 1
+setwidth ota_core IB 0.1
+setvia 2 1 2
+addNet netname IB width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  2 2
+setwidth ota_core VDD 0.5
+setvia 4 2 2
+addNet netname VDD width 1000 cuts 4 isPower True rows 2 cols 2
+addPin2Net  3 3
+addPin2Net  4 3
+addPin2Net  5 3
+setwidth ota_core VOUT 0.1
+setvia 2 1 2
+addNet netname VOUT width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  6 4
+addPin2Net  7 4
+setwidth ota_core GND 0.5
+setvia 4 2 2
+addNet netname GND width 1000 cuts 4 isPower True rows 2 cols 2
+addPin2Net  8 5
+addPin2Net  9 5
+addPin2Net pubs ver 10 5
+setwidth ota_core net1 0.1
+setvia 2 1 2
+addNet netname net1 width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  11 6
+addPin2Net  12 6
+addPin2Net  13 6
+setwidth ota_core net2 0.1
+setvia 2 1 2
+addNet netname net2 width 200 cuts 2 isPower False rows 1 cols 2
+addPin2Net  14 7
+addPin2Net  15 7
+addPin2Net  16 7
+routing grid off set -2000 -4400
+PnR: routing finished  ota_core
+Writing Routing GDS Layout ./ota_core.route.gds
+Writing Dumb File ./ota_core.ioPin

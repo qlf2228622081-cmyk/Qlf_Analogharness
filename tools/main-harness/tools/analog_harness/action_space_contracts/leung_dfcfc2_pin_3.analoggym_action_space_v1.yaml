@@ -1,0 +1,27 @@
+schema_version: analog_harness.action_space_contract.v1
+contract_id: leung_dfcfc2_pin_3.analoggym_action_space_v1
+
+target_design_id: leung_dfcfc2_pin_3
+source_backend: analoggym_grpo
+source_circuit: amp_dfcfc2
+source_commit: 9f2cbba1463efeb5d6160311630e5d56b297f9bf
+source_config: circuit_configs/amp_dfcfc2.yaml
+mapping_contract: amp_dfcfc2_to_stage3_leung_dfcfc2_v1
+
+variables:
+  M_M12:
+    pcs_name: mosfet_12_1_m_gmf2_pmos
+    instance: XM12
+    physical_parameter: m
+    initial_reference: 4
+    min: 100
+    max: 500
+    step: 1
+    integer: true
+    unit: count
+
+notes:
+  - M12.initial_reference=4 is the pre-GRPO reference point used to initialize/evaluate the original circuit.
+  - M12.min=100 and M12.max=500 are the external AnalogGym-Opt GRPO policy search range.
+  - This action-space contract is not a PCS physical-closure guarantee.
+  - Each candidate still requires layout, DRC, LVS, PEX, post-layout/PVT, raw-PEX parsing, and dataset admission.
