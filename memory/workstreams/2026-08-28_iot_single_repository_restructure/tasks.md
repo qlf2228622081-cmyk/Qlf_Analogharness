@@ -22,3 +22,4 @@
 | T010 | Final regression and completion review | completed | T009 | repository root | completion evidence | acceptance-criteria review and full regression suite |
 | T011 | Normalize EDA version contract residuals | completed | T010 | EDA configs and runtime wrappers | unified Magic/PEX version contract | EDA contract test, harness tests, doctor, and DFCFC2 dry-run |
 | T012 | Expand README as project entrypoint | completed | T011 | `README.md` | README explaining Agent, EDA chain, environment, L0-L6, and failure routing | README contract test, common tests, doctor, and DFCFC2 dry-run |
+| T013 | Rewrite app-level READMEs | completed | T012 | `apps/` | app overview and per-app README files | apps README contract test, common tests, app tests, and app builds |
