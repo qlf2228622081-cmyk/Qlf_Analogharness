@@ -12,6 +12,7 @@
 
 ## Global Constraints
 
+- **Test-runner ruling:** The current Python environments do not provide `pytest`; use standard-library `unittest` for every new repository Python test. Where a test path cannot be imported as a module (for example, paths below `tools/main-harness`), use `python3 -m unittest discover` with that directory as the start directory. Do not install pytest.
 - Preserve the current working contents of the Rongzhixin site, Agent showcase, MAGICAL fork, and AnalogCoderPro before removing nested Git metadata.
 - Pin AnalogGym-Opt to commit `9f2cbba1463efeb5d6160311630e5d56b297f9bf`; do not upgrade GRPO, MAGICAL, the PDK, or the toolchain.
 - Keep exactly 95 canonical DFCFC2 modeling records, 95 readable raw PEX files, 95 readable state files, and a valid 64-ID Step300 split.
@@ -74,9 +75,9 @@ def test_pinned_grpo_source_and_step300_checkpoint_exist():
 
 - [ ] **Step 2: Run the test and record the current result**
 
-Run: `python3 -m pytest tools/common/tests/test_workspace_invariants.py -v`
+Run: `python3 -m unittest tools.common.tests.test_workspace_invariants -v`
 
-Expected: PASS for 95 source records and the pinned GRPO/checkpoint; if pytest is unavailable, install only the documented test dependency before continuing.
+Expected: PASS for 95 source records and the pinned GRPO/checkpoint.
 
 - [ ] **Step 3: Record source identities and current statuses**
 
@@ -131,7 +132,7 @@ def test_canonical_dfcfc2_dataset_is_complete(repo_root: Path):
 
 - [ ] **Step 2: Run the focused test and verify RED**
 
-Run: `python3 -m pytest tools/common/tests/test_dfcfc2_data.py -v`
+Run: `python3 -m unittest tools.common.tests.test_dfcfc2_data -v`
 
 Expected: FAIL because `tools.common.iot_workspace.data` or the canonical data tree does not exist.
 
@@ -166,7 +167,7 @@ Expected: generated CSV files exist under the ignored `runs/` tree and canonical
 
 - [ ] **Step 6: Run GREEN and integrity commands**
 
-Run: `python3 -m pytest tools/common/tests/test_dfcfc2_data.py -v && ./tools/data inspect-dfcfc2`
+Run: `python3 -m unittest tools.common.tests.test_dfcfc2_data -v && ./tools/data inspect-dfcfc2`
 
 Expected: PASS and the exact 95/95/95/64 counts.
 
@@ -207,7 +208,7 @@ def test_frozen_toolchain_files(repo_root):
 
 - [ ] **Step 2: Run the test and verify RED**
 
-Run: `python3 -m pytest tools/common/tests/test_imported_toolchain.py -v`
+Run: `python3 -m unittest tools.common.tests.test_imported_toolchain -v`
 
 Expected: FAIL on missing new paths.
 
@@ -227,7 +228,7 @@ Each `PROVENANCE.md` records source URL/path, pinned commit or working-tree iden
 
 - [ ] **Step 6: Run imported upstream and harness tests**
 
-Run: `python3 -m pytest tools/common/tests/test_imported_toolchain.py -v && python3 -m pytest tools/main-harness/tools/analog_harness/tests -q`
+Run: `python3 -m unittest tools.common.tests.test_imported_toolchain -v && python3 -m unittest discover -s tools/main-harness/tools/analog_harness/tests -p 'test*.py' -v`
 
 Expected: imported-path test PASS; harness test suite PASS or produce a logged, scoped fix task for path failures.
 
@@ -273,7 +274,7 @@ def test_doctor_reports_missing_pdk_without_fallback(fake_paths):
 
 - [ ] **Step 2: Run tests and verify RED**
 
-Run: `python3 -m pytest tools/common/tests/test_paths.py tools/common/tests/test_doctor.py -v`
+Run: `python3 -m unittest tools.common.tests.test_paths tools.common.tests.test_doctor -v`
 
 Expected: FAIL because path and doctor modules do not exist.
 
@@ -287,7 +288,7 @@ Check executable paths/versions, GRPO/checkpoint hashes, locked data counts, Doc
 
 - [ ] **Step 5: Run GREEN and live doctor**
 
-Run: `python3 -m pytest tools/common/tests/test_paths.py tools/common/tests/test_doctor.py -v && ./tools/doctor`
+Run: `python3 -m unittest tools.common.tests.test_paths tools.common.tests.test_doctor -v && ./tools/doctor`
 
 Expected: unit tests PASS. Live doctor either fully passes or reports exact environment mismatches that become explicit fix tasks before Task 7.
 
@@ -328,7 +329,7 @@ def test_preflight_builds_command_from_new_paths(repo_root, tmp_path):
 
 - [ ] **Step 2: Run the test and verify RED**
 
-Run: `python3 -m pytest tools/main-harness/tests/test_run_dfcfc2.py -v`
+Run: `python3 -m unittest discover -s tools/main-harness/tests -p 'test_run_dfcfc2.py' -v`
 
 Expected: FAIL because the launcher is absent.
 
@@ -344,7 +345,7 @@ Expected: no runtime/config hits; historical prose or tests must use neutral fix
 
 - [ ] **Step 5: Run GREEN and harness unit suite**
 
-Run: `python3 -m pytest tools/main-harness/tests/test_run_dfcfc2.py tools/main-harness/tools/analog_harness/tests -q`
+Run: `python3 -m unittest discover -s tools/main-harness/tests -p 'test_run_dfcfc2.py' -v && python3 -m unittest discover -s tools/main-harness/tools/analog_harness/tests -p 'test*.py' -v`
 
 Expected: PASS.
 
@@ -428,7 +429,7 @@ Create a test that extracts repository-relative Markdown links from the current 
 
 - [ ] **Step 2: Run the doc tests and verify RED**
 
-Run: `python3 -m pytest tools/common/tests/test_current_docs.py -v`
+Run: `python3 -m unittest tools.common.tests.test_current_docs -v`
 
 Expected: FAIL on old links and old runtime paths.
 
@@ -442,7 +443,7 @@ Change workstream paths to `memory/workstreams`, update task/log schemas and val
 
 - [ ] **Step 5: Run doc tests and Markdown checks**
 
-Run: `python3 -m pytest tools/common/tests/test_current_docs.py -v && git diff --check`
+Run: `python3 -m unittest tools.common.tests.test_current_docs -v && git diff --check`
 
 Expected: PASS.
 
@@ -465,7 +466,7 @@ git commit -m "docs: establish current IOT operating guide"
 
 - [ ] **Step 1: Run static and unit verification**
 
-Run: `./tools/doctor && ./tools/data inspect-dfcfc2 && python3 -m pytest tools/common/tests tools/main-harness/tools/analog_harness/tests tools/main-harness/tests -q`
+Run: `./tools/doctor && ./tools/data inspect-dfcfc2 && python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v && python3 -m unittest discover -s tools/main-harness/tools/analog_harness/tests -p 'test*.py' -v && python3 -m unittest discover -s tools/main-harness/tests -p 'test*.py' -v`
 
 Expected: doctor PASS; data counts 95/95/95/64; all tests PASS.
 
@@ -543,7 +544,7 @@ git commit -m "chore: retire legacy IOT workspace layout"
 
 - [ ] **Step 1: Re-run all verification after deletion**
 
-Run: `./tools/doctor && ./tools/data inspect-dfcfc2 && python3 -m pytest tools/common/tests tools/main-harness/tools/analog_harness/tests tools/main-harness/tests -q`
+Run: `./tools/doctor && ./tools/data inspect-dfcfc2 && python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v && python3 -m unittest discover -s tools/main-harness/tools/analog_harness/tests -p 'test*.py' -v && python3 -m unittest discover -s tools/main-harness/tests -p 'test*.py' -v`
 
 Expected: PASS with 95/95/95/64 data counts.
 
