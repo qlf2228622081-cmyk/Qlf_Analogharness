@@ -326,3 +326,17 @@ The following is the exact `git status --short` output captured when the T001 so
   - `./tools/doctor` exited 0 with `IOT doctor: OK`.
   - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
   - `rg -n "8\\.3\\.411|bdb139d7df8672eca411bc7a109917d4435b839f67c80d9a393d5848370d8814" config data/dfcfc2/l0-l6 tools/runtime tools/main-harness/tools/analog_harness tools/main-harness/tools/sky130_adapter tools/main-harness/docs/environment -g '!**/*.jsonl' -g '!**/samples/**'` produced no matches.
+
+## 2026-08-28T21:40:00+08:00 — T012 README project entrypoint expansion
+
+- Method: Superpowers brainstorming, test-driven-development, and verification-before-completion. User requested a README that explains EDA tool calls, Agent operation, environment, L0-L6 ratings, and failure routing.
+- RED: `python3 -m unittest tools.common.tests.test_readme_contract -v` failed because the short README did not explain Agent operation, the EDA chain, environment baseline, L0-L6, or failure handling.
+- Documentation:
+  - Rewrote `README.md` as the project entrypoint.
+  - Added sections for project purpose, Agent loop, EDA tool invocation chain, environment/version baseline, L0-L6 rating definitions, failure routing, commands, data locations, repository structure, and maintenance rules.
+  - Kept details delegated to `docs/architecture.md`, `docs/data.md`, `docs/environment.md`, and `tools/main-harness/README.md`.
+- Verification:
+  - `python3 -m unittest tools.common.tests.test_readme_contract -v` exited 0 with 1 test passing.
+  - `python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v` exited 0 with 18 tests passing.
+  - `./tools/doctor` exited 0 with `IOT doctor: OK`.
+  - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
