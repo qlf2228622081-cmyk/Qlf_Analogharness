@@ -21,7 +21,7 @@
 | T009 | 补删旧 LLM 工具桶 | done | T008 | 删除非主线旧 `LLM/` 目录 | updated manifest + README/EXTERNALS | `LLM/` 不存在；主线目录仍存在 |
 | T010 | 单仓库重组需求与设计 | done | T009 | 将 IOT 收敛为 apps/tools/data/runs/config/docs/memory 单仓库结构 | `docs/superpowers/specs/2026-08-28-iot-single-repository-restructure-design.md` | 设计自审无 TBD、矛盾或未决范围；`git diff --check` |
 | T011 | 编写实施计划 | done | T010 | 将重组拆成可验证的小任务 DAG | `docs/superpowers/plans/2026-08-28-iot-single-repository-restructure.md` | 每个 task 包含依赖、产物和验证命令；计划自审通过 |
-| T012 | 执行单仓库重组 | pending | T011 | 迁移工具、数据、网页、环境与记忆并删除旧结构 | final repository layout | `tools/doctor`、DFCFC2 数据检查、GRPO→L6、两个网页测试/构建 |
+| T012 | 执行单仓库重组 | in_progress | T011 | 迁移工具、数据、网页、环境与记忆并删除旧结构 | final repository layout | `tools/doctor`、DFCFC2 数据检查、GRPO→L6、两个网页测试/构建 |
 
 ## Rules
 
