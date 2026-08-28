@@ -219,3 +219,17 @@ The following is the exact `git status --short` output captured when the T001 so
 - Verification: `python3 -m unittest tools.common.tests.test_workspace_paths -v` exited 0; 3 tests ran and passed.
 - Verification: `./tools/doctor` exited 0 and reported `dfcfc2 modeling: records=95 pex=95 states=95 step300=64`, `main-harness: OK`, and `IOT doctor: OK`.
 - Artifacts: `tools/common/iot_workspace/paths.py`, `tools/common/tests/test_workspace_paths.py`, `config/env.example`, `config/toolchain.lock.yaml`, `tools/doctor`, and `.gitignore`.
+
+## 2026-08-28T20:05:53+08:00 — T005 completed, live run deferred to T008 hard gate
+
+- Method: Superpowers executing-plans, TDD, and verification-before-completion. User explicitly disabled subagents, so T005 was completed by the primary agent.
+- RED: `python3 -m unittest tools.common.tests.test_dfcfc2_launcher -v` exited 1 because `tools/main-harness/bin/run-dfcfc2` and the portable manifest did not exist.
+- Portable input artifact: `data/dfcfc2/l0-l6/portable-step300-pool100/` now contains a 100-job `batch_replay_manifest.json`, a single base config, and 100 source states.
+- Portability fix: the portable manifest no longer points at `/references/` or `references/pcs-harness`; execution paths resolve through `data/dfcfc2/l0-l6/portable-step300-pool100/` and `data/dfcfc2/circuit/Leung_DFCFC2_Pin_3.spice`.
+- Source-state provenance fix: GRPO source states now point current execution provenance at `tools/analoggym-grpo` and `data/dfcfc2/grpo/checkpoint-step300.pth`, while retaining legacy source fields only as historical provenance.
+- Launcher artifact: `tools/main-harness/bin/run-dfcfc2` prints or runs the Step300 DFCFC2 admission command with `PYTHONPATH` scoped to `tools/main-harness` and default live environment file `config/local.env`.
+- Environment boundary: live L0-L6 execution is intentionally not claimed here because `config/local.env` is not present in Git and must be filled with local SKY130/Magic/Docker values. The live run remains the T008 pre-deletion hard gate.
+- Verification: `python3 -m unittest tools.common.tests.test_dfcfc2_launcher -v` exited 0; 2 tests ran and passed.
+- Verification: `tools/main-harness/bin/run-dfcfc2 --print-command --limit 1 --output-dir runs/launcher-smoke` exited 0 and printed a command using `tools.analog_harness.grpo_to_pcs_admission_runner`, the portable manifest, and `runs/launcher-smoke`.
+- Verification: `tools/main-harness/bin/run-dfcfc2 --limit 1` returned exit code 2 with a clear message requiring `config/local.env`; it did not launch physical closure.
+- Artifacts: `tools/main-harness/bin/run-dfcfc2`, `tools/common/tests/test_dfcfc2_launcher.py`, `data/dfcfc2/l0-l6/portable-step300-pool100/`, and updated `config/env.example`.
