@@ -52,3 +52,11 @@
 - result: 已删除 `LLM/`。
 - artifact: 追加更新 `archives/deleted_third_party_personal_20260826_manifest.txt`；更新 `README.md` 与 `EXTERNALS.md`。
 - verify: `LLM/` 为 `ABSENT`。
+
+### 2026-08-28 CST | T010
+
+- action: 使用 Superpowers `brainstorming` 方法与用户逐项确认单仓库重组设计，包括 Web 保留边界、`tools/` 组成、冻结依赖、DFCFC2 数据模型、L0-L6 回归、环境文档、Codex 记忆和不可恢复删除范围。
+- decision: 最终只保留一个 IOT Git 仓库；PCS 产品名改为 `main-harness`；MAGICAL 与师兄 AnalogGym-Opt commit `9f2cbba1463efeb5d6160311630e5d56b297f9bf` 冻结；删除 Virtuoso bridge，保留 AnalogCoderPro；不创建归档、Git bundle 或删除恢复副本。
+- result: 用户批准最终 `apps/tools/data/runs/config/docs/memory` 结构，并授权在设计和计划完成后自主逐项实施，不要求中间人工复核。
+- artifact: `docs/superpowers/specs/2026-08-28-iot-single-repository-restructure-design.md`。
+- verify: 已检查 placeholder、内部一致性、范围和歧义；`rg` 仅命中 tasks 验证文字中的字面 `TBD`，设计正文无占位符；`git diff --check` 退出 0。

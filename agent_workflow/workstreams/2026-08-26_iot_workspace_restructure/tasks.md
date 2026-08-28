@@ -19,10 +19,13 @@
 | T007 | 清空非主线第三方与个人旧项目 | done | T003 | 删除用户明确要求清空且不影响当前 DFCFC2/PCS 主线的旧目录 | deletion manifest + README/EXTERNALS updates | 目标目录不存在；`apps`、PCS 主线、MAGICAL、AnalogGym-Opt 仍存在；无断软链接 |
 | T008 | 补删遗漏第三方桶 | done | T007 | 删除漏网的 `Others'Projects/` 与空壳 `BBOPlace-Bench/` | updated manifest + README/EXTERNALS | 两个目标目录不存在；无断软链接 |
 | T009 | 补删旧 LLM 工具桶 | done | T008 | 删除非主线旧 `LLM/` 目录 | updated manifest + README/EXTERNALS | `LLM/` 不存在；主线目录仍存在 |
+| T010 | 单仓库重组需求与设计 | done | T009 | 将 IOT 收敛为 apps/tools/data/runs/config/docs/memory 单仓库结构 | `docs/superpowers/specs/2026-08-28-iot-single-repository-restructure-design.md` | 设计自审无 TBD、矛盾或未决范围；`git diff --check` |
+| T011 | 编写实施计划 | pending | T010 | 将重组拆成可验证的小任务 DAG | implementation plan | 每个 task 包含依赖、产物和验证命令 |
+| T012 | 执行单仓库重组 | pending | T011 | 迁移工具、数据、网页、环境与记忆并删除旧结构 | final repository layout | `tools/doctor`、DFCFC2 数据检查、GRPO→L6、两个网页测试/构建 |
 
 ## Rules
 
-1. 本轮不物理移动原始实验目录，避免破坏 `state.json`、manifest 和 audit report 中的绝对路径血缘。
-2. `references/` 暂时保留为 provenance root；新的日常入口从 `projects/`、`datasets/`、`experiments/` 进入。
-3. 后续如果要真正瘦身 39G 的 `references/`，必须先生成迁移清单、哈希校验和回滚方案。
-4. 注册中的 Git worktree 只能通过 `git worktree remove` 处理；有脏状态的 worktree 不能直接删除。
+1. T001-T009 的保守导航层规则只描述上一阶段；T010 起以用户批准的单仓库重组设计为准。
+2. 只迁移当前运行链、DFCFC2 数据、两个网页和精简 Codex 记忆；用户明确不要求旧资料、旧 Git 历史或删除恢复副本。
+3. 删除旧目录前必须先在新路径验证数据完整性、环境、GRPO→main-harness L0-L6 和两个网页。
+4. 注册中的 Git worktree 仍通过 `git worktree remove` 处理；所需源码、checkpoint 或当前改动迁移并验证后才移除。
