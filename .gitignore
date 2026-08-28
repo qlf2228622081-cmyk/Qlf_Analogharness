@@ -21,8 +21,6 @@ coverage/
 .conda/
 env/
 venv/
-!scripts/env/
-!scripts/env/**
 
 # IDE
 .vscode/
@@ -76,11 +74,15 @@ docs/context/generated/
 outputs/*.png
 *.png
 !apps/
-!apps/analog-optimizer-web/
-!apps/analog-optimizer-web/frontend/
-!apps/analog-optimizer-web/frontend/public/
-!apps/analog-optimizer-web/frontend/public/demo-assets/
-!apps/analog-optimizer-web/frontend/public/demo-assets/**/*.png
+!apps/analog-circuit-platform/
+!apps/analog-circuit-platform/public/
+!apps/analog-circuit-platform/public/images/
+!apps/analog-circuit-platform/public/images/**
+!apps/analog-circuit-platform/public/demo-assets/
+!apps/analog-circuit-platform/public/demo-assets/**
+!apps/agent-showcase/
+!apps/agent-showcase/public/
+!apps/agent-showcase/public/**
 
 # ——— External References ———
 # ALIGN/MAGICAL etc. cloned for code reference only

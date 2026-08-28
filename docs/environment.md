@@ -26,15 +26,22 @@ cp config/env.example config/local.env
 
 ```bash
 export SKY130A=/path/to/sky130A
-export MAGIC_BIN=magic
+export PATH=/home/qlf/IOT/tools/runtime/bin:$PATH
+export MAGIC_BIN=/home/qlf/IOT/tools/runtime/bin/magic
 export NETGEN_BIN=netgen
 export NGSPICE_BIN=ngspice
 export MAGICAL_DOCKER_IMAGE=...
 export MAGICAL_PEX_MAGIC_DOCKER_IMAGE=...
 export MAGICAL_PEX_MAGIC_EXPECTED_IMAGE_ID=...
+export MAGICAL_PEX_MAGIC_VERSION=8.3.637
 ```
 
 `config/local.env` 被 Git 忽略，只存本机路径和 Docker 镜像信息。
+
+`tools/runtime/bin/magic` 是本仓库保留的 Magic profile wrapper。当前冻结的
+DFCFC2 L0-L6 路线使用 `pcs_pex_8_3_637`，会通过 Docker 镜像自检、Magic
+版本自检和 sky130A magicrc hash 自检，避免 accidentally 走到系统自带的
+旧版 `magic`。
 
 ## 跑 DFCFC2 L0-L6
 

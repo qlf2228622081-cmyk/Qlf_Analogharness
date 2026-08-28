@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+profile="${MAGICAL_MAGIC_PROFILE:-pcs_pex_8_3_637}"
+bin_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+case "$profile" in
+  pcs_pex_8_3_637)
+    exec "$bin_dir/magic_pex_8_3_637" "$@"
+    ;;
+  legacy_8_3_483)
+    exec "$bin_dir/magic_legacy_8_3_483" "$@"
+    ;;
+  *)
+    echo "unsupported MAGICAL_MAGIC_PROFILE: $profile" >&2
+    exit 2
+    ;;
+esac

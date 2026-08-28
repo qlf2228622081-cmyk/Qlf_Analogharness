@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+IMAGE="${MAGICAL_MAGIC_DOCKER_IMAGE:-efabless/openlane:latest}"
+IOT_ROOT="${IOT_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)}"
+PDK_ROOT_MOUNT="${PDK_ROOT:-}"
+
+mount_args=(-v "$IOT_ROOT:$IOT_ROOT" -v /mnt:/mnt -v /tmp:/tmp)
+if [[ -n "$PDK_ROOT_MOUNT" && -d "$PDK_ROOT_MOUNT" && "$PDK_ROOT_MOUNT" != "$IOT_ROOT"* ]]; then
+  mount_args+=(-v "$PDK_ROOT_MOUNT:$PDK_ROOT_MOUNT")
+fi
+
+exec docker run --rm -i \
+  --user "$(id -u):$(id -g)" \
+  -e PDK_ROOT \
+  -e SKY130A \
+  -e MAGTYPE \
+  "${mount_args[@]}" \
+  -w "$PWD" \
+  "$IMAGE" \
+  bash -lc 'exec magic "$@"' bash "$@"

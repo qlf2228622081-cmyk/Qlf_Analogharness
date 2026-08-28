@@ -110,7 +110,13 @@ describe("workflowReducer", () => {
       event: event(2, "grpo.candidate", {
         source: "grpo",
         candidate_id: "cand_0002",
-        payload: { group_id: "group_03", sample_index: 1, reward: 0.42, constraints_passed: true },
+        payload: {
+          group_id: "group_03",
+          sample_index: 1,
+          reward: 0.42,
+          constraints_passed: true,
+          metrics: { gbw_mhz: 9.56, gain_db: 17.3, phase_margin_deg: 96.1, power_mw: 36.1 },
+        },
       }),
     });
     state = workflowReducer(state, {
@@ -121,6 +127,12 @@ describe("workflowReducer", () => {
       }),
     });
     expect(state.grpoGroups.group_03.candidates[0].reward).toBe(0.42);
+    expect(state.grpoGroups.group_03.candidates[0].metrics).toEqual({
+      gbw_mhz: 9.56,
+      gain_db: 17.3,
+      phase_margin_deg: 96.1,
+      power_mw: 36.1,
+    });
     expect(state.grpoGroups.group_03.update).toEqual({ updateIndex: 3, meanReward: 0.31 });
   });
 

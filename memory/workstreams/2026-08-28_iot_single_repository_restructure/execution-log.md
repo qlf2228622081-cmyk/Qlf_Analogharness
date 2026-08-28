@@ -266,3 +266,32 @@ The following is the exact `git status --short` output captured when the T001 so
 - Verification: `python3 -m unittest tools.common.tests.test_application_layout tools.common.tests.test_dfcfc2_launcher tools.common.tests.test_workspace_paths -v` exited 0; 7 tests ran and passed.
 - Verification: `./tools/doctor` exited 0 and reported `IOT doctor: OK`.
 - Artifacts: current documentation entry points and updated memory execution log.
+
+## 2026-08-28T21:01:29+08:00 — T008/T009 conservative cleanup gate and deletion
+
+- Method: Superpowers systematic-debugging + test-driven-development + verification-before-completion, single-agent execution per user request.
+- Environment root cause:
+  - `config/magical_sky130.local.env` used plain `KEY=value` assignments, but the runner sourced it without auto-export, so `ANALOG_GYM_ROOT`, `SKY130A`, Docker image variables, and Magic profile variables were not visible to the subprocess environment.
+  - After fixing export behavior, the remaining failure was that PATH resolved system `magic` 8.3.105 instead of the frozen Docker-backed Magic wrapper.
+- Fixes:
+  - Added `test_environment_loader_exports_plain_assignments_from_local_env`.
+  - Changed `load_environment_script()` to source local env files with `set -a`.
+  - Generated ignored `config/local.env` from the local Sky130 file and appended single-repository overrides for `IOT_ROOT`, `ANALOG_GYM_ROOT`, `ANALOG_BENCH_ROOT`, and `PATH`.
+  - Copied the Magic wrapper into the canonical tree at `tools/runtime/bin/`.
+  - Aligned the DFCFC2 portable config and env example to frozen Magic `8.3.637`.
+- Pre-deletion verification:
+  - `bash -lc 'set -a; source config/local.env; set +a; command -v magic; magic --version'` resolved `tools/runtime/bin/magic` and returned `8.3.637`.
+  - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
+- Legacy deletion:
+  - Deleted old roots: `datasets/`, `experiments/`, `external/`, `generated/`, `archives/`, `plans/`, `projects/`, `scripts/`, `virtuoso-bridge-lite/`, `apps/analog-optimizer-web/`, top-level `analoggym-opt代码/`, obsolete root scratch docs/files, and old `docs/*` topic directories.
+  - Deleted `references/` after using the already-configured Docker runtime to remove root-owned EDA artifacts that the normal user could not unlink.
+  - Cleared old `agent_workflow/workstreams/*` while preserving the workflow framework and adding `agent_workflow/workstreams/.gitkeep`.
+- Post-deletion verification:
+  - `python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v` exited 0 with 15 tests passing.
+  - `./tools/data inspect-dfcfc2` reported `records=95 pex=95 states=95 step300=64 checksum_failures=0`.
+  - `./tools/doctor` exited 0 with `IOT doctor: OK`.
+  - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
+  - `find . -path './.git' -prune -o -path '*/.git' -print | sort` produced no nested Git repositories.
+  - `PYTHONPATH=/home/qlf/IOT/tools/main-harness python3 -m unittest discover -s tools/analog_harness/tests -p 'test*.py' -v` exited 0 with 315 tests passing.
+  - `cd apps/agent-showcase && pnpm test --run && pnpm build` exited 0 with 18 tests passing and a production build.
+  - `cd apps/analog-circuit-platform && pnpm test && pnpm build` exited 0 with 5 tests passing and a production build.

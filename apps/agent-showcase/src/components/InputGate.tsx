@@ -1,9 +1,10 @@
 import { useEffect, useId, useMemo, useState } from "react";
 
-import type { CircuitType, ParseResult, RunSummary } from "../api/workflowApi";
+import type { CircuitType, DemoNetlist, ParseResult, RunSummary } from "../api/workflowApi";
 
 export interface WorkflowApi {
   getCircuitTypes(): Promise<CircuitType[]>;
+  getVerifiedDemoNetlist(): Promise<DemoNetlist>;
   parseNetlist(circuitType: string, file: File): Promise<ParseResult>;
   startRun(parseId: string): Promise<RunSummary>;
 }
@@ -64,6 +65,25 @@ export function InputGate({ api, onRunStarted }: InputGateProps) {
     } catch (reason) {
       setParsed(null);
       setError(reason instanceof Error ? reason.message : "网表解析失败");
+    } finally {
+      setBusy("idle");
+    }
+  }
+
+  async function useVerifiedOtaCore() {
+    setBusy("parsing");
+    setError("");
+    setParsed(null);
+    try {
+      const demo = await api.getVerifiedDemoNetlist();
+      const verifiedFile = new File([demo.content], demo.filename, { type: "text/plain" });
+      const demoCircuitType = demo.circuit_type || "ota";
+      setCircuitType(demoCircuitType);
+      setFile(verifiedFile);
+      setParsed(await api.parseNetlist(demoCircuitType, verifiedFile));
+    } catch (reason) {
+      setParsed(null);
+      setError(reason instanceof Error ? reason.message : "已验证 OTA Core 加载失败");
     } finally {
       setBusy("idle");
     }
@@ -141,6 +161,11 @@ export function InputGate({ api, onRunStarted }: InputGateProps) {
               </p>
             )}
           </div>
+
+          <button className="verified-demo-action" type="button" disabled={busy !== "idle"} onClick={useVerifiedOtaCore}>
+            <span>{busy === "parsing" ? "正在载入 OTA Core…" : "使用已验证 OTA Core"}</span>
+            <ArrowGlyph />
+          </button>
 
           <div className="field-group">
             <label htmlFor={fileId}>上传 SPICE 网表</label>

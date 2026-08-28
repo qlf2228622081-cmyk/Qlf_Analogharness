@@ -48,6 +48,7 @@ describe("InputGate", () => {
     const user = userEvent.setup();
     const api: WorkflowApi = {
       getCircuitTypes: vi.fn().mockResolvedValue(circuitTypes),
+      getVerifiedDemoNetlist: vi.fn(),
       parseNetlist: vi.fn().mockResolvedValue(readyParse()),
       startRun: vi.fn().mockResolvedValue({ run_id: "run_001", status: "running" }),
     };
@@ -76,10 +77,32 @@ describe("InputGate", () => {
     await waitFor(() => expect(api.startRun).toHaveBeenCalledWith("parse_001"));
   });
 
+  it("loads the verified OTA Core netlist and preflights it without manual file selection", async () => {
+    const user = userEvent.setup();
+    const api: WorkflowApi = {
+      getCircuitTypes: vi.fn().mockResolvedValue(circuitTypes),
+      getVerifiedDemoNetlist: vi.fn().mockResolvedValue({
+        filename: "ota_core_magical.sp",
+        content: "subckt ota_core VINP VINM IB VDD VOUT GND",
+      }),
+      parseNetlist: vi.fn().mockResolvedValue(readyParse()),
+      startRun: vi.fn(),
+    };
+    render(<InputGate api={api} onRunStarted={vi.fn()} />);
+
+    await user.click(await screen.findByRole("button", { name: "使用已验证 OTA Core" }));
+
+    expect(api.getVerifiedDemoNetlist).toHaveBeenCalled();
+    await waitFor(() => expect(api.parseNetlist).toHaveBeenCalledWith("ota", expect.any(File)));
+    expect(await screen.findByText("ota_core")).toBeVisible();
+    expect(screen.getByRole("button", { name: "开始设计闭环" })).toBeEnabled();
+  });
+
   it("shows supported non-demo types without presenting them as closure-ready", async () => {
     const user = userEvent.setup();
     const api: WorkflowApi = {
       getCircuitTypes: vi.fn().mockResolvedValue(circuitTypes),
+      getVerifiedDemoNetlist: vi.fn(),
       parseNetlist: vi.fn().mockResolvedValue({
         ...readyParse(),
         circuit_type: "inverter",

@@ -1,0 +1,56 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+IMAGE="${MAGICAL_PEX_MAGIC_DOCKER_IMAGE:-local/pcs-magic:8.3.637-v1}"
+EXPECTED_IMAGE_ID="${MAGICAL_PEX_MAGIC_EXPECTED_IMAGE_ID:-sha256:bdb139d7df8672eca411bc7a109917d4435b839f67c80d9a393d5848370d8814}"
+EXPECTED_MAGIC_VERSION="${MAGICAL_PEX_MAGIC_VERSION:-8.3.637}"
+EXPECTED_MAGICRC_SHA256="${MAGICAL_PEX_MAGICRC_SHA256:-65ce2bcbe761cf3dce9dee45b888f9de6dbbcfd8bf4e779ba799c555a4f38d89}"
+IOT_ROOT="${IOT_ROOT:-$(cd "$(dirname "${BASH_SOURCE[0]}")/../../.." && pwd)}"
+HOST_PDK_ROOT="${PDK_ROOT:?PDK_ROOT must name the Sky130 version directory on the host}"
+CONTAINER_MAGICRC=/pdk/sky130A/libs.tech/magic/sky130A.magicrc
+
+[[ -d "$HOST_PDK_ROOT" ]] || { echo "PDK_ROOT is not a directory: $HOST_PDK_ROOT" >&2; exit 2; }
+
+actual_image_id="$(docker image inspect "$IMAGE" --format '{{.Id}}' 2>/dev/null || true)"
+[[ "$actual_image_id" == "$EXPECTED_IMAGE_ID" ]] || {
+  echo "Magic PEX image ID mismatch: expected $EXPECTED_IMAGE_ID, got ${actual_image_id:-missing}" >&2
+  exit 2
+}
+
+actual_version="$(docker run --rm --entrypoint /opt/magic-8.3.637/bin/magic "$IMAGE" --version 2>/dev/null || true)"
+[[ "$actual_version" == "$EXPECTED_MAGIC_VERSION" ]] || {
+  echo "Magic PEX version mismatch: expected $EXPECTED_MAGIC_VERSION, got ${actual_version:-missing}" >&2
+  exit 2
+}
+
+actual_magicrc_hash="$(docker run --rm \
+  --env PDK_ROOT=/pdk \
+  --mount "type=bind,src=$HOST_PDK_ROOT,dst=/pdk,readonly" \
+  --entrypoint /bin/sh "$IMAGE" \
+  -lc "test -f $CONTAINER_MAGICRC && sha256sum $CONTAINER_MAGICRC" 2>/dev/null | awk '{print $1}')"
+[[ "$actual_magicrc_hash" == "$EXPECTED_MAGICRC_SHA256" ]] || {
+  echo "Magic PEX magicrc hash mismatch: expected $EXPECTED_MAGICRC_SHA256, got ${actual_magicrc_hash:-missing}" >&2
+  exit 2
+}
+
+mapped_args=()
+for argument in "$@"; do
+  if [[ "$argument" == "$HOST_PDK_ROOT"* ]]; then
+    mapped_args+=("/pdk${argument#"$HOST_PDK_ROOT"}")
+  else
+    mapped_args+=("$argument")
+  fi
+done
+
+exec docker run --rm -i \
+  --user "$(id -u):$(id -g)" \
+  --env PDK_ROOT=/pdk \
+  --env SKY130A=/pdk/sky130A \
+  --env MAGTYPE \
+  --mount "type=bind,src=$IOT_ROOT,dst=$IOT_ROOT" \
+  --mount type=bind,src=/mnt,dst=/mnt \
+  --mount type=bind,src=/tmp,dst=/tmp \
+  --mount "type=bind,src=$HOST_PDK_ROOT,dst=/pdk,readonly" \
+  --workdir "$PWD" \
+  "$IMAGE" \
+  "${mapped_args[@]}"

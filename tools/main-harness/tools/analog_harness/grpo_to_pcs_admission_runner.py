@@ -97,7 +97,7 @@ def load_environment_script(path: Path, *, base_environment: dict[str, str] | No
         raise EnvironmentContractError(f"environment script not found: {script}")
     environment = dict(base_environment or os.environ)
     result = subprocess.run(
-        ["bash", "-lc", 'source "$1"; env -0', "--", str(script)],
+        ["bash", "-lc", 'set -a; source "$1"; set +a; env -0', "--", str(script)],
         env=environment,
         check=False,
         capture_output=True,
@@ -202,7 +202,7 @@ def validate_runtime_environment(
         "docker_images": docker_images,
         "variables": {
             key: environment.get(key)
-            for key in ("ANALOG_BENCH_ROOT", "ANALOG_GYM_ROOT", "SKY130A", "MAGICAL_MAGIC_PROFILE")
+            for key in ("IOT_ROOT", "ANALOG_BENCH_ROOT", "ANALOG_GYM_ROOT", "SKY130A", "MAGICAL_MAGIC_PROFILE")
         },
     }
 
@@ -325,7 +325,9 @@ def run_admission_batch(
     )
     _write_json(output_dir / "grpo_policy_provenance.json", policy_report)
     selected_environment_script = (environment_script or default_environment_script(repo_root)).resolve()
-    environment = load_environment_script(selected_environment_script)
+    base_environment = dict(os.environ)
+    base_environment.setdefault("IOT_ROOT", str(repo_root))
+    environment = load_environment_script(selected_environment_script, base_environment=base_environment)
     config_path = _resolve_path(Path(str(batch_manifest["config"])), repo_root)
     environment_report = validate_runtime_environment(config_path, environment)
     environment_report["environment_loader"] = str(selected_environment_script)
@@ -530,6 +532,12 @@ def parse_args() -> argparse.Namespace:
     src.add_argument("--sizing-manifest", type=Path, help="L0 sizing manifest accepted by prepare-sizing-replay.")
     src.add_argument("--batch-replay-manifest", type=Path, help="Prepared batch_replay_manifest.json.")
     parser.add_argument("--output-dir", type=Path, required=True)
+    parser.add_argument(
+        "--repo-root",
+        type=Path,
+        default=None,
+        help="Repository root used to resolve portable relative paths. Defaults to the current directory.",
+    )
     parser.add_argument("--timeout-s", type=int, default=1800)
     parser.add_argument("--kill-after-s", type=int, default=60)
     parser.add_argument("--resume", action="store_true")
@@ -553,7 +561,7 @@ def parse_args() -> argparse.Namespace:
 
 def main() -> int:
     args = parse_args()
-    repo_root = Path.cwd().resolve()
+    repo_root = args.repo_root.resolve() if args.repo_root else Path.cwd().resolve()
     output_dir = args.output_dir.resolve()
     batch_manifest = args.batch_replay_manifest
     if args.sizing_manifest:

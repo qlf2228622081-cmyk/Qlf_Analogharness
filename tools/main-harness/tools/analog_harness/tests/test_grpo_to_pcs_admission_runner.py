@@ -154,6 +154,16 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
             self.assertEqual(report["status"], "pass")
             self.assertEqual(report["magic_version"], "8.3.637")
 
+    def test_environment_loader_exports_plain_assignments_from_local_env(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            script = root / "local.env"
+            script.write_text("ANALOG_GYM_ROOT=/tmp/analoggym\n", encoding="utf-8")
+
+            environment = load_environment_script(script, base_environment={"PATH": os.environ["PATH"]})
+
+            self.assertEqual(environment["ANALOG_GYM_ROOT"], "/tmp/analoggym")
+
     def test_environment_validation_fails_before_layout_for_unresolved_source_path(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -213,7 +223,8 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             bench = root / "bench"
-            source = bench / "AnalogGym/Amplifier/spice_netlist/d"
+            bench.mkdir()
+            source = root / "data" / "dfcfc2" / "circuit" / "d.spice"
             source.parent.mkdir(parents=True)
             source.write_text(".subckt d\n.ends\n", encoding="utf-8")
             sky130a = root / "sky130A"
@@ -225,6 +236,8 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
             magic_bin.mkdir()
             (magic_bin / "magic").write_text("#!/bin/sh\nprintf '8.3.637\\n'\n", encoding="utf-8")
             (magic_bin / "magic").chmod(0o755)
+            (magic_bin / "docker").write_text("#!/bin/sh\nprintf 'sha256:test\\n'\n", encoding="utf-8")
+            (magic_bin / "docker").chmod(0o755)
             environment_script = root / "environment.sh"
             environment_script.write_text(
                 "\n".join(
@@ -250,7 +263,7 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
                         "paths": {
                             "runs_dir": "old",
                             "analog_gym_root": "${ANALOG_GYM_ROOT}",
-                            "source_netlist": "${ANALOG_BENCH_ROOT}/AnalogGym/Amplifier/spice_netlist/d",
+                            "source_netlist": "${IOT_ROOT}/data/dfcfc2/circuit/d.spice",
                         },
                         "layout": {"sky130a": "${SKY130A}", "required_magic_version": "8.3.637"},
                     }
@@ -282,6 +295,7 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
                 timeout_s=1800,
                 kill_after_s=60,
                 dry_run=True,
+                repo_root=root,
                 environment_script=environment_script,
             )
 
@@ -291,6 +305,97 @@ class GrpoToPcsAdmissionRunnerTest(unittest.TestCase):
             self.assertEqual(plan["jobs"][0]["candidate_id"], "c0")
             self.assertIn("--skip-sim", plan["jobs"][0]["command"])
             self.assertEqual(json.loads((root / "out/promotion_progress.json").read_text())["status"], "dry_run")
+
+    def test_dry_run_resolves_relative_manifest_paths_against_explicit_repo_root(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            bench = root / "bench"
+            source = bench / "AnalogGym/Amplifier/spice_netlist/d"
+            source.parent.mkdir(parents=True)
+            source.write_text(".subckt d\n.ends\n", encoding="utf-8")
+            sky130a = root / "sky130A"
+            (sky130a / "libs.tech/magic").mkdir(parents=True)
+            (sky130a / "libs.tech/netgen").mkdir(parents=True)
+            (sky130a / "libs.tech/magic/sky130A.magicrc").write_text("", encoding="utf-8")
+            (sky130a / "libs.tech/netgen/sky130A_setup.tcl").write_text("", encoding="utf-8")
+            magic_bin = root / "bin"
+            magic_bin.mkdir()
+            (magic_bin / "magic").write_text("#!/bin/sh\nprintf '8.3.637\\n'\n", encoding="utf-8")
+            (magic_bin / "magic").chmod(0o755)
+            (magic_bin / "docker").write_text("#!/bin/sh\nprintf 'sha256:test\\n'\n", encoding="utf-8")
+            (magic_bin / "docker").chmod(0o755)
+            environment_script = root / "environment.sh"
+            environment_script.write_text(
+                "\n".join(
+                    [
+                        f"export ANALOG_BENCH_ROOT={bench}",
+                        f"export ANALOG_GYM_ROOT={bench}",
+                        f"export SKY130A={sky130a}",
+                        "export MAGICAL_PEX_MAGIC_VERSION=8.3.637",
+                        "export MAGICAL_DOCKER_IMAGE=test/magical:latest",
+                        "export MAGICAL_PEX_MAGIC_DOCKER_IMAGE=test/pcs-magic:latest",
+                        f"export PATH={magic_bin}:$PATH",
+                    ]
+                )
+                + "\n",
+                encoding="utf-8",
+            )
+            config = root / "config" / "base.yaml"
+            config.parent.mkdir()
+            config.write_text(
+                yaml.safe_dump(
+                    {
+                        "design_id": "d",
+                        "top_cell": "d",
+                        "paths": {
+                            "runs_dir": "old",
+                            "analog_gym_root": "${ANALOG_GYM_ROOT}",
+                            "source_netlist": "${ANALOG_BENCH_ROOT}/AnalogGym/Amplifier/spice_netlist/d",
+                        },
+                        "layout": {"sky130a": "${SKY130A}", "required_magic_version": "8.3.637"},
+                    }
+                ),
+                encoding="utf-8",
+            )
+            state = root / "states" / "c0.source_state.json"
+            state.parent.mkdir()
+            state.write_text(json.dumps({"values": {}}), encoding="utf-8")
+            manifest = root / "batch.json"
+            manifest.write_text(
+                json.dumps(
+                    {
+                        "config": "config/base.yaml",
+                        "design_id": "d",
+                        "family_id": "leung_dfcfc2_pin_3__grpo_trained_step300_test",
+                        "jobs": [
+                            {
+                                "candidate_id": "c0",
+                                "source_state": "states/c0.source_state.json",
+                                "expected_flow": {"run_post_sim": False},
+                            }
+                        ],
+                    }
+                ),
+                encoding="utf-8",
+            )
+            harness_cwd = root / "tools" / "main-harness"
+            harness_cwd.mkdir(parents=True)
+            old_cwd = Path.cwd()
+            try:
+                os.chdir(harness_cwd)
+                result = run_admission_batch(
+                    batch_replay_manifest=manifest,
+                    output_dir=root / "out",
+                    dry_run=True,
+                    repo_root=root,
+                    environment_script=environment_script,
+                )
+            finally:
+                os.chdir(old_cwd)
+
+            self.assertEqual(result["status"], "dry_run")
+            plan = json.loads((root / "out/run_plan.json").read_text(encoding="utf-8"))
+            self.assertEqual(plan["jobs"][0]["source_state_path"], str(state.resolve()))
 
     def test_build_admission_summary_classifies_l6_lvs_fail_and_timeout(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:

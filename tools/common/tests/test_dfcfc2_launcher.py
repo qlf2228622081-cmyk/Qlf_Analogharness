@@ -1,8 +1,20 @@
 import json
+import importlib.machinery
+import importlib.util
 import subprocess
 import unittest
 
 from tools.common.iot_workspace.paths import repo_root
+
+
+def _load_launcher_module():
+    launcher_path = repo_root() / "tools" / "main-harness" / "bin" / "run-dfcfc2"
+    loader = importlib.machinery.SourceFileLoader("run_dfcfc2_launcher", str(launcher_path))
+    spec = importlib.util.spec_from_loader(loader.name, loader)
+    module = importlib.util.module_from_spec(spec)
+    assert spec.loader is not None
+    spec.loader.exec_module(module)
+    return module
 
 
 class Dfcfc2LauncherTests(unittest.TestCase):
@@ -28,6 +40,7 @@ class Dfcfc2LauncherTests(unittest.TestCase):
         command_text = " ".join(payload["command"])
         self.assertIn("tools.analog_harness.grpo_to_pcs_admission_runner", command_text)
         self.assertIn("data/dfcfc2/l0-l6/portable-step300-pool100/batch_replay_manifest.json", command_text)
+        self.assertIn(f"--repo-root {repo_root()}", command_text)
         self.assertIn("runs/launcher-smoke", command_text)
         self.assertNotIn("/references/", command_text)
         self.assertNotIn("references/pcs-harness", command_text)
@@ -56,6 +69,25 @@ class Dfcfc2LauncherTests(unittest.TestCase):
             payload["jobs"][0]["source_state"],
             "data/dfcfc2/l0-l6/portable-step300-pool100/source_states/grpo_leung_dfcfc2_0000.source_state.json",
         )
+
+    def test_runner_command_uses_absolute_paths_when_executed_from_harness_cwd(self):
+        launcher = _load_launcher_module()
+        root = repo_root()
+
+        class Args:
+            manifest = root / "data" / "dfcfc2" / "l0-l6" / "portable-step300-pool100" / "batch_replay_manifest.json"
+            output_dir = root / "runs" / "launcher-smoke"
+            limit = 1
+            timeout_s = 1800
+            kill_after_s = 60
+            resume = False
+            dry_run = True
+            environment_script = root / "config" / "magical_sky130.local.env"
+
+        command = launcher.build_command(Args, root)
+
+        self.assertIn(str(Args.manifest), command)
+        self.assertIn(str(Args.output_dir), command)
 
 
 if __name__ == "__main__":

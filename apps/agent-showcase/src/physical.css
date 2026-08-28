@@ -1,10 +1,10 @@
 .physical-workspace { flex: 1; min-height: 0; display: flex; flex-direction: column; }
 .workspace-toolbar { min-height: 39px; display: flex; align-items: center; justify-content: space-between; padding: 0 14px; border-bottom: 1px solid var(--line); }
 .workspace-toolbar > div { display: flex; gap: 4px; }
-.workspace-toolbar button { border: 0; border-bottom: 1px solid transparent; background: transparent; color: #5f7770; padding: 9px 10px 8px; font-size: 9px; cursor: pointer; }
+.workspace-toolbar button { border: 0; border-bottom: 1px solid transparent; background: transparent; color: #7897b8; padding: 9px 10px 8px; font-size: 9px; cursor: pointer; }
 .workspace-toolbar button.active { color: var(--teal); border-color: var(--teal); }
 .workspace-toolbar button:disabled { opacity: .25; }
-.workspace-toolbar > span { color: #466159; font-family: var(--mono); font-size: 7px; letter-spacing: .11em; }
+.workspace-toolbar > span { color: #4d7196; font-family: var(--mono); font-size: 7px; letter-spacing: .11em; }
 .workspace-content { flex: 1; min-height: 0; position: relative; overflow: hidden; }
 .physical-waiting { height: 100%; display: grid; grid-template-columns: 46% 54%; align-items: center; padding: 26px; }
 .scan-frame { justify-self: center; width: min(260px, 85%); aspect-ratio: 1; border: 1px solid #294139; display: grid; place-items: center; position: relative; background: linear-gradient(90deg, transparent 49.8%, rgba(67,212,176,.08) 50%, transparent 50.2%), linear-gradient(transparent 49.8%, rgba(67,212,176,.08) 50%, transparent 50.2%); }
@@ -19,20 +19,24 @@
 .physical-waiting h2 { margin: 11px 0 13px; font-size: 25px; }
 .physical-waiting p { color: #698079; font-size: 10px; line-height: 1.7; }
 .layout-stage, .parasitic-stage { height: 100%; display: flex; flex-direction: column; }
-.checkpoint-tabs { min-height: 39px; display: flex; align-items: center; padding: 0 14px; border-bottom: 1px solid rgba(180,211,199,.1); }
-.checkpoint-tabs button { display: flex; align-items: center; gap: 6px; border: 0; background: transparent; color: #60776f; padding: 8px 9px; font-size: 8px; cursor: pointer; }
+.checkpoint-tabs { min-height: 39px; display: flex; align-items: center; padding: 0 14px; border-bottom: 1px solid rgba(125,211,252,.12); }
+.checkpoint-tabs button { display: flex; align-items: center; gap: 6px; border: 0; background: transparent; color: #7897b8; padding: 8px 9px; font-size: 8px; cursor: pointer; }
 .checkpoint-tabs button i { width: 5px; height: 5px; border: 1px solid currentColor; border-radius: 50%; }
 .checkpoint-tabs button.active { color: var(--acid); }
 .checkpoint-tabs button.active i { background: var(--acid); }
-.checkpoint-tabs > span { margin-left: auto; color: #49635a; font-family: var(--mono); font-size: 7px; }
+.checkpoint-tabs > span { margin-left: auto; color: #4d7196; font-family: var(--mono); font-size: 7px; }
 .layout-canvas-wrap { flex: 1; min-height: 0; position: relative; padding: 9px 14px 12px; }
-.layout-canvas-wrap > svg { width: 100%; height: 100%; border: 1px solid #243b34; background: #08120f; }
+.layout-canvas-wrap > svg { width: 100%; height: 100%; border: 1px solid #1d4265; background: #071426; }
+.gds-artifact-frame { width: 100%; height: 100%; margin: 0; position: relative; display: grid; place-items: center; border: 1px solid rgba(125, 211, 252, .28); background: linear-gradient(145deg, rgba(7, 20, 38, .98), rgba(3, 8, 22, .96)); overflow: hidden; }
+.gds-artifact-frame::before { content: "EDA VIEWER / KLAYOUT"; position: absolute; left: 12px; top: 10px; z-index: 1; color: rgba(56, 189, 248, .75); font-family: var(--mono); font-size: 7px; letter-spacing: .16em; }
+.gds-rendered-image { width: calc(100% - 34px); height: calc(100% - 44px); object-fit: contain; display: block; background: #fff; box-shadow: 0 18px 45px rgba(0,0,0,.35); animation: geometry-reveal .65s both; }
+.gds-artifact-frame figcaption { position: absolute; right: 12px; bottom: 9px; color: rgba(219, 234, 254, .62); font-family: var(--mono); font-size: 7px; letter-spacing: .08em; }
 .layout-grid-bg { fill: #08120f; }
 .gds-reveal > * { animation: geometry-reveal .65s both; transform-box: fill-box; transform-origin: center; }
 .gds-reveal > *:nth-child(3n+2) { animation-delay: .08s; }
 .gds-reveal > *:nth-child(3n) { animation-delay: .16s; }
 @keyframes geometry-reveal { from { opacity: 0; transform: scale(.985); } to { opacity: 1; transform: scale(1); } }
-.layout-provenance { position: absolute; right: 24px; bottom: 21px; display: flex; gap: 8px; padding: 6px 8px; background: rgba(4,11,9,.85); border: 1px solid #294039; }
+.layout-provenance { position: absolute; right: 24px; bottom: 21px; display: flex; gap: 8px; padding: 6px 8px; background: rgba(3,8,22,.85); border: 1px solid #1d4265; }
 .layout-provenance span { color: #526c63; font-family: var(--mono); font-size: 6px; }
 .layout-provenance code { color: #84a097; font-size: 7px; }
 .overlay-heading { min-height: 39px; display: flex; align-items: center; justify-content: space-between; padding: 0 15px; border-bottom: 1px solid rgba(180,211,199,.1); }

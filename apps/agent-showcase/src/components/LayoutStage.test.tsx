@@ -49,4 +49,25 @@ describe("LayoutStage", () => {
     expect(svg).toHaveAttribute("data-shared-coordinate-system", "true");
     expect(screen.getByTestId("gds-shape-0")).toHaveAttribute("data-layer", "69/20");
   });
+
+  it("uses rendered real GDS images when checkpoint image paths are available", async () => {
+    const user = userEvent.setup();
+    const withImages: PhysicalVisualization["layout"] = {
+      ...physicalFixture.layout,
+      checkpoints: physicalFixture.layout.checkpoints.map((checkpoint) => ({
+        ...checkpoint,
+        image_path: `/demo-layout/ota_core_${checkpoint.name}.png`,
+      })),
+    };
+
+    render(<LayoutStage data={withImages} />);
+
+    const final = screen.getByRole("img", { name: "最终版图 真实 GDS 渲染" });
+    expect(final).toHaveAttribute("src", "/demo-layout/ota_core_final.png");
+    await user.click(screen.getByRole("button", { name: "布局边界" }));
+    expect(screen.getByRole("img", { name: "布局边界 真实 GDS 渲染" })).toHaveAttribute(
+      "src",
+      "/demo-layout/ota_core_floorplan.png",
+    );
+  });
 });

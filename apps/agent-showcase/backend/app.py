@@ -24,6 +24,8 @@ def create_app(service: RunService) -> Callable:
         try:
             if method == "GET" and path == "/api/circuit-types":
                 return _json(start_response, 200, {"items": service.circuit_types()})
+            if method == "GET" and path == "/api/demo-netlist":
+                return _json(start_response, 200, service.demo_netlist())
             if method == "POST" and path == "/api/netlists/parse":
                 body = _read_json(environ)
                 return _json(
@@ -111,7 +113,7 @@ def default_service() -> RunService:
     pcs_root = Path(
         os.environ.get(
             "PCS_HARNESS_ROOT",
-            workspace / "references/.codex-worktrees/pcs-harness-workflow",
+            workspace / "tools/main-harness",
         )
     ).resolve()
     return RunService(
@@ -119,7 +121,7 @@ def default_service() -> RunService:
         runs_root=Path(
             os.environ.get(
                 "PCS_WORKFLOW_RUNS_ROOT",
-                workspace / "generated/analog_harness/ota_core_grpo_demo_20260826/live_runs",
+                workspace / "runs/agent-showcase/live_runs",
             )
         ),
         verified_netlist=pcs_root / "examples/ota_core_sky130_try/ota_core_magical.sp",
@@ -127,11 +129,12 @@ def default_service() -> RunService:
         boundary_selection=Path(
             os.environ.get(
                 "PCS_WORKFLOW_BOUNDARY_SELECTION",
-                workspace
-                / "generated/analog_harness/ota_core_grpo_demo_20260826/boundary_scan/selection.json",
+                workspace / "runs/agent-showcase/boundary_scan/selection.json",
             )
         ),
         python_executable=Path(os.environ.get("PCS_HARNESS_PYTHON", "/home/qlf/anaconda3/envs/Harness/bin/python")),
+        demo_trace_mode=os.environ.get("PCS_WORKFLOW_DEMO_TRACE") or None,
+        demo_event_delay=float(os.environ.get("PCS_WORKFLOW_DEMO_EVENT_DELAY", "1.05")),
     )
 
 

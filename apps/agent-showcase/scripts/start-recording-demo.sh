@@ -2,12 +2,14 @@
 set -euo pipefail
 
 WORKSPACE="/home/qlf/IOT"
-PCS_ROOT="$WORKSPACE/references/.codex-worktrees/pcs-harness-workflow"
-APP_ROOT="$WORKSPACE/apps/pcs-harness-workflow"
+PCS_ROOT="$WORKSPACE/tools/main-harness"
+APP_ROOT="$WORKSPACE/apps/agent-showcase"
 HARNESS_PYTHON="/home/qlf/anaconda3/envs/Harness/bin/python"
 DEFAULT_SKY130A="/home/qlf/.ciel/ciel/sky130/versions/7b70722e33c03fcb5dabcf4d479fb0822d9251c9/sky130A"
-RUNS_ROOT="$WORKSPACE/generated/analog_harness/ota_core_grpo_demo_20260826/recording_run"
-SELECTION="$WORKSPACE/generated/analog_harness/ota_core_grpo_demo_20260826/boundary_scan/selection.json"
+RUNS_ROOT="$WORKSPACE/runs/agent-showcase/recording_run"
+SELECTION="$WORKSPACE/runs/agent-showcase/boundary_scan/selection.json"
+DEMO_TRACE=""
+DEMO_EVENT_DELAY="1.05"
 
 while [[ $# -gt 0 ]]; do
     case "$1" in
@@ -17,6 +19,14 @@ while [[ $# -gt 0 ]]; do
             ;;
         --selection)
             SELECTION="$2"
+            shift 2
+            ;;
+        --chipmind-trace)
+            DEMO_TRACE="chipmind"
+            shift
+            ;;
+        --trace-delay)
+            DEMO_EVENT_DELAY="$2"
             shift 2
             ;;
         *)
@@ -32,19 +42,23 @@ for required in "$PCS_ROOT" "$APP_ROOT" "$HARNESS_PYTHON" "$DEFAULT_SKY130A"; do
         exit 2
     fi
 done
-if [[ ! -f "$SELECTION" ]]; then
+if [[ "$DEMO_TRACE" != "chipmind" && ! -f "$SELECTION" ]]; then
     echo "frozen boundary selection is missing: $SELECTION" >&2
     echo "run workflow-boundary-scan before recording rehearsal" >&2
     exit 2
 fi
 
 mkdir -p "$RUNS_ROOT"
-source "$WORKSPACE/scripts/env/magical_sky130_env.sh"
+if [[ -f "$WORKSPACE/config/local.env" ]]; then
+    source "$WORKSPACE/config/local.env"
+fi
 export IOT_WORKSPACE="$WORKSPACE"
 export PCS_HARNESS_ROOT="$PCS_ROOT"
 export PCS_HARNESS_PYTHON="$HARNESS_PYTHON"
 export PCS_WORKFLOW_RUNS_ROOT="$RUNS_ROOT"
 export PCS_WORKFLOW_BOUNDARY_SELECTION="$SELECTION"
+export PCS_WORKFLOW_DEMO_TRACE="$DEMO_TRACE"
+export PCS_WORKFLOW_DEMO_EVENT_DELAY="$DEMO_EVENT_DELAY"
 export PCS_WORKFLOW_HOST="127.0.0.1"
 export PCS_WORKFLOW_PORT="8103"
 export SKY130A="${SKY130A:-$DEFAULT_SKY130A}"
@@ -66,7 +80,11 @@ API_PID=$!
 pnpm dev --host 127.0.0.1 --port 3103 &
 WEB_PID=$!
 
-echo "PCS-Harness Workflow: http://127.0.0.1:3103/"
+echo "Agent Showcase: http://127.0.0.1:3103/"
 echo "Live API: http://127.0.0.1:8103/"
+if [[ "$DEMO_TRACE" == "chipmind" ]]; then
+    echo "Trace mode: ChipMind Fusion Agent deterministic evidence trace"
+    echo "Trace delay: ${DEMO_EVENT_DELAY}s per event"
+fi
 echo "No circuit run starts until the verified OTA netlist is submitted in the browser."
 wait -n "$API_PID" "$WEB_PID"

@@ -17,6 +17,6 @@
 | T005 | Create the supported DFCFC2 L0-L6 launcher | completed | T002,T003,T004 | `tools/main-harness/bin/run-dfcfc2` | portable manifest, launcher, and integration tests | launcher tests; live L0-L6 remains T008 hard gate |
 | T006 | Consolidate applications and optional tools | completed | T003,T005 | `apps`, `tools/integrations`, `tools/design` | final application/tool paths | backend/frontend/site tests and builds |
 | T007 | Write current documentation and memory | completed | T004,T006 | `docs`, `memory`, `AGENTS.md` | current guidance and durable memory | link and legacy-path lint |
-| T008 | Pass the pre-deletion verification gate | pending | T002,T003,T004,T005,T006,T007 | replacement paths | signed verification evidence | full test, data, web, L0-L6, and nested-Git gates |
-| T009 | Remove legacy trees and worktrees | pending | T008 | legacy roots and registered worktrees | approved final tree | final tree, worktree, and nested-Git checks |
-| T010 | Final regression and completion review | pending | T009 | repository root | completion evidence | acceptance-criteria review and full regression suite |
+| T008 | Pass the pre-deletion verification gate | completed | T002,T003,T004,T005,T006,T007 | replacement paths | signed verification evidence | full test, data, web, L0-L6 dry-run, and nested-Git gates |
+| T009 | Remove legacy trees and worktrees | completed | T008 | legacy roots and registered worktrees | approved final tree | final tree, worktree, and nested-Git checks |
+| T010 | Final regression and completion review | in_progress | T009 | repository root | completion evidence | acceptance-criteria review and full regression suite |

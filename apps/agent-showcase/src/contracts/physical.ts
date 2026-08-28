@@ -10,6 +10,7 @@ export interface GdsShape {
 export interface GdsCheckpoint {
   name: string;
   source_path: string;
+  image_path?: string;
   source_sha256: string;
   bounds: number[] | null;
   view_box: number[];

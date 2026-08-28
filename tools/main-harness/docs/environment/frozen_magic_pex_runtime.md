@@ -9,7 +9,7 @@ and Sky130 magicrc hash
 Load the shared environment, then probe it:
 
 ```bash
-source /home/qlf/IOT/scripts/env/magical_sky130_env.sh
+source /home/qlf/IOT/config/local.env
 magic --version
 ```
 

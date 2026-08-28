@@ -26,6 +26,7 @@ export interface GrpoCandidateView {
   reward: number | null;
   constraintsPassed: boolean | null;
   sizing?: Record<string, number>;
+  metrics?: Record<string, number>;
 }
 
 export interface GrpoGroupView {
@@ -192,6 +193,7 @@ function reduceGrpo(state: WorkflowState, event: WorkflowEvent): WorkflowState {
       reward: typeof event.payload.reward === "number" ? event.payload.reward : null,
       constraintsPassed: typeof event.payload.constraints_passed === "boolean" ? event.payload.constraints_passed : null,
       sizing: numericRecord(event.payload.sizing),
+      metrics: numericRecord(event.payload.metrics),
     };
     group = { ...current, candidates: [...current.candidates.filter((item) => item.candidateId !== candidate.candidateId), candidate] };
   } else if (event.event_type === "grpo.policy_updated") {

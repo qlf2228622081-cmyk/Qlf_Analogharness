@@ -67,6 +67,7 @@ export interface GrpoEvent extends EventBase {
     update_index?: number;
     mean_reward?: number;
     sizing?: Record<string, number>;
+    metrics?: Record<string, number>;
     [key: string]: unknown;
   };
 }

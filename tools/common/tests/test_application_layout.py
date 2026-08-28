@@ -12,11 +12,13 @@ class ApplicationLayoutTests(unittest.TestCase):
         service_site = root / "apps" / "analog-circuit-platform"
         web_design_skill = root / "tools" / "design" / "web-design-skill"
         analog_coder = root / "tools" / "integrations" / "analog-coder-pro"
+        runtime_magic = root / "tools" / "runtime" / "bin" / "magic"
 
         self.assertTrue((agent_showcase / "package.json").is_file())
         self.assertTrue((service_site / "package.json").is_file())
         self.assertTrue((web_design_skill / "package.json").is_file())
         self.assertTrue((analog_coder / "README.md").is_file())
+        self.assertTrue(runtime_magic.is_file())
 
         package = json.loads((agent_showcase / "package.json").read_text(encoding="utf-8"))
         self.assertEqual(package["name"], "agent-showcase")
@@ -32,6 +34,7 @@ class ApplicationLayoutTests(unittest.TestCase):
             root / "apps" / "analog-circuit-platform",
             root / "tools" / "design" / "web-design-skill",
             root / "tools" / "integrations" / "analog-coder-pro",
+            root / "tools" / "runtime",
         ]
 
         nested = [

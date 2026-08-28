@@ -3,7 +3,7 @@ top_cell: leung_dfcfc2_pin_3
 circuit_kind: analoggym_amplifier
 paths:
   analog_gym_root: ${ANALOG_GYM_ROOT}
-  source_netlist: data/dfcfc2/circuit/Leung_DFCFC2_Pin_3.spice
+  source_netlist: ${IOT_ROOT}/data/dfcfc2/circuit/Leung_DFCFC2_Pin_3.spice
   source_config: examples/smcnr_se_2st_amp_sky130_try/smcnr_se_2st_amp.json
   runs_dir: runs/dfcfc2-l0-l6/base
 ports:
@@ -36,7 +36,7 @@ knowledge_transfer:
 layout:
   pipeline: tools/sky130_adapter/run_sky130_case_pipeline.py
   sky130a: ${SKY130A}
-  required_magic_version: 8.3.411
+  required_magic_version: 8.3.637
   magical_env:
     MAGICAL_ANAROUTE_PYTHONPATH: /MAGICAL/generated/analog_harness/stage2_pin_shape_repair_v1/preflight/anaroute_release_module
   symmetry_constraint_waivers:

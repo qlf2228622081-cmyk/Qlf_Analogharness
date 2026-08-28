@@ -33,6 +33,13 @@ export interface RunSummary {
   events_path?: string;
 }
 
+export interface DemoNetlist {
+  circuit_type: string;
+  filename: string;
+  content: string;
+  sha256: string;
+}
+
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(path, {
     ...init,
@@ -49,6 +56,10 @@ export const workflowApi = {
   async getCircuitTypes(): Promise<CircuitType[]> {
     const payload = await request<{ items: CircuitType[] }>("/api/circuit-types");
     return payload.items;
+  },
+
+  getVerifiedDemoNetlist(): Promise<DemoNetlist> {
+    return request<DemoNetlist>("/api/demo-netlist");
   },
 
   parseNetlist(circuitType: string, file: File): Promise<ParseResult> {

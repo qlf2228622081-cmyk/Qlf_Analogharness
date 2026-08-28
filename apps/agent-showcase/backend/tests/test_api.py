@@ -94,6 +94,15 @@ class WorkflowApiTest(unittest.TestCase):
         self.assertEqual(parsed["binding"]["profile_path"], str(self.profile.resolve()))
         self.assertEqual(len(parsed["binding"]["profile_sha256"]), 64)
 
+    def test_verified_demo_netlist_endpoint_returns_bound_ota_core_source(self) -> None:
+        status, payload, _headers = self._json_request("GET", "/api/demo-netlist")
+
+        self.assertEqual(status, 200)
+        self.assertEqual(payload["filename"], "ota_core_magical.sp")
+        self.assertEqual(payload["circuit_type"], "ota")
+        self.assertEqual(payload["sha256"], self.service.sha256(self.service.verified_netlist))
+        self.assertIn("subckt ota_core", payload["content"])
+
     def test_arbitrary_or_modified_netlist_cannot_start_verified_closure(self) -> None:
         parsed = self.service.parse_netlist(
             circuit_type="ota",
@@ -136,6 +145,69 @@ class WorkflowApiTest(unittest.TestCase):
         )
         with self.assertRaises(ActiveRunError):
             self.service.start_run(parsed["parse_id"])
+
+    def test_chipmind_demo_trace_writes_agent_decisions_and_physical_recovery(self) -> None:
+        service = RunService(
+            pcs_root=self.pcs_root,
+            runs_root=self.root / "runs",
+            verified_netlist=self.pcs_root / "examples/ota_core_sky130_try/ota_core_magical.sp",
+            verified_profile=self.profile,
+            demo_trace_mode="chipmind",
+            demo_event_delay=0,
+            python_executable=Path(sys.executable),
+        )
+        parsed = service.parse_netlist(
+            circuit_type="ota", filename="ota.sp", content=VERIFIED_NETLIST
+        )
+
+        run = service.start_run(parsed["parse_id"])
+
+        self.assertEqual(run["status"], "completed")
+        events = service._events_after(service._require_run(run["run_id"]), 0)
+        event_types = [event["event_type"] for event in events]
+        self.assertIn("agent.decision", event_types)
+        self.assertIn("stage.failed", event_types)
+        self.assertEqual(events[-1]["event_type"], "run.completed")
+        l3_failure = next(event for event in events if event["event_type"] == "stage.failed")
+        self.assertEqual(l3_failure["stage"], "L3")
+        self.assertIn("layout pipeline exit status 1", l3_failure["payload"]["error"])
+        self.assertEqual(events[-2]["stage"], "L6")
+        decisions = [event for event in events if event["event_type"] == "agent.decision"]
+        self.assertGreaterEqual(len(decisions), 7)
+        self.assertEqual(decisions[0]["payload"]["action"], "read_netlist")
+        self.assertEqual(decisions[1]["payload"]["action"], "start_grpo")
+        self.assertIn("inspect_physical_failure", [event["payload"]["action"] for event in decisions])
+        self.assertEqual(decisions[-1]["payload"]["action"], "stop_success")
+        grpo_candidates = [
+            event for event in events if event["event_type"] == "grpo.candidate"
+        ]
+        self.assertGreaterEqual(len(grpo_candidates), 300)
+        self.assertEqual(grpo_candidates[0]["payload"]["budget"], 300)
+        self.assertEqual(grpo_candidates[299]["payload"]["sample_index"], 299)
+        self.assertIn("metrics", grpo_candidates[299]["payload"])
+        artifact_names = [
+            artifact["name"]
+            for event in events
+            for artifact in event["artifact_refs"]
+        ]
+        self.assertIn("physical_visualization", artifact_names)
+        physical_visualization = (
+            Path(run["run_root"]) / "artifacts" / "physical_visualization.json"
+        )
+        payload = json.loads(physical_visualization.read_text(encoding="utf-8"))
+        image_paths = [
+            checkpoint["image_path"]
+            for checkpoint in payload["layout"]["checkpoints"]
+        ]
+        self.assertEqual(
+            image_paths,
+            [
+                "/demo-layout/ota_core_floorplan.png",
+                "/demo-layout/ota_core_place.png",
+                "/demo-layout/ota_core_route.png",
+                "/demo-layout/ota_core_final.png",
+            ],
+        )
 
     def test_sse_preserves_sequence_and_last_event_id_is_exclusive(self) -> None:
         run = self._start_verified_run()
