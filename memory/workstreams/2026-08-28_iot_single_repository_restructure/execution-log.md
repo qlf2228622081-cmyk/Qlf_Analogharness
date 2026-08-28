@@ -295,3 +295,17 @@ The following is the exact `git status --short` output captured when the T001 so
   - `PYTHONPATH=/home/qlf/IOT/tools/main-harness python3 -m unittest discover -s tools/analog_harness/tests -p 'test*.py' -v` exited 0 with 315 tests passing.
   - `cd apps/agent-showcase && pnpm test --run && pnpm build` exited 0 with 18 tests passing and a production build.
   - `cd apps/analog-circuit-platform && pnpm test && pnpm build` exited 0 with 5 tests passing and a production build.
+
+## 2026-08-28T21:08:00+08:00 — T010 final regression and completion review
+
+- Method: Superpowers verification-before-completion, single-agent execution per user request.
+- Final acceptance review:
+  - `main-harness` is the canonical harness path and has a working DFCFC2 dry-run launcher.
+  - DFCFC2 parasitic modeling data is under `data/dfcfc2/modeling/` with 95 samples and 64 Step300 replay records.
+  - Frozen GRPO, MAGICAL, Magic runtime wrappers, AnalogCoderPro, and design skill assets are under `tools/`.
+  - The two retained web apps are `apps/analog-circuit-platform/` and `apps/agent-showcase/`.
+  - Environment documentation is in `docs/environment.md` and local machine values stay in ignored `config/local.env`.
+- Final verification:
+  - `python3 -m unittest discover -s tools/common/tests -p 'test*.py' -v` exited 0 with 15 tests passing.
+  - `./tools/doctor` exited 0 with `IOT doctor: OK`.
+  - `./tools/main-harness/bin/run-dfcfc2 --dry-run --limit 1` exited 0 with `status=dry_run`, `total=1`.
