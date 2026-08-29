@@ -19,6 +19,8 @@
 
 如果后续要把服务展示页接到真实 Agent 或 harness，应该通过后端/API 设计一层明确边界，而不是让这个前端页面直接碰 EDA 工具。
 
+如果页面需要展示 Agent 自动设计能力，应链接或跳转到 `apps/agent-showcase/`，不要把 GRPO、L0-L6、DRC/LVS/PEX 和后仿闭环直接塞进这个服务展示 app。
+
 ## 技术栈
 
 - React

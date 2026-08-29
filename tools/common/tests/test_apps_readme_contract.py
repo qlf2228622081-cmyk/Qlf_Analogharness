@@ -9,6 +9,7 @@ class AppsReadmeContractTests(unittest.TestCase):
         apps_readme = (root / "apps" / "README.md").read_text(encoding="utf-8")
         service_readme = (root / "apps" / "analog-circuit-platform" / "README.md").read_text(encoding="utf-8")
         agent_readme = (root / "apps" / "agent-showcase" / "README.md").read_text(encoding="utf-8")
+        assets_readme = (root / "apps" / "agent-showcase" / "assets" / "README.md").read_text(encoding="utf-8")
 
         expectations = {
             "apps/README.md": [
@@ -16,6 +17,7 @@ class AppsReadmeContractTests(unittest.TestCase):
                 "agent-showcase",
                 "融智芯",
                 "Agent",
+                "11 步素材链",
                 "不直接调用 EDA",
                 "tools/main-harness",
             ],
@@ -30,17 +32,42 @@ class AppsReadmeContractTests(unittest.TestCase):
             "apps/agent-showcase/README.md": [
                 "Agent",
                 "tools/main-harness",
+                "后端不会直接绕过 main-harness 调 EDA",
+                "11 步 Agent thinking 展示",
+                "读取文件 / 工具输出",
+                "assets/baseline_waiting_for_optimization.spice",
+                "assets/11.txt",
+                "assets/11.png",
+                "MAGICAL Docker",
+                "Magic DRC",
+                "Magic extraction",
+                "Netgen connectivity LVS",
                 "runs/agent-showcase",
                 "config/local.env",
                 "L0 到 L6",
                 "端口 3103",
                 "端口 8103",
             ],
+            "apps/agent-showcase/assets/README.md": [
+                "11 步演示素材",
+                "Agent 先读取真实文件、网表、报告或工具输出",
+                "图片不是 Agent 推理的来源",
+                "baseline_waiting_for_optimization.spice",
+                "1.txt",
+                "11.txt",
+                "1.png",
+                "11.png",
+                "Magic DRC 报告",
+                "Netgen",
+                "ngspice",
+                "最终 GDSII",
+            ],
         }
         texts = {
             "apps/README.md": apps_readme,
             "apps/analog-circuit-platform/README.md": service_readme,
             "apps/agent-showcase/README.md": agent_readme,
+            "apps/agent-showcase/assets/README.md": assets_readme,
         }
         missing = {
             name: [phrase for phrase in phrases if phrase not in texts[name]]
@@ -55,6 +82,7 @@ class AppsReadmeContractTests(unittest.TestCase):
             root / "apps" / "README.md",
             root / "apps" / "analog-circuit-platform" / "README.md",
             root / "apps" / "agent-showcase" / "README.md",
+            root / "apps" / "agent-showcase" / "assets" / "README.md",
         ]
         forbidden = [
             "references/pcs-harness",

@@ -18,6 +18,9 @@ class ReadmeContractTests(unittest.TestCase):
             "ngspice",
             "MAGICAL",
             "raw PEX",
+            "MAGICAL Docker 负责 placement/routing",
+            "Magic 负责 DRC、layout extraction 和 raw PEX",
+            "Netgen 负责 connectivity LVS",
             "data/dfcfc2/modeling/",
             "runs/dfcfc2-l0-l6/",
         ]

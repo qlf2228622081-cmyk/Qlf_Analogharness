@@ -1,0 +1,7 @@
+我从真实的待优化网表 `baseline_waiting_for_optimization.spice` 开始观察这个任务。
+
+这个网表描述的是 DFCFC2 电路的 baseline 状态。第一行 `.param` 给出了当前器件尺寸、电容和偏置电流，例如 MOS 管的宽度、长度、倍乘数，以及补偿电容和 bias current。这些参数就是后续 GRPO sizing 可以调整的核心对象。
+
+我继续检查 `.subckt leung_dfcfc2_pin_3`，确认它的端口包含 `gnda`、`vdda`、`vinn`、`vinp` 和 `vout`，并观察 PMOS/NMOS 器件、偏置支路和电容连接关系。这样我可以知道：我要优化的不是抽象数字，而是会真实影响放大器行为的电路参数。
+
+因此，我不会直接进入版图生成。我的第一步是把这个 baseline 网表转换成可搜索的 action space，先建立优化前性能基线，再让 GRPO 根据 ngspice 仿真反馈搜索更好的 sizing 参数。

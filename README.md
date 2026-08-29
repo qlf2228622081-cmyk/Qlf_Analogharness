@@ -65,6 +65,10 @@ tools/main-harness/bin/run-dfcfc2
 -> admission summary / evidence packet
 ```
 
+更准确地说，Agent/Web 不直接执行 `magic`、`netgen-lvs` 或 Docker 里的
+MAGICAL。Agent 只决定“下一步应该验证什么”，真实执行由 `main-harness`
+统一编排，并把日志、GDS、SPICE、PEX summary 和 L0-L6 事件再交还给 Agent。
+
 各工具的责任：
 
 | 工具 | 作用 |
@@ -72,13 +76,32 @@ tools/main-harness/bin/run-dfcfc2
 | `tools/main-harness/` | 主流程调度、candidate 编译、L0-L6 admission、证据汇总 |
 | `tools/analoggym-grpo/` | 冻结的 AnalogGym/GRPO 来源，用于解释和复现 Step300 sizing |
 | `tools/magical/` | 冻结的 MAGICAL/Sky130 相关工具快照 |
-| MAGICAL Docker | 执行 placement/routing 相关流程 |
-| Magic | DRC、layout extraction、raw PEX 生成 |
-| Netgen | connectivity LVS，比对源网表与抽取网表的连接关系 |
+| MAGICAL Docker | MAGICAL Docker 负责 placement/routing，生成 `.place.gds`、`.route.gds`、`.ioPin` 和 routing 日志 |
+| Sky130 adapter | 把 MAGICAL internal GDS remap 到 Sky130 layer，并补 top-port pin label / pin shape |
+| Magic | Magic 负责 DRC、layout extraction 和 raw PEX；DRC 用 `drc check/drc count`，抽取用 `extract all/ext2spice` |
+| Netgen | Netgen 负责 connectivity LVS，比对 source connectivity netlist 与 extracted connectivity netlist |
 | ngspice | pre-layout、post-layout、PVT 性能仿真 |
 | `tools/runtime/bin/magic` | 本仓库的 Magic wrapper，避免误用系统里的其他 Magic 版本 |
 
 注意：LVS 当前强调 connectivity，不等同于完整 property-level signoff。PEX summary / raw PEX 是寄生建模的重要输入，但它也不是最终芯片 signoff。
+
+底层一次 layout/physical verification 的真实调用顺序通常是：
+
+```text
+1. Docker 中运行 MAGICAL.py，生成 placement/routing GDS
+2. remap_gds_to_sky130.py 把 route GDS 映射到 Sky130 drawing layers
+3. add_sky130_pin_labels_from_iopin.py 添加顶层 pin label
+4. add_sky130_pin_shapes_from_iopin.py 添加顶层 pin shape
+5. magic -dnull -noconsole -rcfile sky130A.magicrc 执行 DRC Tcl
+6. magic -dnull -noconsole -rcfile sky130A.magicrc 执行 extraction Tcl
+7. prepare_lvs_netlists.py 生成 source/extracted connectivity netlist
+8. netgen-lvs -batch lvs 执行 connectivity LVS
+9. summarize_magic_pex.py 从 raw extracted SPICE 统计寄生电容
+```
+
+因此，DRC/LVS/PEX 不是网页上的“状态灯”，而是来自 Magic、Netgen 和
+raw extracted SPICE 的文件证据。Agent 读取这些证据后，才决定 candidate
+进入 L5/L6、回到 sizing、回到 layout/routing，还是停止并标记环境问题。
 
 ## 环境与版本基线
 

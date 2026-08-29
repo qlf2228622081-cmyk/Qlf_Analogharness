@@ -5,7 +5,7 @@
 | App | 作用 | 是否直接调用 EDA |
 |---|---|---|
 | `analog-circuit-platform/` | 融智芯模拟芯片设计服务展示页，面向客户/访客解释服务能力 | 不直接调用 EDA |
-| `agent-showcase/` | Agent 工作流展示页，面向内部演示 Agent 如何读取证据、调用 harness、解释 L0-L6 结果 | 通过后端连接 `tools/main-harness` |
+| `agent-showcase/` | Agent 工作流展示页，面向内部演示 Agent 如何读取证据、调用 harness、解释 L0-L6 结果，并用 11 步素材链展示从 baseline 网表到最终 GDSII 的闭环 | 通过后端连接 `tools/main-harness` |
 
 这两个网页都不是新的实验数据入口。实验和物理闭环仍然由仓库根部的 `tools/main-harness`、`data/dfcfc2` 和 `runs/` 管理。
 
@@ -13,7 +13,7 @@
 
 `analog-circuit-platform` 是“服务展示厅”。它展示融智芯的模拟芯片设计服务、案例、咨询入口和前端交互，不负责发起 GRPO、MAGICAL、Magic、Netgen 或 ngspice 运行。
 
-`agent-showcase` 是“Agent 展示厅”。它展示 Agent 如何把输入候选送进 `tools/main-harness`，如何读取 DRC/LVS/PEX/PVT 证据，以及失败时如何解释下一步。真实或演示运行输出默认写入 `runs/agent-showcase/`。
+`agent-showcase` 是“Agent 展示厅”。它展示 Agent 如何把输入候选送进 `tools/main-harness`，如何读取 DRC/LVS/PEX/PVT 证据，以及失败时如何解释下一步。当前演示素材位于 `agent-showcase/assets/`，采用 11 个 `txt + png` 步骤：先输出 Agent 思考旁白，再展示对应图片证据。真实或演示运行输出默认写入 `runs/agent-showcase/`。
 
 ## 常用命令
 
